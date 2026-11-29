@@ -2220,7 +2220,7 @@
       },
       "report": {
         "provider": "link",
-        "sourceUrl": "https://www.skitaos.com"
+        "sourceUrl": "https://www.skitaos.com/weather"
       },
       "cameras": {
         "provider": "link",
@@ -2560,7 +2560,7 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
+        "provider": "killington-page",
         "sourceUrl": "https://killington.com/mountain-report"
       },
       "cameras": {

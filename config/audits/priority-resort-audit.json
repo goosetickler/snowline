@@ -1,0 +1,1747 @@
+{
+  "auditedAt": "2026-11-29T05:38:50.892Z",
+  "scope": "25 priority resorts",
+  "method": "Fresh official source captures passed through production report handler and status resolver; local map and terrain configuration inspected. Official-link HTTP checks do not establish report accuracy or route coverage.",
+  "resorts": [
+    {
+      "id": "ikon-ca-mammoth-mountain",
+      "name": "Mammoth Mountain",
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://mtnpowder.com/feed/",
+          "bytes": 2388504,
+          "checkedAt": "2026-11-29T05:33:08.239560+00:00"
+        },
+        "updatedAt": "2026-11-28T06:27:53-0800",
+        "error": null,
+        "liftsOpen": 19,
+        "liftsTotal": 25,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 33
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.mammothmountain.com/on-the-mountain/mountain-report",
+        "checkedAt": "2026-11-28T06:27:53-0800",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+        "checkedAt": "2026-11-29"
+      },
+      "roads": {
+        "provider": "caltrans",
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-ca-mammoth-mountain",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 2,
+          "notices": 2,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:06.783Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 226,
+        "liftFeatures": 28,
+        "officialUrl": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+          "bytes": 409235,
+          "checkedAt": "2026-11-29T05:33:16.600138+00:00"
+        }
+      },
+      "gaps": []
+    },
+    {
+      "id": "ikon-ca-palisades-tahoe",
+      "name": "Palisades Tahoe",
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://mtnpowder.com/feed/",
+          "bytes": 2388504,
+          "checkedAt": "2026-11-29T05:33:08.239560+00:00"
+        },
+        "updatedAt": "2026-11-28T08:07:18-0800",
+        "error": null,
+        "liftsOpen": 17,
+        "liftsTotal": 39,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 22
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+        "checkedAt": "2026-11-28T08:07:18-0800",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "caltrans",
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-ca-palisades-tahoe",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 2,
+          "notices": 1,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:06.607Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 362,
+        "liftFeatures": 44,
+        "officialUrl": "https://www.palisadestahoe.com/mountain-information/trail-maps",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.palisadestahoe.com/mountain-information/trail-maps",
+          "bytes": 113835,
+          "checkedAt": "2026-11-29T05:33:19.316279+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals."
+      ]
+    },
+    {
+      "id": "ikon-id-schweitzer",
+      "name": "Schweitzer",
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.schweitzer.com/mountain-info/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://mtnpowder.com/feed/",
+          "bytes": 2388504,
+          "checkedAt": "2026-11-29T05:33:08.239560+00:00"
+        },
+        "updatedAt": "2026-11-28T14:54:36-0800",
+        "error": null,
+        "liftsOpen": 2,
+        "liftsTotal": 10,
+        "liftsBasis": "daytime-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 4
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.schweitzer.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-28T14:54:36-0800",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.schweitzer.com/discover-schweitzer/stats-and-info",
+        "checkedAt": "2026-11-29"
+      },
+      "roads": {
+        "provider": "idaho511",
+        "sourceUrl": "https://511.idaho.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://511.idaho.gov/",
+          "bytes": 192241,
+          "checkedAt": "2026-11-29T05:33:05.666606+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-id-schweitzer",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 8,
+          "notices": 32,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:07.492Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.schweitzer.com/mountain-info/maps",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.schweitzer.com/mountain-info/maps",
+          "bytes": 147768,
+          "checkedAt": "2026-11-29T05:35:40.513301+00:00"
+        }
+      },
+      "gaps": [
+        "Interactive basic map still needed."
+      ]
+    },
+    {
+      "id": "ikon-id-sun-valley",
+      "name": "Sun Valley",
+      "report": {
+        "provider": "holding-page",
+        "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+          "bytes": 906704,
+          "checkedAt": "2026-11-29T05:33:28.771229+00:00"
+        },
+        "updatedAt": "2026-11-28T12:52:00.000Z",
+        "error": null,
+        "liftsOpen": 2,
+        "liftsTotal": 12,
+        "liftsBasis": "official-report",
+        "newSnow24In": 6,
+        "baseDepthIn": 26
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 26 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "idaho511",
+        "sourceUrl": "https://511.idaho.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://511.idaho.gov/",
+          "bytes": 192241,
+          "checkedAt": "2026-11-29T05:33:05.666606+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-id-sun-valley",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 2,
+          "notices": 8,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:07.492Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.sunvalley.com/the-mountain/maps-guides/",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.sunvalley.com/the-mountain/maps-guides/",
+          "bytes": 490488,
+          "checkedAt": "2026-11-29T05:35:41.050847+00:00"
+        }
+      },
+      "gaps": [
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed."
+      ]
+    },
+    {
+      "id": "ikon-ut-alta-ski-area",
+      "name": "Alta Ski Area",
+      "report": {
+        "provider": "alta-page",
+        "sourceUrl": "https://www.alta.com/weather",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.alta.com/weather",
+          "bytes": 182561,
+          "checkedAt": "2026-11-29T05:33:11.578467+00:00"
+        },
+        "updatedAt": "2026-11-29T05:00:00.000Z",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": 5,
+        "liftsBasis": null,
+        "newSnow24In": 4,
+        "baseDepthIn": 38
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.alta.com/weather",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 20 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.skiutah.com/members/alta",
+        "checkedAt": "2026-11-21"
+      },
+      "roads": {
+        "provider": "udot",
+        "sourceUrl": "https://udottraffic.utah.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://udottraffic.utah.gov/",
+          "bytes": 179705,
+          "checkedAt": "2026-11-29T05:33:08.594310+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-ut-alta-ski-area",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 20,
+          "notices": 60,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:06.643Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 136,
+        "liftFeatures": 11,
+        "officialUrl": "https://res.cloudinary.com/altaskiarea/image/upload/v1793054038/resources/Maps/26_27_Alta_Trailmap_WEB.pdf",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://res.cloudinary.com/altaskiarea/image/upload/v1793054038/resources/Maps/26_27_Alta_Trailmap_WEB.pdf",
+          "bytes": 6531572,
+          "checkedAt": "2026-11-29T05:33:08.246717+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+      ]
+    },
+    {
+      "id": "ikon-ut-brighton",
+      "name": "Brighton",
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.brightonresort.com/conditions",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://printedreports.boyneresorts.com/br",
+          "bytes": 56503,
+          "checkedAt": "2026-11-29T05:33:05.402992+00:00"
+        },
+        "updatedAt": "2026-11-28T23:00:00.000Z",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": 8,
+        "liftsBasis": null,
+        "newSnow24In": null,
+        "baseDepthIn": 30
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.brightonresort.com/conditions",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.brightonresort.com/about",
+        "checkedAt": "2026-11-21"
+      },
+      "roads": {
+        "provider": "udot",
+        "sourceUrl": "https://udottraffic.utah.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://udottraffic.utah.gov/",
+          "bytes": 179705,
+          "checkedAt": "2026-11-29T05:33:08.594310+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-ut-brighton",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 20,
+          "notices": 60,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:07.939Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 104,
+        "liftFeatures": 8,
+        "officialUrl": "https://www.brightonresort.com/trail-maps",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.brightonresort.com/trail-maps",
+          "bytes": 344013,
+          "checkedAt": "2026-11-29T05:33:14.088277+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+      ]
+    },
+    {
+      "id": "ikon-ut-deer-valley-resort",
+      "name": "Deer Valley Resort",
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://mtnpowder.com/feed/",
+          "bytes": 2388504,
+          "checkedAt": "2026-11-29T05:33:08.239560+00:00"
+        },
+        "updatedAt": "2026-11-28T07:19:18-0700",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": 32,
+        "liftsBasis": null,
+        "newSnow24In": 2,
+        "baseDepthIn": 18
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 5 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.deervalley.com/media-room/110526-new-trail-map",
+        "checkedAt": "2026-11-21"
+      },
+      "roads": {
+        "provider": "udot",
+        "sourceUrl": "https://udottraffic.utah.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://udottraffic.utah.gov/",
+          "bytes": 179705,
+          "checkedAt": "2026-11-29T05:33:08.594310+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-ut-deer-valley-resort",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 20,
+          "notices": 60,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:06.643Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 411,
+        "liftFeatures": 33,
+        "officialUrl": "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map",
+          "bytes": 95264,
+          "checkedAt": "2026-11-29T05:33:14.814544+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+      ]
+    },
+    {
+      "id": "ikon-co-copper-mountain-resort",
+      "name": "Copper Mountain Resort",
+      "report": {
+        "provider": "dor-markdown",
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/snow-reports",
+          "bytes": 1113,
+          "checkedAt": "2026-11-29T05:33:05.552741+00:00"
+        },
+        "updatedAt": "2026-11-28T12:00:00.000Z",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": 2,
+        "baseDepthIn": 18
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/",
+        "checkedAt": "2026-11-22"
+      },
+      "roads": {
+        "provider": "cotrip",
+        "sourceUrl": "https://www.cotrip.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.cotrip.org/",
+          "bytes": 9619,
+          "checkedAt": "2026-11-29T05:33:14.379898+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "ikon-co-copper-mountain-resort",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 9,
+          "notices": 21,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.230Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 175,
+        "liftFeatures": 23,
+        "officialUrl": "https://www.coppercolorado.com/the-mountain/trail-area-maps/winter-trail-map/",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.coppercolorado.com/the-mountain/trail-area-maps/winter-trail-map/",
+          "bytes": 598660,
+          "checkedAt": "2026-11-29T05:33:15.836164+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+      ]
+    },
+    {
+      "id": "ikon-mt-big-sky-resort",
+      "name": "Big Sky Resort",
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.bigskyresort.com/current-conditions",
+          "bytes": 556997,
+          "checkedAt": "2026-11-29T05:33:11.334246+00:00"
+        },
+        "updatedAt": null,
+        "error": "Live report not connected",
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": null,
+        "baseDepthIn": null
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 25 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.511mt.net/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.511mt.net/",
+          "bytes": 102347,
+          "checkedAt": "2026-11-29T05:33:08.941260+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-mt-big-sky-resort",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:07.774Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.bigskyresort.com/trail-maps",
+        "officialCheck": {
+          "error": "HTTP Error 403: Forbidden",
+          "checkedAt": "2026-11-29T05:35:40.704304+00:00"
+        }
+      },
+      "gaps": [
+        "Report collector not connected; official link only.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed.",
+        "Official map page could not be fetched from audit environment; link verified via official indexed page."
+      ]
+    },
+    {
+      "id": "ikon-wy-jackson-hole-mountain-resort",
+      "name": "Jackson Hole Mountain Resort",
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.jacksonhole.com/mountain-report",
+          "bytes": 214882,
+          "checkedAt": "2026-11-29T05:33:15.049590+00:00"
+        },
+        "updatedAt": null,
+        "error": "Live report not connected",
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": null,
+        "baseDepthIn": null
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 27 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.wyoroad.info/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.wyoroad.info/",
+          "bytes": 22579,
+          "checkedAt": "2026-11-29T05:33:32.202630+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-wy-jackson-hole-mountain-resort",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:07.773Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.jacksonhole.com/maps/mountain-winter",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.jacksonhole.com/maps/mountain-winter",
+          "bytes": 187738,
+          "checkedAt": "2026-11-29T05:35:40.714852+00:00"
+        }
+      },
+      "gaps": [
+        "Report collector not connected; official link only.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-nm-taos-ski-valley",
+      "name": "Taos Ski Valley",
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skitaos.com/weather",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.skitaos.com",
+          "bytes": 259406,
+          "checkedAt": "2026-11-29T05:33:27.390375+00:00"
+        },
+        "updatedAt": null,
+        "error": "Live report not connected",
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": null,
+        "baseDepthIn": null
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skitaos.com/weather",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 26 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.skitaos.com/mountain",
+        "checkedAt": "2026-11-29"
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.nmroads.com/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.nmroads.com/",
+          "bytes": 3056,
+          "checkedAt": "2026-11-29T05:33:19.816030+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-nm-taos-ski-valley",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.603Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.skitaos.com/mountain",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.skitaos.com/mountain",
+          "bytes": 153964,
+          "checkedAt": "2026-11-29T05:35:40.582694+00:00"
+        }
+      },
+      "gaps": [
+        "Report collector not connected; official link only.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-vt-killington",
+      "name": "Killington",
+      "report": {
+        "provider": "killington-page",
+        "sourceUrl": "https://killington.com/mountain-report",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://killington.com/mountain-report",
+          "bytes": 122059,
+          "checkedAt": "2026-11-29T05:33:04.787795+00:00"
+        },
+        "updatedAt": "2026-11-15T15:44:00.000Z",
+        "error": null,
+        "liftsOpen": 3,
+        "liftsTotal": 19,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": null
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://killington.com/mountain-report",
+        "checkedAt": "2026-11-28T21:21:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://newengland511.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://newengland511.org/",
+          "bytes": 194265,
+          "checkedAt": "2026-11-29T05:33:08.254244+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-vt-killington",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.482Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://killington.com/winter-trail-map",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://killington.com/winter-trail-map",
+          "bytes": 82635,
+          "checkedAt": "2026-11-29T05:33:04.706976+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-bc-revelstoke-mountain-resort",
+      "name": "Revelstoke Mountain Resort",
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+          "bytes": 159338,
+          "checkedAt": "2026-11-29T05:33:23.070920+00:00"
+        },
+        "updatedAt": null,
+        "error": "Live report not connected",
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": null,
+        "baseDepthIn": null
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 5 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.drivebc.ca/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.drivebc.ca/",
+          "bytes": 3966,
+          "checkedAt": "2026-11-29T05:33:15.968791+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-bc-revelstoke-mountain-resort",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.482Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+          "bytes": 137397,
+          "checkedAt": "2026-11-29T05:33:22.722859+00:00"
+        }
+      },
+      "gaps": [
+        "Report collector not connected; official link only.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-qc-tremblant",
+      "name": "Tremblant",
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.tremblant.ca",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://mtnpowder.com/feed/",
+          "bytes": 2388504,
+          "checkedAt": "2026-11-29T05:33:08.239560+00:00"
+        },
+        "updatedAt": "2026-11-28T07:18:31-0500",
+        "error": null,
+        "liftsOpen": 4,
+        "liftsTotal": 15,
+        "liftsBasis": "daytime-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 0
+      },
+      "status": {
+        "state": "open",
+        "label": "Open \u00b7 reported",
+        "sourceUrl": "https://www.tremblant.ca",
+        "checkedAt": "2026-11-28T07:18:31-0500",
+        "note": ""
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.quebec511.info/",
+        "sourceCheck": {
+          "error": "HTTP Error 403: Forbidden",
+          "checkedAt": "2026-11-29T05:33:22.671471+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-qc-tremblant",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.482Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.tremblant.ca/mountain-village/maps",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.tremblant.ca/mountain-village/maps",
+          "bytes": 212,
+          "checkedAt": "2026-11-29T05:33:29.346332+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-ab-banff-sunshine",
+      "name": "Banff Sunshine",
+      "report": {
+        "provider": "skibig3-xml",
+        "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://xml.skibanff.com/",
+          "bytes": 1813,
+          "checkedAt": "2026-11-29T05:33:32.303710+00:00"
+        },
+        "updatedAt": "2026-11-28T16:18:39.000Z",
+        "error": null,
+        "liftsOpen": 5,
+        "liftsTotal": 12,
+        "liftsBasis": "daytime-report",
+        "newSnow24In": 0.8,
+        "baseDepthIn": 13.8
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://511.alberta.ca/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://511.alberta.ca/",
+          "bytes": 191063,
+          "checkedAt": "2026-11-29T05:33:04.935284+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-ab-banff-sunshine",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.489Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+          "bytes": 184150,
+          "checkedAt": "2026-11-29T05:33:23.286397+00:00"
+        }
+      },
+      "gaps": [
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "ikon-ab-lake-louise-ski-resort",
+      "name": "Lake Louise Ski Resort",
+      "report": {
+        "provider": "louise-page",
+        "sourceUrl": "https://www.skilouise.com/snow-conditions/",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.skilouise.com/snow-conditions/",
+          "bytes": 286865,
+          "checkedAt": "2026-11-29T05:33:25.718612+00:00"
+        },
+        "updatedAt": "2026-11-28T15:32:00.000Z",
+        "error": null,
+        "liftsOpen": 6,
+        "liftsTotal": null,
+        "liftsBasis": "daytime-report",
+        "newSnow24In": 0.8,
+        "baseDepthIn": 10.2
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skilouise.com/snow-conditions/",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://511.alberta.ca/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://511.alberta.ca/",
+          "bytes": 191063,
+          "checkedAt": "2026-11-29T05:33:04.935284+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "ikon-ab-lake-louise-ski-resort",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.778Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.skilouise.com/explore-winter/winter-ski-ride/lift-runs-parks-status/",
+        "officialCheck": null
+      },
+      "gaps": [
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "epic-co-vail",
+      "name": "Vail",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 477968,
+          "checkedAt": "2026-11-29T05:33:30.498607+00:00"
+        },
+        "updatedAt": "2026-11-28T12:36:00.000Z",
+        "error": null,
+        "liftsOpen": 7,
+        "liftsTotal": 34,
+        "liftsBasis": "official-report",
+        "newSnow24In": 4,
+        "baseDepthIn": 18
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:32:30.477Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.vail.com/the-mountain/about-the-mountain/mountain-info",
+        "checkedAt": "2026-11-22"
+      },
+      "roads": {
+        "provider": "cotrip",
+        "sourceUrl": "https://www.cotrip.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.cotrip.org/",
+          "bytes": 9619,
+          "checkedAt": "2026-11-29T05:33:14.379898+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "epic-co-vail",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 7,
+          "notices": 18,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.029Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 389,
+        "liftFeatures": 32,
+        "officialUrl": "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "bytes": 296286,
+          "checkedAt": "2026-11-29T05:33:29.091453+00:00"
+        }
+      },
+      "gaps": []
+    },
+    {
+      "id": "epic-co-breckenridge",
+      "name": "Breckenridge",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 435390,
+          "checkedAt": "2026-11-29T05:33:11.850586+00:00"
+        },
+        "updatedAt": "2026-11-28T12:30:00.000Z",
+        "error": null,
+        "liftsOpen": 19,
+        "liftsTotal": 35,
+        "liftsBasis": "official-report",
+        "newSnow24In": 2,
+        "baseDepthIn": 18
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:31:42.816Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.breckenridge.com/-/aemasset/digital-experience-assets-library/destination-resorts/breckenridge/mountain-operations/winter-2026-2027/20261103_BR_winter-trail_map_001.pdf",
+        "checkedAt": "2026-11-22"
+      },
+      "roads": {
+        "provider": "cotrip",
+        "sourceUrl": "https://www.cotrip.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.cotrip.org/",
+          "bytes": 9619,
+          "checkedAt": "2026-11-29T05:33:14.379898+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "epic-co-breckenridge",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 10,
+          "notices": 23,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.230Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 283,
+        "liftFeatures": 35,
+        "officialUrl": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "bytes": 298613,
+          "checkedAt": "2026-11-29T05:33:11.598752+00:00"
+        }
+      },
+      "gaps": []
+    },
+    {
+      "id": "epic-co-telluride",
+      "name": "Telluride",
+      "report": {
+        "provider": "wordpress-snow-page",
+        "sourceUrl": "https://tellurideskiresort.com/snow-report/",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://tellurideskiresort.com/snow-report/",
+          "bytes": 302809,
+          "checkedAt": "2026-11-29T05:33:11.352190+00:00"
+        },
+        "updatedAt": "2026-11-29T05:33:00.000Z",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": null,
+        "liftsBasis": null,
+        "newSnow24In": 0,
+        "baseDepthIn": 20
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://tellurideskiresort.com/snow-report/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 5 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://tellurideskiresort.com/wp-content/uploads/2425_TSR_Trail-Map_web.pdf",
+        "checkedAt": "2026-11-22"
+      },
+      "roads": {
+        "provider": "cotrip",
+        "sourceUrl": "https://www.cotrip.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.cotrip.org/",
+          "bytes": 9619,
+          "checkedAt": "2026-11-29T05:33:14.379898+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "epic-co-telluride",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 5,
+          "notices": 15,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:09.230Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 213,
+        "liftFeatures": 19,
+        "officialUrl": "https://tellurideskiresort.com/mountain/",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://tellurideskiresort.com/mountain/",
+          "bytes": 258928,
+          "checkedAt": "2026-11-29T05:33:08.773966+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+      ]
+    },
+    {
+      "id": "epic-ut-park-city",
+      "name": "Park City",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/weather-report.aspx",
+          "bytes": 496290,
+          "checkedAt": "2026-11-29T05:33:22.498554+00:00"
+        },
+        "updatedAt": "2026-11-28T12:16:00.000Z",
+        "error": null,
+        "liftsOpen": 8,
+        "liftsTotal": 44,
+        "liftsBasis": "official-report",
+        "newSnow24In": 2,
+        "baseDepthIn": 20
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:30:16.314Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": true,
+        "sourceUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/mountain-info.aspx",
+        "checkedAt": "2026-11-21"
+      },
+      "roads": {
+        "provider": "udot",
+        "sourceUrl": "https://udottraffic.utah.gov/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://udottraffic.utah.gov/",
+          "bytes": 179705,
+          "checkedAt": "2026-11-29T05:33:08.594310+00:00"
+        },
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "epic-ut-park-city",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 20,
+          "notices": 60,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:06.643Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 524,
+        "liftFeatures": 41,
+        "officialUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map",
+          "bytes": 304387,
+          "checkedAt": "2026-11-29T05:33:21.778608+00:00"
+        }
+      },
+      "gaps": []
+    },
+    {
+      "id": "epic-ca-heavenly",
+      "name": "Heavenly",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 424422,
+          "checkedAt": "2026-11-29T05:33:25.758707+00:00"
+        },
+        "updatedAt": "2026-11-28T14:47:00.000Z",
+        "error": null,
+        "liftsOpen": 10,
+        "liftsTotal": 27,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 20
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:28:21.089Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "caltrans",
+        "liveAdapter": true,
+        "productionCheck": {
+          "id": "epic-ca-heavenly",
+          "httpStatus": 200,
+          "live": true,
+          "routes": 2,
+          "notices": 3,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.345Z"
+        }
+      },
+      "map": {
+        "local": true,
+        "features": 193,
+        "liftFeatures": 24,
+        "officialUrl": "https://www.skiheavenly.com/the-mountain/about-the-mountain/trail-map.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.skiheavenly.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "bytes": 296661,
+          "checkedAt": "2026-11-29T05:33:25.442295+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals."
+      ]
+    },
+    {
+      "id": "epic-vt-stowe",
+      "name": "Stowe",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 409293,
+          "checkedAt": "2026-11-29T05:33:27.506737+00:00"
+        },
+        "updatedAt": "2026-11-28T19:25:00.000Z",
+        "error": null,
+        "liftsOpen": 4,
+        "liftsTotal": 12,
+        "liftsBasis": "official-report",
+        "newSnow24In": 2,
+        "baseDepthIn": 12
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:28:05.172Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://newengland511.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://newengland511.org/",
+          "bytes": 194265,
+          "checkedAt": "2026-11-29T05:33:08.254244+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "epic-vt-stowe",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.276Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx",
+          "bytes": 292096,
+          "checkedAt": "2026-11-29T05:33:27.298461+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "epic-vt-okemo",
+      "name": "Okemo",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 412855,
+          "checkedAt": "2026-11-29T05:33:20.222823+00:00"
+        },
+        "updatedAt": "2026-06-23T22:24:00.000Z",
+        "error": null,
+        "liftsOpen": 2,
+        "liftsTotal": 21,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 0
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "checkedAt": "2026-11-29T05:25:29.404Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://newengland511.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://newengland511.org/",
+          "bytes": 194265,
+          "checkedAt": "2026-11-29T05:33:08.254244+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "epic-vt-okemo",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.278Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx",
+          "bytes": 290314,
+          "checkedAt": "2026-11-29T05:33:19.790593+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "epic-vt-mount-snow",
+      "name": "Mount Snow",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+          "bytes": 422313,
+          "checkedAt": "2026-11-29T05:33:18.386691+00:00"
+        },
+        "updatedAt": "2026-11-28T11:33:00.000Z",
+        "error": null,
+        "liftsOpen": null,
+        "liftsTotal": 19,
+        "liftsBasis": null,
+        "newSnow24In": 0,
+        "baseDepthIn": 0
+      },
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 25 (tentative)."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://newengland511.org/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://newengland511.org/",
+          "bytes": 194265,
+          "checkedAt": "2026-11-29T05:33:08.254244+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "epic-vt-mount-snow",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.275Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx",
+          "bytes": 305144,
+          "checkedAt": "2026-11-29T05:33:18.210697+00:00"
+        }
+      },
+      "gaps": [
+        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
+        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    },
+    {
+      "id": "epic-bc-whistler-blackcomb",
+      "name": "Whistler Blackcomb",
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "capture": {
+          "status": 200,
+          "finalUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "bytes": 498356,
+          "checkedAt": "2026-11-29T05:33:31.258796+00:00"
+        },
+        "updatedAt": "2026-11-28T22:02:00.000Z",
+        "error": null,
+        "liftsOpen": 12,
+        "liftsTotal": null,
+        "liftsBasis": "official-report",
+        "newSnow24In": 0,
+        "baseDepthIn": 37
+      },
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-29T05:26:56.706Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "terrain": {
+        "officialFacts": false,
+        "sourceUrl": null,
+        "checkedAt": null
+      },
+      "roads": {
+        "provider": "link",
+        "sourceUrl": "https://www.drivebc.ca/",
+        "sourceCheck": {
+          "status": 200,
+          "finalUrl": "https://www.drivebc.ca/",
+          "bytes": 3966,
+          "checkedAt": "2026-11-29T05:33:15.968791+00:00"
+        },
+        "liveAdapter": false,
+        "productionCheck": {
+          "id": "epic-bc-whistler-blackcomb",
+          "httpStatus": 200,
+          "live": false,
+          "routes": 0,
+          "notices": 0,
+          "error": null,
+          "availability": null,
+          "checkedAt": "2026-11-29T05:37:11.280Z"
+        }
+      },
+      "map": {
+        "local": false,
+        "features": 0,
+        "liftFeatures": 0,
+        "officialUrl": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+        "officialCheck": {
+          "status": 200,
+          "finalUrl": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+          "bytes": 325651,
+          "checkedAt": "2026-11-29T05:33:30.778553+00:00"
+        }
+      },
+      "gaps": [
+        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Interactive basic map still needed.",
+        "Roads currently use official links; no connected live route feed."
+      ]
+    }
+  ],
+  "summary": {
+    "resorts": 25,
+    "acceptedLiftCounts": 15,
+    "confirmedOperatingStatuses": 12,
+    "connectedReportCollectors": 21,
+    "liveRoadReports": 13,
+    "officialMapLinks": 25,
+    "basicMaps": 11,
+    "officialTerrainFacts": 11
+  }
+}

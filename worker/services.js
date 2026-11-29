@@ -119,6 +119,7 @@ const resortServices=(()=>{
   if(/(?:^(?:closed)|(?:we(?:'re| are)|(?:resort|mountain|ski area) is) (?:now )?closed) for (?:the )?(?:\d{4}(?:[\/–-]\d{2,4})? )?(?:winter )?season/i.test(plain))status='Closed for season';
   else if(/(?:we(?:'re| are)|(?:resort|mountain) is) (?:now )?open for (?:the |our )?(?:\d{4}(?:[\/–-]\d{2,4})? )?(?:winter )?season/i.test(plain))status='Season Open';
   else if(/^open$/i.test(r.OperatingStatus||'')&&numeric(s.TotalOpenTrails)>0)status='Open';
+  else if(/^closed$/i.test(r.OperatingStatus||'')&&numeric(s.TotalOpenTrails)>0&&/(?:ski(?:ing|ers)?|snowboard(?:ing|ers)?|winter operations|open trails)/i.test(plain)&&(r.MountainAreas||[]).some(a=>(a.Trails||[]).some(t=>/^open$/i.test(t.Status||'')&&/^(?:novice|easy|easiest|beginner|intermediate|advanced|expert|extreme|difficult|very difficult|most difficult)$/i.test(t.Difficulty||''))))status='Season Open';
   else if(/^(?:preseason|pre-season|temporarily closed|on hold|delayed|closed for season)$/i.test(r.OperatingStatus||''))status=r.OperatingStatus;
   return {reportMessage:message.slice(0,800),...(status?{operatingStatus:status,statusUpdatedAt:s.LastUpdate,statusSourceUrl:sourceUrl}: {})};
  }

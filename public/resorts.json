@@ -56,7 +56,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/bear-mountain.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/bear-mountain.geojson"
@@ -89,7 +89,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/snow-summit.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/snow-summit.geojson"
@@ -122,7 +122,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/snow-valley.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/snow-valley.geojson"
@@ -155,7 +155,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/june-mountain.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/june-mountain.geojson"
@@ -187,14 +187,38 @@
         "osmDate": "2026-11-19",
         "dataset": "./data/maps/mammoth-mountain.geojson",
         "provider": "OpenSkiData / OpenSkiMap.org",
-        "attribution": "Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who’s On First, © Mapterhorn"
+        "attribution": "Data from OpenSkiData / OpenSkiMap.org, \u00a9 OpenStreetMap contributors (ODbL), Skimap.org, Who\u2019s On First, \u00a9 Mapterhorn"
       },
       "trailMap": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
       "trailMapVerified": "2026-11-20",
       "map": {
         "data": "./data/maps/mammoth-mountain.geojson"
       },
-      "directionsQuery": "Mammoth Mountain Main Lodge, Mammoth Lakes, California"
+      "directionsQuery": "Mammoth Mountain Main Lodge, Mammoth Lakes, California",
+      "officialTerrain": {
+        "provider": "Official resort website",
+        "sourceUrl": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+        "checkedAt": "2026-11-29",
+        "note": "Resort-published mountain statistics.",
+        "stats": [
+          {
+            "value": "3,500+",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "3,100 ft",
+            "label": "Vertical rise"
+          },
+          {
+            "value": "180",
+            "label": "Named trails"
+          },
+          {
+            "value": "25",
+            "label": "Lifts"
+          }
+        ]
+      }
     },
     {
       "id": "ikon-ca-palisades-tahoe",
@@ -223,7 +247,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/palisades-tahoe.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/palisades-tahoe.geojson"
@@ -256,7 +280,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/sierra-at-tahoe.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/sierra-at-tahoe.geojson"
@@ -289,7 +313,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/crystal-mountain.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/crystal-mountain.geojson"
@@ -322,7 +346,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/the-summit-at-snoqualmie.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/the-summit-at-snoqualmie.geojson"
@@ -356,7 +380,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/alpental.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/alpental.geojson"
@@ -389,7 +413,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/mt-bachelor.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/mt-bachelor.geojson"
@@ -416,6 +440,31 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
+      },
+      "trailMap": "https://www.schweitzer.com/mountain-info/maps",
+      "officialTerrain": {
+        "provider": "Official resort website",
+        "sourceUrl": "https://www.schweitzer.com/discover-schweitzer/stats-and-info",
+        "checkedAt": "2026-11-29",
+        "note": "Resort-published mountain statistics.",
+        "stats": [
+          {
+            "value": "2,900",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "2,400 ft",
+            "label": "Vertical drop"
+          },
+          {
+            "value": "92",
+            "label": "Trails"
+          },
+          {
+            "value": "10",
+            "label": "Lifts"
+          }
+        ]
       }
     },
     {
@@ -439,7 +488,8 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.sunvalley.com/the-mountain/maps-guides/"
     },
     {
       "id": "ikon-id-dollar-mountain",
@@ -519,7 +569,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-alta-ski-area.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-alta-ski-area.geojson"
@@ -565,7 +615,7 @@
         "provider": "Brighton Resort",
         "sourceUrl": "https://www.brightonresort.com/about",
         "checkedAt": "2026-11-21",
-        "note": "6 chairlifts + 2 surface lifts · 5 terrain parks."
+        "note": "6 chairlifts + 2 surface lifts \u00b7 5 terrain parks."
       },
       "terrain": {
         "runs": 96,
@@ -579,7 +629,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-brighton.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-brighton.geojson"
@@ -642,7 +692,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-deer-valley-resort.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-deer-valley-resort.geojson"
@@ -705,7 +755,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-snowbasin.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-snowbasin.geojson"
@@ -753,7 +803,7 @@
         "provider": "Visit Utah",
         "sourceUrl": "https://www.visitutah.com/places-to-go/utah-ski-resorts/snowbird",
         "checkedAt": "2026-11-21",
-        "note": "Terrain figures from Utah’s official tourism office; map supplied by Snowbird."
+        "note": "Terrain figures from Utah\u2019s official tourism office; map supplied by Snowbird."
       },
       "terrain": {
         "runs": 209,
@@ -769,7 +819,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-snowbird.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-snowbird.geojson"
@@ -830,7 +880,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-ut-solitude-mountain-resort.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-ut-solitude-mountain-resort.geojson"
@@ -871,7 +921,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/ikon-co-arapahoe-basin.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-arapahoe-basin.geojson"
@@ -951,7 +1001,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-aspen-mountain.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-aspen-mountain.geojson"
@@ -1011,7 +1061,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-aspen-highlands.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-aspen-highlands.geojson"
@@ -1072,7 +1122,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-buttermilk.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-buttermilk.geojson"
@@ -1133,7 +1183,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-snowmass.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-snowmass.geojson"
@@ -1194,7 +1244,7 @@
         "osmDate": "2026-11-22",
         "dataset": "./data/maps/ikon-co-copper-mountain-resort.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-copper-mountain-resort.geojson"
@@ -1252,7 +1302,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-eldora-mountain-resort.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-eldora-mountain-resort.geojson"
@@ -1315,7 +1365,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/ikon-co-steamboat.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-steamboat.geojson"
@@ -1377,7 +1427,7 @@
         "osmDate": "2026-11-22",
         "dataset": "./data/maps/ikon-co-winter-park-resort.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/ikon-co-winter-park-resort.geojson"
@@ -1404,7 +1454,8 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.bigskyresort.com/trail-maps"
     },
     {
       "id": "ikon-wy-jackson-hole-mountain-resort",
@@ -1427,7 +1478,8 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.jacksonhole.com/maps/mountain-winter"
     },
     {
       "id": "ikon-nm-taos-ski-valley",
@@ -1449,6 +1501,27 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
+      },
+      "trailMap": "https://www.skitaos.com/mountain",
+      "officialTerrain": {
+        "provider": "Official resort website",
+        "sourceUrl": "https://www.skitaos.com/mountain",
+        "checkedAt": "2026-11-29",
+        "note": "Resort-published mountain statistics.",
+        "stats": [
+          {
+            "value": "1,294",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "3,131 ft",
+            "label": "Vertical drop"
+          },
+          {
+            "value": "13",
+            "label": "Lifts"
+          }
+        ]
       }
     },
     {
@@ -2062,7 +2135,8 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.skilouise.com/explore-winter/winter-ski-ride/lift-runs-parks-status/"
     },
     {
       "id": "ikon-ab-mt-norquay",
@@ -2126,7 +2200,7 @@
         "osmDate": "2026-11-22",
         "dataset": "./data/maps/epic-co-vail.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-vail.geojson"
@@ -2209,7 +2283,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/epic-co-beaver-creek.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-beaver-creek.geojson"
@@ -2272,7 +2346,7 @@
         "osmDate": "2026-11-22",
         "dataset": "./data/maps/epic-co-breckenridge.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-breckenridge.geojson"
@@ -2335,7 +2409,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/epic-co-keystone.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-keystone.geojson"
@@ -2397,7 +2471,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/epic-co-crested-butte.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-crested-butte.geojson"
@@ -2459,7 +2533,7 @@
         "osmDate": "2026-11-23",
         "dataset": "./data/maps/epic-co-telluride.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-co-telluride.geojson"
@@ -2507,7 +2581,7 @@
         "provider": "Park City Mountain",
         "sourceUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/mountain-info.aspx",
         "checkedAt": "2026-11-21",
-        "note": "Terrain mix: 8% beginner · 42% intermediate · 50% advanced."
+        "note": "Terrain mix: 8% beginner \u00b7 42% intermediate \u00b7 50% advanced."
       },
       "terrain": {
         "runs": 483,
@@ -2522,7 +2596,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/epic-ut-park-city.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/epic-ut-park-city.geojson"
@@ -2554,7 +2628,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/heavenly.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/heavenly.geojson"
@@ -2586,7 +2660,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/kirkwood.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/kirkwood.geojson"
@@ -2618,7 +2692,7 @@
         "osmDate": "2026-11-20",
         "dataset": "./data/maps/northstar-california.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/northstar-california.geojson"
@@ -2652,7 +2726,7 @@
         "osmDate": "2026-11-21",
         "dataset": "./data/maps/stevens-pass.geojson",
         "provider": "OpenStreetMap",
-        "attribution": "© OpenStreetMap contributors · ODbL"
+        "attribution": "\u00a9 OpenStreetMap contributors \u00b7 ODbL"
       },
       "map": {
         "data": "./data/maps/stevens-pass.geojson"
