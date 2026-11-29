@@ -1407,7 +1407,15 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
-        "feedName": "Deer Valley"
+        "feedName": "Deer Valley",
+        "statusNotice": {
+          "sourceUrl": "https://www.deervalley.com/discover-deer-valley/winter",
+          "openingDate": "2026-12-05",
+          "previewDate": "2026-12-02",
+          "confirmPattern": "Saturday, December 5, 2026",
+          "timeZone": "America/Denver",
+          "note": "Public opening December 5. Deer Valley season-passholder days December 2\u20134; conditions permitting."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2121,8 +2129,11 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.bigskyresort.com/current-conditions"
+        "provider": "official-status-page",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions",
+        "statusNotice": {
+          "openPattern": "We(?:'re| are) Open for the Season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2219,8 +2230,11 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.skitaos.com/weather"
+        "provider": "taos-page",
+        "sourceUrl": "https://www.skitaos.com/weather",
+        "statusNotice": {
+          "openPattern": "We are open for the Winter 27 season"
+        }
       },
       "cameras": {
         "provider": "link",
@@ -3205,8 +3219,14 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/"
+        "provider": "official-status-page",
+        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+        "statusNotice": {
+          "openingDate": "2026-12-05",
+          "confirmPattern": "Opening Day is set for Saturday, December 5",
+          "timeZone": "America/Vancouver",
+          "note": "Resort-announced opening December 5; conditions permitting."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3868,7 +3888,13 @@
       },
       "report": {
         "provider": "wordpress-snow-page",
-        "sourceUrl": "https://tellurideskiresort.com/snow-report/"
+        "sourceUrl": "https://tellurideskiresort.com/snow-report/",
+        "statusNotice": {
+          "openingDate": "2026-12-05",
+          "confirmPattern": "Winter 2026[\u2013-]27 target opening December 5\\s*(?:th)?\\s*,?\\s*2026",
+          "timeZone": "America/Denver",
+          "note": "Resort target opening December 5; conditions permitting. Town gondola is separate from ski operations."
+        }
       },
       "cameras": {
         "provider": "html-embeds",

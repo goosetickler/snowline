@@ -8,12 +8,14 @@
     "mtnpowder": 18,
     "sierra-page": 1,
     "vail-page": 33,
-    "link": 25,
+    "link": 22,
     "holding-page": 3,
     "alta-page": 1,
     "boyne-print": 6,
     "dor-markdown": 3,
     "aspen-json": 4,
+    "official-status-page": 2,
+    "taos-page": 1,
     "killington-page": 1,
     "panorama-page": 1,
     "sunpeaks-page": 1,
@@ -46,5 +48,11 @@
       "epic-co-crested-butte"
     ],
     "note": "Shared status reconciliation now checks identified winter trails and source-specific status timestamps. Camera discovery includes provider page-data, HDRelay, IPCamLive, Roundshot and verified Steamboat YouTube fallbacks. Discovery is not a guarantee that playback is online."
+  },
+  "statusFollowup": {
+    "auditedResorts": 25,
+    "confirmedStatuses": 21,
+    "acceptedLiftCounts": 18,
+    "note": "Includes preseason and explicit winter-report status. Two adapters provide status only; configured collectors do not guarantee usable snow/lift measurements."
   }
 }

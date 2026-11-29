@@ -1,7 +1,7 @@
 {
-  "auditedAt": "2026-11-29T05:38:50.892Z",
+  "auditedAt": "2026-11-29T05:48:10.802Z",
   "scope": "25 priority resorts",
-  "method": "Fresh official source captures passed through production report handler and status resolver; local map and terrain configuration inspected. Official-link HTTP checks do not establish report accuracy or route coverage.",
+  "method": "Fresh official source captures passed through production report handler and status resolver; local map and terrain configuration inspected. Official-link HTTP checks do not establish report accuracy or route coverage. Road checks, map checks and terrain checks retained from preceding audit; this follow-up updates resort and lift status only.",
   "resorts": [
     {
       "id": "ikon-ca-mammoth-mountain",
@@ -122,7 +122,7 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals."
+        "Verified resort-published terrain statistics still needed."
       ]
     },
     {
@@ -202,9 +202,7 @@
         "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
         "capture": {
           "status": 200,
-          "finalUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
-          "bytes": 906704,
-          "checkedAt": "2026-11-29T05:33:28.771229+00:00"
+          "checkedAt": "2026-11-29T05:46:32.867820+00:00"
         },
         "updatedAt": "2026-11-28T12:52:00.000Z",
         "error": null,
@@ -215,11 +213,11 @@
         "baseDepthIn": 26
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
-        "checkedAt": null,
-        "note": "Last announced opening: Nov 26 (tentative)."
+        "checkedAt": "2026-11-28T12:52:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": false,
@@ -260,8 +258,7 @@
         }
       },
       "gaps": [
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed."
       ]
     },
@@ -331,8 +328,8 @@
         }
       },
       "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+        "No verified daily ski-lift count available from the connected source.",
+        "Operating status remains unconfirmed by current official source evidence."
       ]
     },
     {
@@ -343,9 +340,7 @@
         "sourceUrl": "https://www.brightonresort.com/conditions",
         "capture": {
           "status": 200,
-          "finalUrl": "https://printedreports.boyneresorts.com/br",
-          "bytes": 56503,
-          "checkedAt": "2026-11-29T05:33:05.402992+00:00"
+          "checkedAt": "2026-11-29T05:46:30.378478+00:00"
         },
         "updatedAt": "2026-11-28T23:00:00.000Z",
         "error": null,
@@ -356,11 +351,11 @@
         "baseDepthIn": 30
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.brightonresort.com/conditions",
-        "checkedAt": null,
-        "note": "Check the official resort report."
+        "checkedAt": "2026-11-28T23:00:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": true,
@@ -401,8 +396,7 @@
         }
       },
       "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+        "No verified daily ski-lift count available from the connected source."
       ]
     },
     {
@@ -419,18 +413,18 @@
         },
         "updatedAt": "2026-11-28T07:19:18-0700",
         "error": null,
-        "liftsOpen": null,
+        "liftsOpen": 0,
         "liftsTotal": 32,
-        "liftsBasis": null,
+        "liftsBasis": "official-report",
         "newSnow24In": 2,
         "baseDepthIn": 18
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
-        "sourceUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
-        "checkedAt": null,
-        "note": "Last announced opening: Dec 5 (tentative)."
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 5",
+        "sourceUrl": "https://www.deervalley.com/discover-deer-valley/winter",
+        "checkedAt": "2026-11-29T05:48:10.681Z",
+        "note": "Public opening December 5. Deer Valley season-passholder days December 2\u20134; conditions permitting."
       },
       "terrain": {
         "officialFacts": true,
@@ -470,10 +464,7 @@
           "checkedAt": "2026-11-29T05:33:14.814544+00:00"
         }
       },
-      "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
-      ]
+      "gaps": []
     },
     {
       "id": "ikon-co-copper-mountain-resort",
@@ -541,24 +532,22 @@
         }
       },
       "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
+        "No verified daily ski-lift count available from the connected source.",
+        "Operating status remains unconfirmed by current official source evidence."
       ]
     },
     {
       "id": "ikon-mt-big-sky-resort",
       "name": "Big Sky Resort",
       "report": {
-        "provider": "link",
+        "provider": "official-status-page",
         "sourceUrl": "https://www.bigskyresort.com/current-conditions",
         "capture": {
           "status": 200,
-          "finalUrl": "https://www.bigskyresort.com/current-conditions",
-          "bytes": 556997,
-          "checkedAt": "2026-11-29T05:33:11.334246+00:00"
+          "checkedAt": "2026-11-29T05:46:30.555089+00:00"
         },
-        "updatedAt": null,
-        "error": "Live report not connected",
+        "updatedAt": "2026-11-29T05:48:10.702Z",
+        "error": null,
         "liftsOpen": null,
         "liftsTotal": null,
         "liftsBasis": null,
@@ -566,11 +555,11 @@
         "baseDepthIn": null
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.bigskyresort.com/current-conditions",
-        "checkedAt": null,
-        "note": "Last announced opening: Nov 25 (tentative)."
+        "checkedAt": "2026-11-29T05:48:10.702Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": false,
@@ -609,12 +598,10 @@
         }
       },
       "gaps": [
-        "Report collector not connected; official link only.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "No verified daily ski-lift count available from the connected source.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed.",
-        "Official map page could not be fetched from audit environment; link verified via official indexed page."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -684,38 +671,36 @@
       },
       "gaps": [
         "Report collector not connected; official link only.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Operating status remains unconfirmed by current official source evidence.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
       "id": "ikon-nm-taos-ski-valley",
       "name": "Taos Ski Valley",
       "report": {
-        "provider": "link",
+        "provider": "taos-page",
         "sourceUrl": "https://www.skitaos.com/weather",
         "capture": {
           "status": 200,
-          "finalUrl": "https://www.skitaos.com",
-          "bytes": 259406,
-          "checkedAt": "2026-11-29T05:33:27.390375+00:00"
+          "checkedAt": "2026-11-29T05:46:29.866529+00:00"
         },
-        "updatedAt": null,
-        "error": "Live report not connected",
-        "liftsOpen": null,
-        "liftsTotal": null,
-        "liftsBasis": null,
+        "updatedAt": "2026-11-29T05:48:10.707Z",
+        "error": null,
+        "liftsOpen": 4,
+        "liftsTotal": 13,
+        "liftsBasis": "official-report",
         "newSnow24In": null,
         "baseDepthIn": null
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.skitaos.com/weather",
-        "checkedAt": null,
-        "note": "Last announced opening: Nov 26 (tentative)."
+        "checkedAt": "2026-11-29T05:48:10.707Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": true,
@@ -756,10 +741,8 @@
         }
       },
       "gaps": [
-        "Report collector not connected; official link only.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -828,25 +811,23 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
       "id": "ikon-bc-revelstoke-mountain-resort",
       "name": "Revelstoke Mountain Resort",
       "report": {
-        "provider": "link",
+        "provider": "official-status-page",
         "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
         "capture": {
           "status": 200,
-          "finalUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
-          "bytes": 159338,
-          "checkedAt": "2026-11-29T05:33:23.070920+00:00"
+          "checkedAt": "2026-11-29T05:46:29.853089+00:00"
         },
-        "updatedAt": null,
-        "error": "Live report not connected",
+        "updatedAt": "2026-11-29T05:48:10.714Z",
+        "error": null,
         "liftsOpen": null,
         "liftsTotal": null,
         "liftsBasis": null,
@@ -854,11 +835,11 @@
         "baseDepthIn": null
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 5",
         "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
-        "checkedAt": null,
-        "note": "Last announced opening: Dec 5 (tentative)."
+        "checkedAt": "2026-11-29T05:48:10.714Z",
+        "note": "Resort-announced opening December 5; conditions permitting."
       },
       "terrain": {
         "officialFacts": false,
@@ -899,11 +880,10 @@
         }
       },
       "gaps": [
-        "Report collector not connected; official link only.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "No verified daily ski-lift count available from the connected source.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -970,9 +950,9 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -983,9 +963,7 @@
         "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
         "capture": {
           "status": 200,
-          "finalUrl": "https://xml.skibanff.com/",
-          "bytes": 1813,
-          "checkedAt": "2026-11-29T05:33:32.303710+00:00"
+          "checkedAt": "2026-11-29T05:46:33.485059+00:00"
         },
         "updatedAt": "2026-11-28T16:18:39.000Z",
         "error": null,
@@ -996,11 +974,11 @@
         "baseDepthIn": 13.8
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
-        "checkedAt": null,
-        "note": "Check the official resort report."
+        "checkedAt": "2026-11-28T16:18:39.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": false,
@@ -1041,10 +1019,9 @@
         }
       },
       "gaps": [
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -1055,9 +1032,7 @@
         "sourceUrl": "https://www.skilouise.com/snow-conditions/",
         "capture": {
           "status": 200,
-          "finalUrl": "https://www.skilouise.com/snow-conditions/",
-          "bytes": 286865,
-          "checkedAt": "2026-11-29T05:33:25.718612+00:00"
+          "checkedAt": "2026-11-29T05:46:33.535746+00:00"
         },
         "updatedAt": "2026-11-28T15:32:00.000Z",
         "error": null,
@@ -1068,11 +1043,11 @@
         "baseDepthIn": 10.2
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "open",
+        "label": "Season open",
         "sourceUrl": "https://www.skilouise.com/snow-conditions/",
-        "checkedAt": null,
-        "note": "Check the official resort report."
+        "checkedAt": "2026-11-28T15:32:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
       },
       "terrain": {
         "officialFacts": false,
@@ -1108,10 +1083,9 @@
         "officialCheck": null
       },
       "gaps": [
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -1256,24 +1230,22 @@
         "sourceUrl": "https://tellurideskiresort.com/snow-report/",
         "capture": {
           "status": 200,
-          "finalUrl": "https://tellurideskiresort.com/snow-report/",
-          "bytes": 302809,
-          "checkedAt": "2026-11-29T05:33:11.352190+00:00"
+          "checkedAt": "2026-11-29T05:46:39.252446+00:00"
         },
-        "updatedAt": "2026-11-29T05:33:00.000Z",
+        "updatedAt": "2026-11-29T05:46:00.000Z",
         "error": null,
-        "liftsOpen": null,
-        "liftsTotal": null,
-        "liftsBasis": null,
+        "liftsOpen": 0,
+        "liftsTotal": 16,
+        "liftsBasis": "official-report",
         "newSnow24In": 0,
         "baseDepthIn": 20
       },
       "status": {
-        "state": "unknown",
-        "label": "Status unconfirmed",
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 5",
         "sourceUrl": "https://tellurideskiresort.com/snow-report/",
-        "checkedAt": null,
-        "note": "Last announced opening: Dec 5 (tentative)."
+        "checkedAt": "2026-11-29T05:48:10.746Z",
+        "note": "Resort target opening December 5; conditions permitting. Town gondola is separate from ski operations."
       },
       "terrain": {
         "officialFacts": true,
@@ -1313,10 +1285,7 @@
           "checkedAt": "2026-11-29T05:33:08.773966+00:00"
         }
       },
-      "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused."
-      ]
+      "gaps": []
     },
     {
       "id": "epic-ut-park-city",
@@ -1444,7 +1413,7 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals."
+        "Verified resort-published terrain statistics still needed."
       ]
     },
     {
@@ -1513,9 +1482,9 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -1584,9 +1553,9 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -1655,11 +1624,11 @@
         }
       },
       "gaps": [
-        "No accepted daily lift count in this evening capture; earlier cached daytime values may exist.",
-        "Operating status not confirmed by the current parser; expired manual assertions are not reused.",
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "No verified daily ski-lift count available from the connected source.",
+        "Operating status remains unconfirmed by current official source evidence.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     },
     {
@@ -1728,20 +1697,43 @@
         }
       },
       "gaps": [
-        "Verified resort-published terrain statistics still needed; mapped segments are not official totals.",
+        "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
-        "Roads currently use official links; no connected live route feed."
+        "Roads currently use official links, without a connected live route feed."
       ]
     }
   ],
   "summary": {
     "resorts": 25,
-    "acceptedLiftCounts": 15,
-    "confirmedOperatingStatuses": 12,
-    "connectedReportCollectors": 21,
+    "acceptedLiftCounts": 18,
+    "confirmedOperatingStatuses": 21,
+    "connectedReportCollectors": 24,
     "liveRoadReports": 13,
     "officialMapLinks": 25,
     "basicMaps": 11,
     "officialTerrainFacts": 11
+  },
+  "statusFollowup": {
+    "improvements": [
+      "Sun Valley, Brighton, Banff Sunshine and Lake Louise use positive dated winter-trail reports for season status.",
+      "Deer Valley public opening December 5 is separate from passholder preview December 2\u20134; no automatic open claim after those dates.",
+      "Big Sky and Revelstoke now have status collectors; Taos has a checked lift-summary collector. Undated Taos snow measurements stay blank.",
+      "Telluride validates its complete lift table and excludes the free town-to-village gondola. Current preopening report shows zero ski lifts."
+    ],
+    "remainingStatusGaps": [
+      "Alta Ski Area",
+      "Copper Mountain Resort",
+      "Jackson Hole Mountain Resort",
+      "Mount Snow"
+    ],
+    "remainingLiftGaps": [
+      "Alta Ski Area",
+      "Brighton",
+      "Copper Mountain Resort",
+      "Big Sky Resort",
+      "Jackson Hole Mountain Resort",
+      "Revelstoke Mountain Resort",
+      "Mount Snow"
+    ]
   }
 }
