@@ -1,0 +1,21 @@
+/* Optional 511 credentials stay server-side. Public report links always work. */
+const createRoadProviders=({read,cached})=>{
+ const linked=async(request,ctx,id,c)=>({resortId:id,provider:c.label||'Official roads',coverage:c.coverage||'Check the official highway service for current restrictions. Private resort access roads may require separate resort updates.',routes:[],sourceUrl:c.sourceUrl,sourceLabel:c.sourceLabel||'Open official road conditions',live:false});
+ function decode(line){const points=[];let i=0,lat=0,lon=0;while(i<line.length){const next=()=>{let value=0,shift=0,b;do{if(i>=line.length||shift>30)throw Error('Invalid geometry');b=line.charCodeAt(i++)-63;value|=(b&31)<<shift;shift+=5}while(b>=32);return value&1?~(value>>1):value>>1};lat+=next();lon+=next();points.push([lat/1e5,lon/1e5])}return points}
+ const api=(kind,keyName,url)=>async(request,ctx,id,c)=>{
+  if(!c.env?.[keyName])return {...await linked(request,ctx,id,c),availability:'Developer API key not configured'};
+  const data=await cached(request,ctx,'511-'+kind,120000,900000,async()=>{const u=new URL(url);u.searchParams.set('key',c.env[keyName]);u.searchParams.set('format','json');const feed=await read(u.href,true);if(!Array.isArray(feed))throw Error('Invalid 511 feed');return {feed}});
+  const [lat,lon]=c.coordinates||[],near=p=>Math.hypot((p[0]-lat)*111,(p[1]-lon)*111*Math.cos(lat*Math.PI/180))<35;
+  const selected=data.feed.filter(r=>{try{return (Array.isArray(r.EncodedPolyline)?r.EncodedPolyline:[r.EncodedPolyline]).filter(Boolean).some(s=>decode(s).some(near))}catch{return false}}).slice(0,20);
+  return {...await linked(request,ctx,id,c),live:true,checkedAt:data.fetchedAt,coverage:c.coverage+' Reports shown within approximately 35 km of the resort; this is not a full driving-route assessment.',routes:selected.map(r=>({id:String(r.Id),label:r.RoadwayName,chainStatus:'unknown',points:[],statusLabel:'Official road report',notices:[r.LocationDescription,r.RoadCondition||r['Overall Status'],r.WeatherCondition||r['Weather Conditions'],r.Restriction||r['Special Conditions']].filter(Boolean).map(text=>({text})),sourceUpdatedAt:Number.isFinite(r.LastUpdated)?new Date(r.LastUpdated*1000).toISOString():null,noticesCheckedAt:data.fetchedAt,noticesStale:data.stale||false,sourceUrl:c.sourceUrl}))};
+ };
+ const cotrip=async(request,ctx,id,c)=>{
+  if(!c.env?.COTRIP_API_KEY)return {...await linked(request,ctx,id,c),availability:'Developer API key not configured'};
+  const data=await cached(request,ctx,'cotrip-road-conditions-v1',120000,900000,async()=>{const url=new URL('https://data.cotrip.org/api/v1/roadConditions');url.searchParams.set('apiKey',c.env.COTRIP_API_KEY);const geo=await read(url.href,true);if(!Array.isArray(geo.features))throw Error('Invalid COtrip feed');return {features:geo.features}});
+  return {...await linked(request,ctx,id,c),live:true,checkedAt:data.fetchedAt,routes:coRoutes(data.features,c,data.fetchedAt,data.stale||false)};
+ };
+ function coRoutes(features,c,checkedAt,stale=false){const [lat,lon]=c.coordinates;const near=p=>Array.isArray(p)&&Math.hypot((p[1]-lat)*111,(p[0]-lon)*111*Math.cos(lat*Math.PI/180))<35;
+ return features.filter(f=>{const g=f.geometry;return g?.type==='LineString'?g.coordinates.some(near):g?.type==='MultiLineString'?g.coordinates.some(line=>line.some(near)):false}).map(f=>{const p=f.properties||{},conditions=(p.currentConditions||[]).filter(x=>(!x.startTime||x.startTime<=Date.now())&&(!x.endTime||x.endTime>Date.now()));const dates=conditions.map(x=>x.updateTime).filter(Number.isFinite);return {id:String(p.id),label:p.name||p.routeName||'Nearby highway',chainStatus:'unknown',points:[],statusLabel:'Official road report',notices:conditions.map(x=>({text:[x.sourceType==='NDFD'?'Road weather forecast:':null,x.conditionDescription,x.additionalData].filter(Boolean).join(' ')})),sourceUpdatedAt:dates.length?new Date(Math.max(...dates)).toISOString():null,noticesCheckedAt:checkedAt,noticesStale:stale,sourceUrl:c.sourceUrl}});
+ }
+ return {_coRoutes:coRoutes,cotrip,link:linked,udot:api('udot','UDOT_API_KEY','https://udottraffic.utah.gov/api/v3/get/roadconditions'),idaho511:api('idaho','IDAHO_511_API_KEY','https://511.idaho.gov/api/v3/get/winterroads')};
+};

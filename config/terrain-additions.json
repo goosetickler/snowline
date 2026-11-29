@@ -1,0 +1,625 @@
+{
+  "ikon-ak-alyeska-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-id-schweitzer": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-id-sun-valley": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-id-dollar-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-alta-ski-area": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-brighton": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-deer-valley-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-snowbasin": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-snowbird": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ut-solitude-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-arapahoe-basin": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-aspen-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-aspen-highlands": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-buttermilk": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-snowmass": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-copper-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-eldora-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-steamboat": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-co-winter-park-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-mt-big-sky-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-wy-jackson-hole-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-nm-taos-ski-valley": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-pa-blue-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-pa-camelback-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-mi-boyne-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-mi-the-highlands": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-mi-snowriver-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-wi-granite-peak-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-vt-killington": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-vt-pico-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-vt-stratton": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-vt-sugarbush-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-nh-loon-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-mn-lutsen-mountains": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-wv-snowshoe": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-me-sugarloaf": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-me-sunday-river": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-on-blue-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-cypress-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-panorama": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-red-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-revelstoke-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-silverstar-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-bc-sun-peaks-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-qc-le-massif-de-charlevoix": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-qc-tremblant": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ab-banff-sunshine": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ab-lake-louise-ski-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "ikon-ab-mt-norquay": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-vail": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-beaver-creek": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-breckenridge": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-keystone": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-crested-butte": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-co-telluride": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-ut-park-city": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-vt-stowe": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-vt-okemo": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-vt-mount-snow": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-nh-attitash": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-nh-crotched-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-nh-wildcat": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-nh-mount-sunapee": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-ny-hunter-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-mn-afton-alps": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-mi-mt-brighton": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-oh-mad-river-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-oh-alpine-valley": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-oh-boston-mills": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-oh-brandywine": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-wi-wilmot-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-mo-snow-creek": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-mo-hidden-valley": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-in-paoli-peaks": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-seven-springs": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-laurel-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-liberty-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-hidden-valley": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-jack-frost": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-big-boulder": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-roundtop-mountain": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-pa-whitetail-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-bc-whistler-blackcomb": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-bc-fernie-alpine-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-bc-kicking-horse-mountain-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-bc-kimberley-alpine-resort": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-ab-nakiska-ski-area": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-qc-mont-sainte-anne": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  },
+  "epic-qc-stoneham": {
+    "terrainAvailability": {
+      "status": "unavailable",
+      "reason": "Trail geometry has not been downloaded and verified for this resort.",
+      "operatingStatus": false
+    }
+  }
+}

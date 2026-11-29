@@ -1,0 +1,193 @@
+{
+  "checkedAt": "2026-11-22",
+  "resorts": [
+    {
+      "resortId": "ikon-co-arapahoe-basin",
+      "sourceUrl": "https://www.arapahoebasin.com/mountain-cams/",
+      "discoveredCameras": 4,
+      "names": [
+        "Snow Stake Time Lapse",
+        "A-Basin Summit",
+        "Black Mountain Lodge at Mid-Mountain",
+        "Pali + Molly Lifts"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-aspen-mountain",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/mountain-cams",
+      "discoveredCameras": 2,
+      "names": [
+        "Aspen Mountain",
+        "Power of Four"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-aspen-highlands",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/mountain-cams",
+      "discoveredCameras": null,
+      "names": [],
+      "playbackVerified": false,
+      "note": "Not verified by this audit; retained official camera page."
+    },
+    {
+      "resortId": "ikon-co-buttermilk",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/buttermilk/mountain-cams",
+      "discoveredCameras": null,
+      "names": [],
+      "playbackVerified": false,
+      "note": "Not verified by this audit; retained official camera page."
+    },
+    {
+      "resortId": "ikon-co-snowmass",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/mountain-cams",
+      "discoveredCameras": 3,
+      "names": [
+        "Snowmass - Sam's Knob",
+        "Snowmass - Elk Camp",
+        "Power of Four"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-copper-mountain-resort",
+      "sourceUrl": "https://www.coppercolorado.com/the-mountain/webcams/",
+      "discoveredCameras": 7,
+      "names": [
+        "Snow Stake Cam",
+        "Center Village HD Cam",
+        "Excelerator Cam",
+        "Super Bee HD Cam",
+        "Aerie Cam",
+        "Woodward Terrain Park Cam",
+        "Union Peak Cam"
+      ],
+      "playbackVerified": true,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-eldora-mountain-resort",
+      "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+      "discoveredCameras": 3,
+      "names": [
+        "Snow Stake",
+        "Alpenglow",
+        "Lower Mountain"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-steamboat",
+      "sourceUrl": "https://www.steamboat.com/the-mountain/live-cams",
+      "discoveredCameras": 2,
+      "names": [
+        "Mid-Mountain Snow Stake Cam",
+        "Steamboat Gondola Cam"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "ikon-co-winter-park-resort",
+      "sourceUrl": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+      "discoveredCameras": 5,
+      "names": [
+        "SNOW STAKE CAM Provides a visual of recent new snow accumulation.",
+        "BASE CAM View conditions at the resort and The Village from the top of West Portal Station.",
+        "lunch-rock",
+        "Camera 4",
+        "tubing-hill-cam"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-vail",
+      "sourceUrl": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "discoveredCameras": 5,
+      "names": [
+        "Sun Up Bowl Overlook",
+        "The Back Bowls",
+        "Gore Range",
+        "Eagle's Nest",
+        "Snow Stake Summit"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-beaver-creek",
+      "sourceUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "discoveredCameras": 9,
+      "names": [
+        "Snow Stake",
+        "Spruce",
+        "Red Buffalo",
+        "The Ritz-Carlton, Bachelor Gulch",
+        "McCoy Park",
+        "Talons Restaurant",
+        "Arrowhead Village",
+        "Village Cam",
+        "Village Ice Rink"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-breckenridge",
+      "sourceUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "discoveredCameras": 3,
+      "names": [
+        "Peak 9",
+        "Peak 8 view from Peak 9",
+        "Peak 7"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-keystone",
+      "sourceUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "discoveredCameras": 5,
+      "names": [
+        "Dercum Mountain",
+        "North Peak View",
+        "Bergman",
+        "River Run Camera",
+        "Lakeside Village"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-crested-butte",
+      "sourceUrl": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "discoveredCameras": 5,
+      "names": [
+        "Base Cam",
+        "Pow Cam",
+        "Official Snow Stake Camera",
+        "Umbrella Bar at Ten Peaks",
+        "Paradise Warming House"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    },
+    {
+      "resortId": "epic-co-telluride",
+      "sourceUrl": "https://tellurideskiresort.com/webcams/",
+      "discoveredCameras": 2,
+      "names": [
+        "Camera 1",
+        "SEE FOREVER WEBCAM"
+      ],
+      "playbackVerified": false,
+      "note": "Source catalog verified; playback depends on host availability."
+    }
+  ]
+}

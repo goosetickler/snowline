@@ -1,0 +1,27 @@
+Snow reports are manually written by employee's of Snowbird on a daily basis.
+The following text includes all of the data from Snowbird's most recent snow report.
+
+Report title: Snow Report 2026-11-28 16:00:00
+Published Date: 2026-11-28 16:00:00
+Author: Tucker Kavanagh
+
+**Snow Report Measurements:**
+Reported snow amount: 4
+Overnight snow amount: 0
+Base Depth: 37
+
+Written Report Information:
+**Resort Update:**
+
+The Gadzoom, Wilbere and Chickadee are scheduled to start spinning at 9 a.m., conditions permitting. The Aerial Tram and Little Cloud are expected to have a delayed opening due to high winds at upper elevations.
+
+All uphill travel is closed and early-season conditions exist. Please be aware of objects at or below the snow surface.
+
+**Snowbird's Snow Totals:**
+24 Hour Total: 4 inches
+48 Hour Total: 4 inches
+72 Hour Total: 4 inches
+7 Day Total: 4 inches
+30 Day Total: 65 inches
+Past Month Total: 63 inches
+Season Total: 84 inches

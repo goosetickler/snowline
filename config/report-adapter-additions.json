@@ -1,0 +1,89 @@
+{
+  "ikon-co-aspen-mountain": {
+    "provider": "aspen-json",
+    "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/snow-and-grooming-report",
+    "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenMountain"
+  },
+  "ikon-co-aspen-highlands": {
+    "provider": "aspen-json",
+    "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/snow-and-grooming-report",
+    "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenHighlands"
+  },
+  "ikon-co-buttermilk": {
+    "provider": "aspen-json",
+    "sourceUrl": "https://www.aspensnowmass.com/four-mountains/buttermilk/snow-and-grooming-report",
+    "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Buttermilk"
+  },
+  "ikon-co-snowmass": {
+    "provider": "aspen-json",
+    "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report",
+    "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Snowmass"
+  },
+  "ikon-ut-alta-ski-area": {
+    "provider": "alta-page",
+    "sourceUrl": "https://www.alta.com/weather"
+  },
+  "ikon-ut-snowbasin": {
+    "provider": "holding-page",
+    "sourceUrl": "https://www.snowbasin.com/the-mountain/mountain-report/",
+    "area": "snowbasin"
+  },
+  "ikon-id-sun-valley": {
+    "provider": "holding-page",
+    "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+    "area": "bald"
+  },
+  "ikon-id-dollar-mountain": {
+    "provider": "holding-page",
+    "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+    "area": "dollar"
+  },
+  "ikon-ut-brighton": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.brightonresort.com/conditions",
+    "feedUrl": "https://printedreports.boyneresorts.com/br",
+    "timeZone": "America/Denver"
+  },
+  "ikon-me-sunday-river": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.sundayriver.com/mountain-report",
+    "feedUrl": "https://printedreports.boyneresorts.com/sr",
+    "timeZone": "America/New_York"
+  },
+  "ikon-me-sugarloaf": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.sugarloaf.com/conditions-and-cams",
+    "feedUrl": "https://printedreports.boyneresorts.com/sl",
+    "timeZone": "America/New_York"
+  },
+  "ikon-nh-loon-mountain": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.loonmtn.com/conditions",
+    "feedUrl": "https://printedreports.boyneresorts.com/lm",
+    "timeZone": "America/New_York"
+  },
+  "ikon-mi-boyne-mountain": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.boynemountain.com/conditions",
+    "feedUrl": "https://printedreports.boyneresorts.com/bm",
+    "timeZone": "America/New_York"
+  },
+  "ikon-mi-the-highlands": {
+    "provider": "boyne-print",
+    "sourceUrl": "https://www.highlandsharborsprings.com/conditions",
+    "feedUrl": "https://printedreports.boyneresorts.com/th",
+    "timeZone": "America/New_York"
+  },
+  "ikon-ut-snowbird": {
+    "provider": "dor-markdown",
+    "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+    "feedUrl": "https://api.snowbird.com/api/v1/dor/agent-friendly/snow-reports",
+    "liftNames": [
+      "Gadzoom",
+      "Wilbere",
+      "Chickadee",
+      "Aerial Tram",
+      "Little Cloud"
+    ]
+  }
+}

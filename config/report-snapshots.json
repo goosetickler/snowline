@@ -1,0 +1,47 @@
+{
+  "epic-ca-heavenly": {
+    "resortId": "epic-ca-heavenly",
+    "resort": "Heavenly",
+    "source": "Resort report",
+    "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "updatedAt": "2026-11-20T06:52:00-08:00",
+    "liftsUpdatedAt": "2026-11-20T16:36:44.2513505-07:00",
+    "capturedAt": "2026-11-20T23:36:59.793963+00:00",
+    "newSnow24In": 8.0,
+    "newSnowLocation": "Resort reporting station",
+    "baseDepthIn": 25.0,
+    "baseDepthRangeIn": null,
+    "liftsOpen": 5,
+    "liftsTotal": 27
+  },
+  "epic-ca-kirkwood": {
+    "resortId": "epic-ca-kirkwood",
+    "resort": "Kirkwood",
+    "source": "Resort report",
+    "sourceUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "updatedAt": "2026-11-20T14:35:00-08:00",
+    "liftsUpdatedAt": "2026-11-20T16:30:07.2639595-07:00",
+    "capturedAt": "2026-11-20T23:37:01.328184+00:00",
+    "newSnow24In": 7.0,
+    "newSnowLocation": "Resort reporting station",
+    "baseDepthIn": 42.0,
+    "baseDepthRangeIn": null,
+    "liftsOpen": 0,
+    "liftsTotal": 13
+  },
+  "epic-ca-northstar-california": {
+    "resortId": "epic-ca-northstar-california",
+    "resort": "Northstar California",
+    "source": "Resort report",
+    "sourceUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+    "updatedAt": "2026-11-20T06:33:00-08:00",
+    "liftsUpdatedAt": "2026-11-20T16:31:42.3601756-07:00",
+    "capturedAt": "2026-11-20T23:36:59.541286+00:00",
+    "newSnow24In": 18.0,
+    "newSnowLocation": "Resort reporting station",
+    "baseDepthIn": 50.0,
+    "baseDepthRangeIn": null,
+    "liftsOpen": 7,
+    "liftsTotal": 19
+  }
+}

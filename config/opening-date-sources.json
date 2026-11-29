@@ -1,0 +1,621 @@
+{
+  "checkedAt": "2026-11-21T17:10:00Z",
+  "season": "2026/27",
+  "automaticallyRefreshed": false,
+  "notes": [
+    "Dated page snapshots, not live APIs.",
+    "The no-trailing-slash Ikon page returned an older November 19 version. Used the November 20 trailing-slash version.",
+    "OnTheSnow projected dates never establish open or closed status.",
+    "Individually verified resort notices override aggregate lists; Telluride December 5 retained instead of OnTheSnow November 26.",
+    "Alpental and Dollar Mountain are not assigned their parent resorts dates. Laurel Mountain has no matching row.",
+    "Blue Mountain Ontario/Pennsylvania and Hidden Valley Missouri/Pennsylvania use separate full resort IDs."
+  ],
+  "resorts": [
+    {
+      "resortId": "ikon-ca-mammoth-mountain",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-bear-mountain",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-snow-summit",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-snow-valley",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-june-mountain",
+      "listedValue": "12-19",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-palisades-tahoe",
+      "listedValue": "11-21",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ca-sierra-at-tahoe",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-ca-heavenly",
+      "listedValue": "11-20",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-ca-kirkwood",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-ca-northstar-california",
+      "listedValue": "11-20",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-wa-crystal-mountain",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-wa-the-summit-at-snoqualmie",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-or-mt-bachelor",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-wa-stevens-pass",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ak-alyeska-resort",
+      "listedValue": "11-28",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-id-schweitzer",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-id-sun-valley",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-alta-ski-area",
+      "listedValue": "11-20",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-brighton",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-deer-valley-resort",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-snowbasin",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-snowbird",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ut-solitude-mountain-resort",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-arapahoe-basin",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-aspen-mountain",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-aspen-highlands",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-buttermilk",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-snowmass",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-copper-mountain-resort",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-eldora-mountain-resort",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-steamboat",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-co-winter-park-resort",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-mt-big-sky-resort",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-wy-jackson-hole-mountain-resort",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-nm-taos-ski-valley",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-pa-blue-mountain-resort",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "ikon-pa-camelback-resort",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-mi-boyne-mountain",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-mi-the-highlands",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-mi-snowriver-mountain-resort",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-wi-granite-peak-resort",
+      "listedValue": "11-28",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-vt-killington",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-vt-pico-mountain",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-vt-stratton",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-vt-sugarbush-resort",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-nh-loon-mountain",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-mn-lutsen-mountains",
+      "listedValue": "11-28",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-wv-snowshoe",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-me-sugarloaf",
+      "listedValue": "11-20",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-me-sunday-river",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-on-blue-mountain",
+      "listedValue": "12-10",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-cypress-mountain",
+      "listedValue": "TBA",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-panorama",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-red-mountain",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-revelstoke-mountain-resort",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-silverstar-mountain",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-bc-sun-peaks-resort",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "ikon-qc-le-massif-de-charlevoix",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-qc-tremblant",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ab-banff-sunshine",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ab-lake-louise-ski-resort",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "ikon-ab-mt-norquay",
+      "listedValue": "OPEN",
+      "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-co-vail",
+      "listedValue": "11-13",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-co-beaver-creek",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-co-breckenridge",
+      "listedValue": "11-11",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-co-keystone",
+      "listedValue": "10-30",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-co-crested-butte",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-co-telluride",
+      "listedValue": "11-26",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-ut-park-city",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-vt-stowe",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-vt-okemo",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-vt-mount-snow",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-nh-attitash",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-nh-crotched-mountain",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-nh-wildcat",
+      "listedValue": "12-02",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-nh-mount-sunapee",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-ny-hunter-mountain",
+      "listedValue": "11-25",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-mn-afton-alps",
+      "listedValue": "11-27",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-mi-mt-brighton",
+      "listedValue": "12-09",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-oh-mad-river-mountain",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-oh-alpine-valley",
+      "listedValue": "12-30",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-oh-boston-mills",
+      "listedValue": "12-18",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-oh-brandywine",
+      "listedValue": "12-26",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-wi-wilmot-mountain",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-mo-snow-creek",
+      "listedValue": "12-26",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-mo-hidden-valley",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-in-paoli-peaks",
+      "listedValue": "12-18",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-seven-springs",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-liberty-mountain",
+      "listedValue": "12-19",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-hidden-valley",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-jack-frost",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-big-boulder",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-roundtop-mountain",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-pa-whitetail-resort",
+      "listedValue": "12-12",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-bc-whistler-blackcomb",
+      "listedValue": "11-20",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-bc-fernie-alpine-resort",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-bc-kicking-horse-mountain-resort",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-bc-kimberley-alpine-resort",
+      "listedValue": "12-11",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-ab-nakiska-ski-area",
+      "listedValue": "11-07",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    },
+    {
+      "resortId": "epic-qc-mont-sainte-anne",
+      "listedValue": "12-05",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Retained individually verified resort notice"
+    },
+    {
+      "resortId": "epic-qc-stoneham",
+      "listedValue": "12-04",
+      "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
+      "resolution": "Dated source snapshot"
+    }
+  ]
+}

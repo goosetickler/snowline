@@ -1,0 +1,35 @@
+[
+  {
+    "title": null,
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Snow Stake",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_eldora___snow_stake_1792456287972&profile=p_mvfykicbalsz&sig=d827ccee836192cd4afe6702&exp=1823992919262%22"
+        }
+      }
+    }
+  },
+  {
+    "title": null,
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Alpenglow",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_eldora___alpenglow_1792456287847&profile=p_mvfykhhk3k3t&sig=ed92e65a5cb2bba7378908a3&exp=1823992918263%22"
+        }
+      }
+    }
+  },
+  {
+    "title": null,
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Lower Mountain",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_ipela_snc_wr630_1792456288119&profile=p_mvfykj53kur0&sig=c0f383d4ad30d205df382327&exp=1823992920414%22"
+        }
+      }
+    }
+  }
+]

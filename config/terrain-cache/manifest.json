@@ -1,0 +1,80 @@
+{
+  "ikon-ut-solitude-mountain-resort": {
+    "bounds": [
+      -111.625,
+      40.598,
+      -111.589,
+      40.631
+    ],
+    "source": "https://overpass-api.de/api/interpreter",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "validation": "Eight named Solitude chairlifts; excluded individually inspected Brighton boundary ways. Solbright shared connector retained.",
+    "snapshot": "solitude-2026-11-21.json"
+  },
+  "ikon-ut-brighton": {
+    "bounds": [
+      -111.605,
+      40.575,
+      -111.555,
+      40.605
+    ],
+    "source": "https://overpass-api.de/api/interpreter",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "validation": "Six named Brighton chairs and two surface lifts; cached Solitude features excluded.",
+    "snapshot": "brighton-2026-11-21.json"
+  },
+  "ikon-ut-snowbasin": {
+    "bounds": [
+      -111.9,
+      41.17,
+      -111.83,
+      41.24
+    ],
+    "source": "https://overpass-api.de/api/interpreter",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0",
+    "attribution": "\u00a9 OpenStreetMap contributors",
+    "validation": "Isolated Snowbasin footprint; named lift inventory and trail names checked against official resort information.",
+    "snapshot": "snowbasin-2026-11-21.json"
+  },
+  "ikon-ut-alta-ski-area": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "snapshot": "alta-2026-11-21.json",
+    "boundaryWay": 1023308077,
+    "boundaryName": "Alta Ski Area",
+    "selection": "Polyline distance midpoint inside named OSM winter-sport boundary; private/surface lift features may differ from official chair totals. Community geometry may be incomplete.",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0"
+  },
+  "ikon-ut-snowbird": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "snapshot": "snowbird-2026-11-21.json",
+    "boundaryWay": 1023308078,
+    "boundaryName": "Snowbird",
+    "selection": "Polyline distance midpoint inside named OSM winter-sport boundary; private/surface lift features may differ from official chair totals. Community geometry may be incomplete.",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0"
+  },
+  "epic-ut-park-city": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "snapshot": "park-city-2026-11-21.json",
+    "boundaryWay": 918681867,
+    "boundaryName": "Park City Mountain Resort",
+    "selection": "Polyline distance midpoint within named OSM winter-sport boundary; neighboring Deer Valley, Olympic Park and Cottonwood terrain excluded.",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0"
+  },
+  "ikon-ut-deer-valley-resort": {
+    "source": "https://overpass-api.de/api/interpreter",
+    "snapshot": "deer-valley-2026-11-21.json",
+    "boundaryWay": 682241434,
+    "boundaryName": "Deer Valley Resort",
+    "selection": "Polyline distance midpoint within named OSM winter-sport boundary; neighboring Park City terrain excluded. Includes mapped Hail Peak / East Village expansion. Split gondola ways may count separately.",
+    "downloadedAt": "2026-11-21",
+    "license": "ODbL-1.0"
+  }
+}

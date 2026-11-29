@@ -1,0 +1,3479 @@
+{
+  "verified": "2026-11-20",
+  "scope": "North American lift-served resorts in official Ikon and Epic destination lists; grouped mountains shown individually. Pass benefits such as heli-ski discounts are excluded.",
+  "sources": [
+    "https://www.ikonpass.com/en/destinations",
+    "https://www.ikonpass.com/en/help/using-my-pass/which-destinations-have-combined-access-on-the-ikon-pass-and-ikon-base-pass",
+    "https://www.epicpass.com/"
+  ],
+  "resorts": [
+    {
+      "id": "ikon-ak-alyeska-resort",
+      "name": "Alyeska Resort",
+      "state": "AK",
+      "location": "Alaska",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.alyeskaresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        60.969,
+        -149.098
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-ca-bear-mountain",
+      "name": "Bear Mountain",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Big Bear Mountain Resort",
+      "site": "https://www.bigbearmountainresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.bigbearmountainresort.com/webcams/bear-mountain",
+      "trailMap": "https://www.bigbearmountainresort.com/mountain-information/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 26,
+        "lifts": 11,
+        "lengthKm": 13.43,
+        "difficulty": {
+          "easy": 6,
+          "intermediate": 12,
+          "novice": 1,
+          "advanced": 7
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/bear-mountain.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/bear-mountain.geojson"
+      }
+    },
+    {
+      "id": "ikon-ca-snow-summit",
+      "name": "Snow Summit",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Big Bear Mountain Resort",
+      "site": "https://www.bigbearmountainresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.bigbearmountainresort.com/webcams/snow-summit",
+      "trailMap": "https://www.bigbearmountainresort.com/mountain-information/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 38,
+        "lifts": 15,
+        "lengthKm": 19.99,
+        "difficulty": {
+          "novice": 3,
+          "intermediate": 16,
+          "advanced": 10,
+          "easy": 9
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/snow-summit.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/snow-summit.geojson"
+      }
+    },
+    {
+      "id": "ikon-ca-snow-valley",
+      "name": "Snow Valley",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.bigbearmountainresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.bigbearmountainresort.com/webcams/snow-valley",
+      "trailMap": "https://www.bigbearmountainresort.com/mountain-information/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 33,
+        "lifts": 11,
+        "lengthKm": 10.04,
+        "difficulty": {
+          "advanced": 9,
+          "intermediate": 14,
+          "easy": 7,
+          "novice": 3
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/snow-valley.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/snow-valley.geojson"
+      }
+    },
+    {
+      "id": "ikon-ca-june-mountain",
+      "name": "June Mountain",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.junemountain.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.junemountain.com/mountain-information/live-cams",
+      "trailMap": "https://www.junemountain.com/mountain-information/trail-map",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 38,
+        "lifts": 7,
+        "lengthKm": 27.12,
+        "difficulty": {
+          "advanced": 17,
+          "intermediate": 13,
+          "easy": 5,
+          "other": 3
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/june-mountain.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/june-mountain.geojson"
+      }
+    },
+    {
+      "id": "ikon-ca-mammoth-mountain",
+      "name": "Mammoth Mountain",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.mammothmountain.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.mammothmountain.com/on-the-mountain/mammoth-webcam",
+      "terrain": {
+        "runs": 198,
+        "lifts": 28,
+        "lengthKm": 101.29,
+        "difficulty": {
+          "novice": 20,
+          "advanced": 73,
+          "intermediate": 75,
+          "easy": 9,
+          "other": 21
+        },
+        "osmDate": "2026-11-19",
+        "dataset": "./data/maps/mammoth-mountain.geojson",
+        "provider": "OpenSkiData / OpenSkiMap.org",
+        "attribution": "Data from OpenSkiData / OpenSkiMap.org, © OpenStreetMap contributors (ODbL), Skimap.org, Who’s On First, © Mapterhorn"
+      },
+      "trailMap": "https://www.mammothmountain.com/on-the-mountain/winter-trail-map",
+      "trailMapVerified": "2026-11-20",
+      "map": {
+        "data": "./data/maps/mammoth-mountain.geojson"
+      },
+      "directionsQuery": "Mammoth Mountain Main Lodge, Mammoth Lakes, California"
+    },
+    {
+      "id": "ikon-ca-palisades-tahoe",
+      "name": "Palisades Tahoe",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.palisadestahoe.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.palisadestahoe.com/mountain-information/webcams",
+      "trailMap": "https://www.palisadestahoe.com/mountain-information/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 318,
+        "lifts": 44,
+        "lengthKm": 125.87,
+        "difficulty": {
+          "advanced": 147,
+          "intermediate": 122,
+          "easy": 31,
+          "novice": 18
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/palisades-tahoe.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/palisades-tahoe.geojson"
+      },
+      "directionsQuery": "Palisades Tahoe Olympic Valley Base, Olympic Valley, California"
+    },
+    {
+      "id": "ikon-ca-sierra-at-tahoe",
+      "name": "Sierra-at-Tahoe",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://sierraattahoe.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://sierraattahoe.com/live-cams/",
+      "trailMap": "https://sierraattahoe.com/trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 51,
+        "lifts": 13,
+        "lengthKm": 31.55,
+        "difficulty": {
+          "easy": 20,
+          "advanced": 12,
+          "intermediate": 19
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/sierra-at-tahoe.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/sierra-at-tahoe.geojson"
+      }
+    },
+    {
+      "id": "ikon-wa-crystal-mountain",
+      "name": "Crystal Mountain",
+      "state": "WA",
+      "location": "Washington",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.crystalmountainresort.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams/webcams",
+      "trailMap": "https://www.crystalmountainresort.com/the-mountain/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 144,
+        "lifts": 11,
+        "lengthKm": 58.04,
+        "difficulty": {
+          "intermediate": 42,
+          "easy": 13,
+          "advanced": 85,
+          "other": 4
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/crystal-mountain.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/crystal-mountain.geojson"
+      }
+    },
+    {
+      "id": "ikon-wa-the-summit-at-snoqualmie",
+      "name": "The Summit at Snoqualmie",
+      "state": "WA",
+      "location": "Washington",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.summitatsnoqualmie.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.summitatsnoqualmie.com/webcams",
+      "trailMap": "https://www.summitatsnoqualmie.com/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 119,
+        "lifts": 21,
+        "lengthKm": 46.4,
+        "difficulty": {
+          "advanced": 40,
+          "intermediate": 47,
+          "easy": 25,
+          "other": 7
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/the-summit-at-snoqualmie.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/the-summit-at-snoqualmie.geojson"
+      },
+      "directionsQuery": "Summit Central, Snoqualmie Pass, Washington"
+    },
+    {
+      "id": "ikon-wa-alpental",
+      "name": "Alpental",
+      "state": "WA",
+      "location": "Washington",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "The Summit at Snoqualmie",
+      "site": "https://www.summitatsnoqualmie.com/alpental",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.summitatsnoqualmie.com/webcams",
+      "trailMap": "https://www.summitatsnoqualmie.com/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 89,
+        "lifts": 6,
+        "lengthKm": 40.67,
+        "difficulty": {
+          "advanced": 68,
+          "intermediate": 14,
+          "easy": 1,
+          "other": 6
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/alpental.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/alpental.geojson"
+      },
+      "directionsQuery": "Alpental Ski Area, Snoqualmie Pass, Washington"
+    },
+    {
+      "id": "ikon-or-mt-bachelor",
+      "name": "Mt. Bachelor",
+      "state": "OR",
+      "location": "Oregon",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.mtbachelor.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "cam": "https://www.mtbachelor.com/the-mountain/webcams/",
+      "trailMap": "https://www.mtbachelor.com/the-mountain/maps/winter-lift-trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 129,
+        "lifts": 15,
+        "lengthKm": 94.48,
+        "difficulty": {
+          "intermediate": 74,
+          "easy": 24,
+          "advanced": 31
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/mt-bachelor.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/mt-bachelor.geojson"
+      }
+    },
+    {
+      "id": "ikon-id-schweitzer",
+      "name": "Schweitzer",
+      "state": "ID",
+      "location": "Idaho",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.schweitzer.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        48.368,
+        -116.622
+      ],
+      "cam": "https://www.schweitzer.com/mountain-info/webcam",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-id-sun-valley",
+      "name": "Sun Valley",
+      "state": "ID",
+      "location": "Idaho",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Sun Valley",
+      "site": "https://www.sunvalley.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.665,
+        -114.412
+      ],
+      "cam": "https://www.sunvalley.com/the-mountain/web-cams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-id-dollar-mountain",
+      "name": "Dollar Mountain",
+      "state": "ID",
+      "location": "Idaho",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Sun Valley",
+      "site": "https://www.sunvalley.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.681,
+        -114.349
+      ],
+      "cam": "https://www.sunvalley.com/the-mountain/web-cams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-ut-alta-ski-area",
+      "name": "Alta Ski Area",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.alta.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.588,
+        -111.638
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "trailMap": "https://res.cloudinary.com/altaskiarea/image/upload/v1793054038/resources/Maps/26_27_Alta_Trailmap_WEB.pdf",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "118",
+            "label": "Runs"
+          },
+          {
+            "value": "2,614+",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "2,538 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Ski Utah",
+        "sourceUrl": "https://www.skiutah.com/members/alta",
+        "checkedAt": "2026-11-21",
+        "note": "5 chairlifts. Skiers only. Terrain figures from Ski Utah; map supplied by Alta."
+      },
+      "terrain": {
+        "runs": 125,
+        "lifts": 11,
+        "lengthKm": 68.45,
+        "difficulty": {
+          "intermediate": 28,
+          "advanced": 76,
+          "easy": 11,
+          "other": 10
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-alta-ski-area.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-alta-ski-area.geojson"
+      }
+    },
+    {
+      "id": "ikon-ut-brighton",
+      "name": "Brighton",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.brightonresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.599,
+        -111.583
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "trailMap": "https://www.brightonresort.com/trail-maps",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "66",
+            "label": "Runs"
+          },
+          {
+            "value": "1,050",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "1,875 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Brighton Resort",
+        "sourceUrl": "https://www.brightonresort.com/about",
+        "checkedAt": "2026-11-21",
+        "note": "6 chairlifts + 2 surface lifts · 5 terrain parks."
+      },
+      "terrain": {
+        "runs": 96,
+        "lifts": 8,
+        "lengthKm": 49.74,
+        "difficulty": {
+          "intermediate": 39,
+          "easy": 21,
+          "advanced": 36
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-brighton.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-brighton.geojson"
+      }
+    },
+    {
+      "id": "ikon-ut-deer-valley-resort",
+      "name": "Deer Valley Resort",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.deervalley.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.637,
+        -111.479
+      ],
+      "cam": "https://www.deervalley.com/explore-the-mountain/webcams",
+      "trailMap": "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "209",
+            "label": "Runs"
+          },
+          {
+            "value": "4,500",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "3,120 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Deer Valley Resort",
+        "sourceUrl": "https://www.deervalley.com/media-room/110526-new-trail-map",
+        "checkedAt": "2026-11-21",
+        "note": "2026/27 expansion: 32 aerial lifts + 8 surface/conveyor lifts. Skiers only."
+      },
+      "terrain": {
+        "runs": 378,
+        "lifts": 33,
+        "lengthKm": 189.32,
+        "difficulty": {
+          "easy": 101,
+          "intermediate": 142,
+          "advanced": 78,
+          "other": 57
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-deer-valley-resort.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-deer-valley-resort.geojson"
+      }
+    },
+    {
+      "id": "ikon-ut-snowbasin",
+      "name": "Snowbasin",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.snowbasin.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.216,
+        -111.857
+      ],
+      "cam": "https://www.snowbasin.com/the-mountain/web-cams/",
+      "trailMap": "https://www.snowbasin.com/the-mountain/trail-maps/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "115",
+            "label": "Runs"
+          },
+          {
+            "value": "3,000",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "3,000 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Snowbasin Resort",
+        "sourceUrl": "https://www.snowbasin.com/the-mountain/trail-maps/",
+        "checkedAt": "2026-11-21",
+        "note": "13 lifts listed in the resort report."
+      },
+      "terrain": {
+        "runs": 182,
+        "lifts": 13,
+        "lengthKm": 95.26,
+        "difficulty": {
+          "easy": 17,
+          "intermediate": 73,
+          "advanced": 91,
+          "other": 1
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-snowbasin.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-snowbasin.geojson"
+      }
+    },
+    {
+      "id": "ikon-ut-snowbird",
+      "name": "Snowbird",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.snowbird.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "trailMap": "https://www.snowbird.com/the-mountain/maps/winter-trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "coordinates": [
+        40.581,
+        -111.656
+      ],
+      "cam": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "140+",
+            "label": "Runs"
+          },
+          {
+            "value": "2,500",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "3,240 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Visit Utah",
+        "sourceUrl": "https://www.visitutah.com/places-to-go/utah-ski-resorts/snowbird",
+        "checkedAt": "2026-11-21",
+        "note": "Terrain figures from Utah’s official tourism office; map supplied by Snowbird."
+      },
+      "terrain": {
+        "runs": 209,
+        "lifts": 14,
+        "lengthKm": 94.75,
+        "difficulty": {
+          "intermediate": 59,
+          "novice": 1,
+          "easy": 22,
+          "advanced": 120,
+          "other": 7
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-snowbird.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-snowbird.geojson"
+      }
+    },
+    {
+      "id": "ikon-ut-solitude-mountain-resort",
+      "name": "Solitude Mountain Resort",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.solitudemountain.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.619,
+        -111.591
+      ],
+      "cam": "https://www.solitudemountain.com/mountain-and-village/webcams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "trailMap": "https://www.solitudemountain.com/-/media/Solitude/Trail-Map-PDFs/solitude_winter_trail_map_2627.pdf",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "82",
+            "label": "Runs"
+          },
+          {
+            "value": "1,200",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "2,494 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Solitude Mountain Resort",
+        "sourceUrl": "https://www.solitudemountain.com/mountain-and-village/mountain-information/solitude-by-the-numbers",
+        "checkedAt": "2026-11-21",
+        "note": "8 chairlifts + 2 surface lifts on the 2026/27 winter map."
+      },
+      "terrain": {
+        "runs": 89,
+        "lifts": 9,
+        "lengthKm": 49.61,
+        "difficulty": {
+          "advanced": 42,
+          "intermediate": 42,
+          "easy": 5
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-ut-solitude-mountain-resort.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-ut-solitude-mountain-resort.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-arapahoe-basin",
+      "name": "Arapahoe Basin",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.arapahoebasin.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.642,
+        -105.872
+      ],
+      "cam": "https://www.arapahoebasin.com/mountain-cams/",
+      "trailMap": "https://www.arapahoebasin.com/trail-maps/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "available",
+        "operatingStatus": false
+      },
+      "terrain": {
+        "runs": 159,
+        "lifts": 9,
+        "lengthKm": 66.01,
+        "difficulty": {
+          "advanced": 121,
+          "intermediate": 32,
+          "easy": 6
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/ikon-co-arapahoe-basin.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-arapahoe-basin.geojson"
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "1,428",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "13,050 ft",
+            "label": "Summit elevation"
+          },
+          {
+            "value": "2,530 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Arapahoe Basin",
+        "sourceUrl": "https://www.arapahoebasin.com/",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published terrain figures."
+      }
+    },
+    {
+      "id": "ikon-co-aspen-mountain",
+      "name": "Aspen Mountain",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Aspen Snowmass",
+      "site": "https://www.aspensnowmass.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.187,
+        -106.818
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/mountain-cams",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "906",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "127",
+            "label": "Trails"
+          },
+          {
+            "value": "8",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Aspen Snowmass",
+        "sourceUrl": "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/aspen-snowmass-mountain-stats.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published 2025/26 mountain statistics."
+      },
+      "trailMap": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/trail-maps",
+      "terrain": {
+        "runs": 171,
+        "lifts": 6,
+        "lengthKm": 66.1,
+        "difficulty": {
+          "intermediate": 57,
+          "advanced": 114
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-aspen-mountain.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-aspen-mountain.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-aspen-highlands",
+      "name": "Aspen Highlands",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Aspen Snowmass",
+      "site": "https://www.aspensnowmass.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.182,
+        -106.856
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/mountain-cams",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "1,040",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "144",
+            "label": "Trails"
+          },
+          {
+            "value": "5",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Aspen Snowmass",
+        "sourceUrl": "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/aspen-snowmass-mountain-stats.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published 2025/26 mountain statistics."
+      },
+      "trailMap": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/trail-maps",
+      "terrain": {
+        "runs": 124,
+        "lifts": 6,
+        "lengthKm": 65.83,
+        "difficulty": {
+          "advanced": 85,
+          "intermediate": 39
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-aspen-highlands.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-aspen-highlands.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-buttermilk",
+      "name": "Buttermilk",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Aspen Snowmass",
+      "site": "https://www.aspensnowmass.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.206,
+        -106.861
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://www.aspensnowmass.com/four-mountains/buttermilk/mountain-cams",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "470",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "44",
+            "label": "Trails"
+          },
+          {
+            "value": "8",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Aspen Snowmass",
+        "sourceUrl": "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/aspen-snowmass-mountain-stats.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published 2025/26 mountain statistics."
+      },
+      "trailMap": "https://www.aspensnowmass.com/four-mountains/buttermilk/trail-maps",
+      "terrain": {
+        "runs": 51,
+        "lifts": 8,
+        "lengthKm": 40.08,
+        "difficulty": {
+          "easy": 13,
+          "intermediate": 23,
+          "advanced": 15
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-buttermilk.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-buttermilk.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-snowmass",
+      "name": "Snowmass",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Aspen Snowmass",
+      "site": "https://www.aspensnowmass.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.209,
+        -106.949
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://www.aspensnowmass.com/four-mountains/snowmass/mountain-cams",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "3,342",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "98",
+            "label": "Trails"
+          },
+          {
+            "value": "20",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Aspen Snowmass",
+        "sourceUrl": "https://www.aspensnowmass.com/-/media/aspen-snowmass/documents/pdfs/25-26/aspen-snowmass-mountain-stats.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published 2025/26 mountain statistics."
+      },
+      "trailMap": "https://www.aspensnowmass.com/four-mountains/snowmass/trail-maps",
+      "terrain": {
+        "runs": 147,
+        "lifts": 16,
+        "lengthKm": 143.18,
+        "difficulty": {
+          "advanced": 70,
+          "easy": 13,
+          "intermediate": 64
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-snowmass.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-snowmass.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-copper-mountain-resort",
+      "name": "Copper Mountain Resort",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.coppercolorado.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.501,
+        -106.156
+      ],
+      "cam": "https://www.coppercolorado.com/the-mountain/webcams/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "2,538",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "157",
+            "label": "Marked trails"
+          },
+          {
+            "value": "24",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Copper Mountain Resort",
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/mountain-safety-stats/winter-mountain-stats/",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "trailMap": "https://www.coppercolorado.com/the-mountain/trail-area-maps/winter-trail-map/",
+      "terrain": {
+        "runs": 152,
+        "lifts": 23,
+        "lengthKm": 118.28,
+        "difficulty": {
+          "advanced": 76,
+          "intermediate": 40,
+          "easy": 36
+        },
+        "osmDate": "2026-11-22",
+        "dataset": "./data/maps/ikon-co-copper-mountain-resort.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-copper-mountain-resort.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-eldora-mountain-resort",
+      "name": "Eldora Mountain Resort",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.eldora.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.938,
+        -105.583
+      ],
+      "cam": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+      "trailMap": "https://www.eldora.com/the-mountain/maps/alpine-trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "680",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "1,400 ft",
+            "label": "Vertical drop"
+          }
+        ],
+        "provider": "Eldora Mountain Resort",
+        "sourceUrl": "https://www.eldora.com/ikon-pass/",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published terrain figures."
+      },
+      "terrain": {
+        "runs": 72,
+        "lifts": 10,
+        "lengthKm": 40.25,
+        "difficulty": {
+          "easy": 11,
+          "intermediate": 37,
+          "advanced": 24
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-eldora-mountain-resort.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-eldora-mountain-resort.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-steamboat",
+      "name": "Steamboat",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.steamboat.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "trailMap": "https://www.steamboat.com/the-mountain/trail-map",
+      "trailMapVerified": "2026-11-20",
+      "coordinates": [
+        40.458,
+        -106.805
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://www.steamboat.com/the-mountain/live-cams",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "3,741",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "184",
+            "label": "Trails"
+          },
+          {
+            "value": "23",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Steamboat Resort",
+        "sourceUrl": "https://www.steamboat.com/the-mountain/mountain-stats",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "terrain": {
+        "runs": 200,
+        "lifts": 23,
+        "lengthKm": 121.06,
+        "difficulty": {
+          "easy": 29,
+          "advanced": 87,
+          "intermediate": 78,
+          "other": 6
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/ikon-co-steamboat.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-steamboat.geojson"
+      }
+    },
+    {
+      "id": "ikon-co-winter-park-resort",
+      "name": "Winter Park Resort",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.winterparkresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.886,
+        -105.762
+      ],
+      "cam": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "3,081",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "23",
+            "label": "Lifts"
+          },
+          {
+            "value": "3,060 ft",
+            "label": "Vertical rise"
+          }
+        ],
+        "provider": "Winter Park Resort",
+        "sourceUrl": "https://www.winterparkresort.com/the-mountain/mountain-information/statistics",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "trailMap": "https://www.winterparkresort.com/the-mountain/mountain-information/maps",
+      "terrain": {
+        "runs": 194,
+        "lifts": 24,
+        "lengthKm": 126.82,
+        "difficulty": {
+          "advanced": 96,
+          "intermediate": 51,
+          "easy": 42,
+          "other": 5
+        },
+        "osmDate": "2026-11-22",
+        "dataset": "./data/maps/ikon-co-winter-park-resort.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/ikon-co-winter-park-resort.geojson"
+      }
+    },
+    {
+      "id": "ikon-mt-big-sky-resort",
+      "name": "Big Sky Resort",
+      "state": "MT",
+      "location": "Montana",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.bigskyresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        45.286,
+        -111.401
+      ],
+      "cam": "https://www.bigskyresort.com/current-conditions/webcams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-wy-jackson-hole-mountain-resort",
+      "name": "Jackson Hole Mountain Resort",
+      "state": "WY",
+      "location": "Wyoming",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.jacksonhole.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.588,
+        -110.827
+      ],
+      "cam": "https://www.jacksonhole.com/live-mountain-cams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-nm-taos-ski-valley",
+      "name": "Taos Ski Valley",
+      "state": "NM",
+      "location": "New Mexico",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.skitaos.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        36.596,
+        -105.454
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-pa-blue-mountain-resort",
+      "name": "Blue Mountain Resort",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.skibluemt.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.822,
+        -75.513
+      ],
+      "cam": "https://www.skibluemt.com/mountain-cams/",
+      "trailMap": "https://www.skibluemt.com/winter-sports/skiing-snowboarding/trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-pa-camelback-resort",
+      "name": "Camelback Resort",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.camelbackresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.052,
+        -75.355
+      ],
+      "trailMap": "https://www.camelbackresort.com/trail-map",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-mi-boyne-mountain",
+      "name": "Boyne Mountain",
+      "state": "MI",
+      "location": "Michigan",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.boynemountain.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        45.164,
+        -84.931
+      ],
+      "trailMap": "https://www.boynemountain.com/mountain-maps",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-mi-the-highlands",
+      "name": "The Highlands",
+      "state": "MI",
+      "location": "Michigan",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.highlandsharborsprings.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        45.471,
+        -84.934
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-mi-snowriver-mountain-resort",
+      "name": "Snowriver Mountain Resort",
+      "state": "MI",
+      "location": "Michigan",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.snowriver.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        46.505,
+        -90.1
+      ],
+      "cam": "https://www.snowriver.com/mountain-info/our-webcams",
+      "trailMap": "https://www.snowriver.com/mountain-info/trail-map-mountain-stats",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-wi-granite-peak-resort",
+      "name": "Granite Peak Resort",
+      "state": "WI",
+      "location": "Wisconsin",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.skigranitepeak.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.931,
+        -89.683
+      ],
+      "cam": "https://www.skigranitepeak.com/mountain-info/live-web-cams",
+      "trailMap": "https://www.skigranitepeak.com/mountain-info/trail-map-mountain-stats",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-vt-killington",
+      "name": "Killington",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Killington-Pico",
+      "site": "https://killington.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.627,
+        -72.797
+      ],
+      "cam": "https://killington.com/webcams",
+      "trailMap": "https://killington.com/winter-trail-map",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-vt-pico-mountain",
+      "name": "Pico Mountain",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "Killington-Pico",
+      "site": "https://picomountain.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.663,
+        -72.843
+      ],
+      "cam": "https://picomountain.com/webcams",
+      "trailMap": "https://picomountain.com/winter-trail-map",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-vt-stratton",
+      "name": "Stratton",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.stratton.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.114,
+        -72.908
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-vt-sugarbush-resort",
+      "name": "Sugarbush Resort",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.sugarbush.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.135,
+        -72.895
+      ],
+      "cam": "https://www.sugarbush.com/mountain/webcams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-nh-loon-mountain",
+      "name": "Loon Mountain",
+      "state": "NH",
+      "location": "New Hampshire",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.loonmtn.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.036,
+        -71.621
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-mn-lutsen-mountains",
+      "name": "Lutsen Mountains",
+      "state": "MN",
+      "location": "Minnesota",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.lutsen.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        47.664,
+        -90.713
+      ],
+      "cam": "https://www.lutsen.com/mountain-info/our-webcam",
+      "trailMap": "https://www.lutsen.com/mountain-info/trail-map-mountain-stats",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-wv-snowshoe",
+      "name": "Snowshoe",
+      "state": "WV",
+      "location": "West Virginia",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.snowshoemtn.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        38.411,
+        -79.995
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-me-sugarloaf",
+      "name": "Sugarloaf",
+      "state": "ME",
+      "location": "Maine",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.sugarloaf.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        45.032,
+        -70.313
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-me-sunday-river",
+      "name": "Sunday River",
+      "state": "ME",
+      "location": "Maine",
+      "country": "United States",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.sundayriver.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.473,
+        -70.856
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-on-blue-mountain",
+      "name": "Blue Mountain",
+      "state": "ON",
+      "location": "Ontario",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.bluemountain.ca",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.502,
+        -80.316
+      ],
+      "cam": "https://www.bluemountain.ca/mountain/webcams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-cypress-mountain",
+      "name": "Cypress Mountain",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.cypressmountain.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        49.396,
+        -123.204
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-panorama",
+      "name": "Panorama",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.panoramaresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        50.46,
+        -116.238
+      ],
+      "cam": "https://www.panoramaresort.com/panorama-today/mountain-webcams/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-red-mountain",
+      "name": "RED Mountain",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.redresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        49.103,
+        -117.819
+      ],
+      "trailMap": "https://www.redresort.com/maps-stats/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-revelstoke-mountain-resort",
+      "name": "Revelstoke Mountain Resort",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.revelstokemountainresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        50.958,
+        -118.163
+      ],
+      "cam": "https://www.revelstokemountainresort.com/mountain/conditions/webcams/",
+      "trailMap": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-silverstar-mountain",
+      "name": "SilverStar Mountain",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.skisilverstar.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        50.36,
+        -119.058
+      ],
+      "cam": "https://www.skisilverstar.com/the-mountain/webcams/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-bc-sun-peaks-resort",
+      "name": "Sun Peaks Resort",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.sunpeaksresort.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        50.884,
+        -119.887
+      ],
+      "cam": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
+      "trailMap": "https://www.sunpeaksresort.com/ski-ride/the-mountain/trail-maps-stats",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-qc-le-massif-de-charlevoix",
+      "name": "Le Massif de Charlevoix",
+      "state": "QC",
+      "location": "Quebec",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.lemassif.com/fr",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        47.277,
+        -70.567
+      ],
+      "cam": "https://www.lemassif.com/fr/montagne/hiver/neige-meteo-et-webcams",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-qc-tremblant",
+      "name": "Tremblant",
+      "state": "QC",
+      "location": "Quebec",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "",
+      "site": "https://www.tremblant.ca",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "trailMap": "https://www.tremblant.ca/mountain-village/maps",
+      "trailMapVerified": "2026-11-20",
+      "coordinates": [
+        46.212,
+        -74.587
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-ab-banff-sunshine",
+      "name": "Banff Sunshine",
+      "state": "AB",
+      "location": "Alberta",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "SkiBig3",
+      "site": "https://www.skibanff.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        51.079,
+        -115.783
+      ],
+      "cam": "https://www.skibanff.com/webcams",
+      "trailMap": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-ab-lake-louise-ski-resort",
+      "name": "Lake Louise Ski Resort",
+      "state": "AB",
+      "location": "Alberta",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "SkiBig3",
+      "site": "https://www.skilouise.com",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        51.441,
+        -116.161
+      ],
+      "cam": "https://www.skilouise.com/mountain-cam/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "ikon-ab-mt-norquay",
+      "name": "Mt. Norquay",
+      "state": "AB",
+      "location": "Alberta",
+      "country": "Canada",
+      "passName": "Ikon",
+      "group": "SkiBig3",
+      "site": "https://banffnorquay.com/",
+      "source": "https://www.ikonpass.com/en/destinations",
+      "verified": "2026-11-20",
+      "coordinates": [
+        51.203,
+        -115.598
+      ],
+      "cam": "https://banffnorquay.com/webcam/",
+      "trailMap": "https://banffnorquay.com/trail-map/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-co-vail",
+      "name": "Vail",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.vail.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.64,
+        -106.374
+      ],
+      "cam": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "terrain": {
+        "runs": 357,
+        "lifts": 32,
+        "lengthKm": 221.71,
+        "difficulty": {
+          "easy": 108,
+          "intermediate": 125,
+          "advanced": 123,
+          "other": 1
+        },
+        "osmDate": "2026-11-22",
+        "dataset": "./data/maps/epic-co-vail.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-vail.geojson"
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "5,317",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "278",
+            "label": "Trails"
+          },
+          {
+            "value": "32",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Vail Mountain",
+        "sourceUrl": "https://www.vail.com/the-mountain/about-the-mountain/mountain-info",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      }
+    },
+    {
+      "id": "epic-co-beaver-creek",
+      "name": "Beaver Creek",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.beavercreek.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.604,
+        -106.516
+      ],
+      "cam": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.beavercreek.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "2,082",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "167",
+            "label": "Trails"
+          },
+          {
+            "value": "24",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Beaver Creek Resort",
+        "sourceUrl": "https://www.beavercreek.com/the-mountain/about-the-mountain/mountain-info.aspx",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "terrain": {
+        "runs": 308,
+        "lifts": 25,
+        "lengthKm": 174.93,
+        "difficulty": {
+          "easy": 166,
+          "advanced": 59,
+          "intermediate": 82,
+          "other": 1
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/epic-co-beaver-creek.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-beaver-creek.geojson"
+      }
+    },
+    {
+      "id": "epic-co-breckenridge",
+      "name": "Breckenridge",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.breckenridge.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.48,
+        -106.067
+      ],
+      "cam": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "2,908",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "187",
+            "label": "Trails"
+          },
+          {
+            "value": "35",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Breckenridge Resort",
+        "sourceUrl": "https://www.breckenridge.com/-/aemasset/digital-experience-assets-library/destination-resorts/breckenridge/mountain-operations/winter-2026-2027/20261103_BR_winter-trail_map_001.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "terrain": {
+        "runs": 248,
+        "lifts": 35,
+        "lengthKm": 138.93,
+        "difficulty": {
+          "easy": 58,
+          "advanced": 131,
+          "intermediate": 58,
+          "other": 1
+        },
+        "osmDate": "2026-11-22",
+        "dataset": "./data/maps/epic-co-breckenridge.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-breckenridge.geojson"
+      }
+    },
+    {
+      "id": "epic-co-keystone",
+      "name": "Keystone",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.keystoneresort.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.607,
+        -105.943
+      ],
+      "cam": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.keystoneresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "3,149",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "140",
+            "label": "Trails"
+          },
+          {
+            "value": "21",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Keystone Resort",
+        "sourceUrl": "https://www.keystoneresort.com/the-mountain/about-the-mountain/mountain-info.aspx",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "terrain": {
+        "runs": 200,
+        "lifts": 20,
+        "lengthKm": 125.41,
+        "difficulty": {
+          "intermediate": 57,
+          "advanced": 85,
+          "easy": 56,
+          "novice": 2
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/epic-co-keystone.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-keystone.geojson"
+      }
+    },
+    {
+      "id": "epic-co-crested-butte",
+      "name": "Crested Butte",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skicb.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        38.899,
+        -106.965
+      ],
+      "cam": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "1,547",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "165",
+            "label": "Trails"
+          },
+          {
+            "value": "15",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Crested Butte Mountain Resort",
+        "sourceUrl": "https://www.skicb.com/the-mountain/about-the-mountain/mountain-info.aspx",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published winter terrain totals."
+      },
+      "terrain": {
+        "runs": 164,
+        "lifts": 15,
+        "lengthKm": 76.2,
+        "difficulty": {
+          "easy": 26,
+          "intermediate": 54,
+          "advanced": 84
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/epic-co-crested-butte.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-crested-butte.geojson"
+      }
+    },
+    {
+      "id": "epic-co-telluride",
+      "name": "Telluride",
+      "state": "CO",
+      "location": "Colorado",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://tellurideskiresort.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        37.938,
+        -107.847
+      ],
+      "cam": "https://tellurideskiresort.com/webcams/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "trailMap": "https://tellurideskiresort.com/mountain/",
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "2,000+",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "149",
+            "label": "Trails"
+          },
+          {
+            "value": "19",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Telluride Ski Resort",
+        "sourceUrl": "https://tellurideskiresort.com/wp-content/uploads/2425_TSR_Trail-Map_web.pdf",
+        "checkedAt": "2026-11-22",
+        "note": "Resort-published 2024/25 trail map statistics."
+      },
+      "terrain": {
+        "runs": 194,
+        "lifts": 19,
+        "lengthKm": 115.42,
+        "difficulty": {
+          "intermediate": 64,
+          "advanced": 100,
+          "easy": 29,
+          "other": 1
+        },
+        "osmDate": "2026-11-23",
+        "dataset": "./data/maps/epic-co-telluride.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-co-telluride.geojson"
+      }
+    },
+    {
+      "id": "epic-ut-park-city",
+      "name": "Park City",
+      "state": "UT",
+      "location": "Utah",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.parkcitymountain.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.652,
+        -111.508
+      ],
+      "cam": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "officialTerrain": {
+        "stats": [
+          {
+            "value": "330+",
+            "label": "Runs"
+          },
+          {
+            "value": "7,300",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "41",
+            "label": "Lifts"
+          }
+        ],
+        "provider": "Park City Mountain",
+        "sourceUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/mountain-info.aspx",
+        "checkedAt": "2026-11-21",
+        "note": "Terrain mix: 8% beginner · 42% intermediate · 50% advanced."
+      },
+      "terrain": {
+        "runs": 483,
+        "lifts": 41,
+        "lengthKm": 261.23,
+        "difficulty": {
+          "advanced": 176,
+          "easy": 43,
+          "intermediate": 225,
+          "other": 39
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/epic-ut-park-city.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/epic-ut-park-city.geojson"
+      }
+    },
+    {
+      "id": "epic-ca-heavenly",
+      "name": "Heavenly",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skiheavenly.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "cam": "https://www.skiheavenly.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skiheavenly.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "terrain": {
+        "runs": 169,
+        "lifts": 24,
+        "lengthKm": 95.4,
+        "difficulty": {
+          "intermediate": 76,
+          "easy": 19,
+          "advanced": 69,
+          "other": 5
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/heavenly.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/heavenly.geojson"
+      },
+      "directionsQuery": "Heavenly California Lodge, South Lake Tahoe, California"
+    },
+    {
+      "id": "epic-ca-kirkwood",
+      "name": "Kirkwood",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.kirkwood.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "cam": "https://www.kirkwood.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.kirkwood.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "terrain": {
+        "runs": 74,
+        "lifts": 12,
+        "lengthKm": 48.43,
+        "difficulty": {
+          "advanced": 48,
+          "intermediate": 18,
+          "easy": 8
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/kirkwood.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/kirkwood.geojson"
+      }
+    },
+    {
+      "id": "epic-ca-northstar-california",
+      "name": "Northstar California",
+      "state": "CA",
+      "location": "California",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.northstarcalifornia.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "cam": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.northstarcalifornia.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "terrain": {
+        "runs": 148,
+        "lifts": 20,
+        "lengthKm": 83.13,
+        "difficulty": {
+          "intermediate": 69,
+          "easy": 11,
+          "advanced": 31,
+          "other": 37
+        },
+        "osmDate": "2026-11-20",
+        "dataset": "./data/maps/northstar-california.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/northstar-california.geojson"
+      }
+    },
+    {
+      "id": "epic-wa-stevens-pass",
+      "name": "Stevens Pass",
+      "state": "WA",
+      "location": "Washington",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.stevenspass.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "cam": "https://www.stevenspass.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.stevenspass.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "terrain": {
+        "runs": 110,
+        "lifts": 14,
+        "lengthKm": 42.49,
+        "difficulty": {
+          "intermediate": 36,
+          "easy": 25,
+          "advanced": 41,
+          "other": 5,
+          "novice": 3
+        },
+        "osmDate": "2026-11-21",
+        "dataset": "./data/maps/stevens-pass.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/stevens-pass.geojson"
+      }
+    },
+    {
+      "id": "epic-vt-stowe",
+      "name": "Stowe",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.stowe.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.531,
+        -72.785
+      ],
+      "cam": "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-vt-okemo",
+      "name": "Okemo",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.okemo.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.402,
+        -72.717
+      ],
+      "cam": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-vt-mount-snow",
+      "name": "Mount Snow",
+      "state": "VT",
+      "location": "Vermont",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.mountsnow.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        42.969,
+        -72.896
+      ],
+      "cam": "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-nh-attitash",
+      "name": "Attitash",
+      "state": "NH",
+      "location": "New Hampshire",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.attitash.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.082,
+        -71.23
+      ],
+      "cam": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-nh-crotched-mountain",
+      "name": "Crotched Mountain",
+      "state": "NH",
+      "location": "New Hampshire",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.crotchedmtn.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.012,
+        -71.879
+      ],
+      "cam": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.crotchedmtn.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-nh-wildcat",
+      "name": "Wildcat",
+      "state": "NH",
+      "location": "New Hampshire",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skiwildcat.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.264,
+        -71.239
+      ],
+      "cam": "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skiwildcat.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-nh-mount-sunapee",
+      "name": "Mount Sunapee",
+      "state": "NH",
+      "location": "New Hampshire",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.mountsunapee.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        43.331,
+        -72.08
+      ],
+      "cam": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.mountsunapee.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-ny-hunter-mountain",
+      "name": "Hunter Mountain",
+      "state": "NY",
+      "location": "New York",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.huntermtn.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        42.203,
+        -74.224
+      ],
+      "cam": "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-mn-afton-alps",
+      "name": "Afton Alps",
+      "state": "MN",
+      "location": "Minnesota",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.aftonalps.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        44.853,
+        -92.787
+      ],
+      "cam": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.aftonalps.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-mi-mt-brighton",
+      "name": "Mt. Brighton",
+      "state": "MI",
+      "location": "Michigan",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.mtbrighton.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        42.54,
+        -83.811
+      ],
+      "cam": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-oh-mad-river-mountain",
+      "name": "Mad River Mountain",
+      "state": "OH",
+      "location": "Ohio",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skimadriver.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.317,
+        -83.677
+      ],
+      "cam": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skimadriver.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-oh-alpine-valley",
+      "name": "Alpine Valley",
+      "state": "OH",
+      "location": "Ohio",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.alpinevalleyohio.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.528,
+        -81.259
+      ],
+      "cam": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.alpinevalleyohio.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-oh-boston-mills",
+      "name": "Boston Mills",
+      "state": "OH",
+      "location": "Ohio",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "Boston Mills / Brandywine",
+      "site": "https://www.bmbw.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.264,
+        -81.564
+      ],
+      "cam": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-oh-brandywine",
+      "name": "Brandywine",
+      "state": "OH",
+      "location": "Ohio",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "Boston Mills / Brandywine",
+      "site": "https://www.bmbw.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.284,
+        -81.554
+      ],
+      "cam": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-wi-wilmot-mountain",
+      "name": "Wilmot Mountain",
+      "state": "WI",
+      "location": "Wisconsin",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.wilmotmountain.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        42.499,
+        -88.188
+      ],
+      "cam": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.wilmotmountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-mo-snow-creek",
+      "name": "Snow Creek",
+      "state": "MO",
+      "location": "Missouri",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skisnowcreek.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.469,
+        -94.97
+      ],
+      "cam": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skisnowcreek.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-mo-hidden-valley",
+      "name": "Hidden Valley",
+      "state": "MO",
+      "location": "Missouri",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.hiddenvalleyski.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        38.536,
+        -90.65
+      ],
+      "cam": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-in-paoli-peaks",
+      "name": "Paoli Peaks",
+      "state": "IN",
+      "location": "Indiana",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.paolipeaks.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        38.537,
+        -86.501
+      ],
+      "cam": "https://www.paolipeaks.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.paolipeaks.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-seven-springs",
+      "name": "Seven Springs",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.7springs.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.023,
+        -79.298
+      ],
+      "cam": "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.7springs.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-laurel-mountain",
+      "name": "Laurel Mountain",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.laurelmountainski.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.162,
+        -79.165
+      ],
+      "cam": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.laurelmountainski.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-liberty-mountain",
+      "name": "Liberty Mountain",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.libertymountainresort.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.758,
+        -77.375
+      ],
+      "cam": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.libertymountainresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-hidden-valley",
+      "name": "Hidden Valley",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.hiddenvalleyresort.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.059,
+        -79.259
+      ],
+      "cam": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.hiddenvalleyresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-jack-frost",
+      "name": "Jack Frost",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "Jack Frost / Big Boulder",
+      "site": "https://www.jfbb.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.109,
+        -75.653
+      ],
+      "cam": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-big-boulder",
+      "name": "Big Boulder",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "Jack Frost / Big Boulder",
+      "site": "https://www.jfbb.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        41.05,
+        -75.601
+      ],
+      "cam": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-roundtop-mountain",
+      "name": "Roundtop Mountain",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skiroundtop.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        40.109,
+        -76.927
+      ],
+      "cam": "https://www.skiroundtop.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skiroundtop.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-pa-whitetail-resort",
+      "name": "Whitetail Resort",
+      "state": "PA",
+      "location": "Pennsylvania",
+      "country": "United States",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.skiwhitetail.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        39.742,
+        -77.934
+      ],
+      "cam": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMap": "https://www.skiwhitetail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-bc-whistler-blackcomb",
+      "name": "Whistler Blackcomb",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://www.whistlerblackcomb.com",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "trailMap": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "trailMapVerified": "2026-11-20",
+      "coordinates": [
+        50.116,
+        -122.954
+      ],
+      "cam": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-bc-fernie-alpine-resort",
+      "name": "Fernie Alpine Resort",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://skifernie.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        49.463,
+        -115.087
+      ],
+      "cam": "https://skifernie.com/conditions/mountain-cam/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-bc-kicking-horse-mountain-resort",
+      "name": "Kicking Horse Mountain Resort",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://kickinghorseresort.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        51.298,
+        -117.047
+      ],
+      "cam": "https://kickinghorseresort.com/conditions/mountain-cam/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-bc-kimberley-alpine-resort",
+      "name": "Kimberley Alpine Resort",
+      "state": "BC",
+      "location": "British Columbia",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://skikimberley.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        49.689,
+        -116.004
+      ],
+      "cam": "https://skikimberley.com/conditions/mountain-cam/",
+      "trailMap": "https://skikimberley.com/discover-kimberley/resort-map/",
+      "trailMapVerified": "2026-11-20",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-ab-nakiska-ski-area",
+      "name": "Nakiska Ski Area",
+      "state": "AB",
+      "location": "Alberta",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://skinakiska.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        50.942,
+        -115.151
+      ],
+      "cam": "https://skinakiska.com/conditions/mountain-cam/",
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      }
+    },
+    {
+      "id": "epic-qc-mont-sainte-anne",
+      "name": "Mont-Sainte-Anne",
+      "state": "QC",
+      "location": "Quebec",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://mont-sainte-anne.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        47.075,
+        -70.907
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://mont-sainte-anne.com/en/alpine-skiing-webcams/"
+    },
+    {
+      "id": "epic-qc-stoneham",
+      "name": "Stoneham",
+      "state": "QC",
+      "location": "Quebec",
+      "country": "Canada",
+      "passName": "Epic",
+      "group": "",
+      "site": "https://ski-stoneham.com/",
+      "source": "https://www.epicpass.com/",
+      "verified": "2026-11-20",
+      "coordinates": [
+        47.027,
+        -71.385
+      ],
+      "servicesVerified": "2026-11-20",
+      "terrainAvailability": {
+        "status": "unavailable",
+        "reason": "Trail geometry has not been downloaded and verified for this resort.",
+        "operatingStatus": false
+      },
+      "cam": "https://ski-stoneham.com/en/webcams/",
+      "trailMap": "https://ski-stoneham.com/en/skiing-riding/trail-map/",
+      "trailMapVerified": "2026-11-20"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "epic-co-vail": {
+    "snapshot": "epic-co-vail-2026-11-22.json",
+    "boundaryName": "Vail",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary and lift inventory checked."
+  },
+  "epic-co-breckenridge": {
+    "snapshot": "epic-co-breckenridge-2026-11-22.json",
+    "boundaryName": null,
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Tight east/west separation excludes Copper lifts and includes Kensho, Zendo and Freedom outside the outdated resort boundary."
+  },
+  "ikon-co-copper-mountain-resort": {
+    "snapshot": "ikon-co-copper-mountain-resort-2026-11-22.json",
+    "boundaryName": "Copper Mountain",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary and lift inventory checked."
+  },
+  "ikon-co-winter-park-resort": {
+    "snapshot": "ikon-co-winter-park-resort-2026-11-22.json",
+    "boundaryName": "Winter Park Resort",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; Super Gauge, Gondola, Panoramic and Eagle Wind confirmed."
+  },
+  "ikon-co-aspen-mountain": {
+    "snapshot": "aspen-group-2026-11-22.json",
+    "boundaryName": "Aspen Mountain",
+    "downloadedAt": "2026-11-22",
+    "license": "ODbL-1.0",
+    "source": "https://overpass-api.de/api/interpreter",
+    "validation": "Four neighboring resorts isolated by named winter-sport boundaries; named lift inventory inspected."
+  },
+  "ikon-co-aspen-highlands": {
+    "snapshot": "aspen-group-2026-11-22.json",
+    "boundaryName": "Aspen Highlands",
+    "downloadedAt": "2026-11-22",
+    "license": "ODbL-1.0",
+    "source": "https://overpass-api.de/api/interpreter",
+    "validation": "Four neighboring resorts isolated by named winter-sport boundaries; named lift inventory inspected."
+  },
+  "ikon-co-buttermilk": {
+    "snapshot": "aspen-group-2026-11-22.json",
+    "boundaryName": "Buttermilk",
+    "downloadedAt": "2026-11-22",
+    "license": "ODbL-1.0",
+    "source": "https://overpass-api.de/api/interpreter",
+    "validation": "Four neighboring resorts isolated by named winter-sport boundaries; named lift inventory inspected."
+  },
+  "ikon-co-snowmass": {
+    "snapshot": "aspen-group-2026-11-22.json",
+    "boundaryName": "Aspen Snowmass",
+    "downloadedAt": "2026-11-22",
+    "license": "ODbL-1.0",
+    "source": "https://overpass-api.de/api/interpreter",
+    "validation": "Four neighboring resorts isolated by named winter-sport boundaries; named lift inventory inspected."
+  },
+  "epic-co-beaver-creek": {
+    "snapshot": "epic-co-beaver-creek-2026-11-22.json",
+    "boundaryName": "Beaver Creek Resort",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  },
+  "epic-co-keystone": {
+    "snapshot": "epic-co-keystone-2026-11-22.json",
+    "boundaryName": "Keystone",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  },
+  "epic-co-crested-butte": {
+    "snapshot": "co-final-batch-2026-11-22.json",
+    "boundaryName": "Crested Butte Mountain Resort",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  },
+  "epic-co-telluride": {
+    "snapshot": "co-final-batch-2026-11-22.json",
+    "boundaryName": "Telluride Ski Area",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  },
+  "ikon-co-eldora-mountain-resort": {
+    "snapshot": "co-final-batch-2026-11-22.json",
+    "boundaryName": "Eldora",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  },
+  "ikon-co-steamboat": {
+    "snapshot": "co-final-batch-2026-11-22.json",
+    "boundaryName": "Steamboat Ski Resort",
+    "downloadedAt": "2026-11-22",
+    "source": "https://overpass-api.de/api/interpreter",
+    "license": "ODbL-1.0",
+    "validation": "Named resort boundary; lift inventory inspected separately from official totals."
+  }
+}

@@ -1,0 +1,79 @@
+[
+  {
+    "title": "Snow Stake Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Snow Stake",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___snow_stake_1791911251460&profile=p_mv73ltlvh5y3&sig=229846a966fa5168247fb1f6&exp=1823457182983"
+        }
+      }
+    }
+  },
+  {
+    "title": "Center Village HD Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Center Village",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___center_village_1791904709663&profile=p_mv73ltai4rrm&sig=9caba10ec05c8f520c17809e&exp=1823457182568"
+        }
+      }
+    }
+  },
+  {
+    "title": "Excelerator Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Excelerator",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___excelerator_1791911614707&profile=p_mv73lu8s09h9&sig=d894b4cf6f071ddcc4f8354d&exp=1823457183912"
+        }
+      }
+    }
+  },
+  {
+    "title": "Super Bee HD Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Super Bee",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___super_bee_1791911334637&profile=p_mv73ltsax4iy&sig=ab441d90fd0d1070c6a9a0c0&exp=1823457183178"
+        }
+      }
+    }
+  },
+  {
+    "title": "Aerie Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Aerie Cam",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_mid_mountain_aerie_building_1791911666410&profile=p_mwf9jwj8xqsp&sig=1d99befd270f3cd506e8f267&exp=1952271683026"
+        }
+      }
+    }
+  },
+  {
+    "title": "Woodward Terrain Park Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Terrain Park",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___terrain_park_1791911112236&profile=p_mv73ltgsj4hw&sig=6407b4fedcf884ffa066b74b&exp=1823457182751"
+        }
+      }
+    }
+  },
+  {
+    "title": "Union Peak Cam",
+    "relationships": {
+      "hdRelayCam": {
+        "name": "Union Peak Cam",
+        "hdRelayLink": {
+          "uri": "https://watch.hdrelay.io/player.html?cam=cam_copper_mountain___union_1790871057199&profile=p_mupx9xs19yqh&sig=eb55eebb20762da1b9711c00&exp=1823459395705"
+        }
+      }
+    }
+  }
+]

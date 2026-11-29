@@ -1,0 +1,96 @@
+{
+  "checkedDate": "2026-11-21",
+  "enabled": [
+    {
+      "resortId": "ikon-ab-banff-sunshine",
+      "provider": "skibig3-xml",
+      "url": "https://xml.skibanff.com/",
+      "result": "HTTP 200, valid conditions XML; schema and report timestamp verified",
+      "documentation": "https://www.skibig3.com/api/"
+    },
+    {
+      "resortId": "epic-bc-fernie-alpine-resort",
+      "provider": "rcr-json",
+      "result": "HTTP 200, resort identity and dated snow report verified"
+    },
+    {
+      "resortId": "epic-bc-kicking-horse-mountain-resort",
+      "provider": "rcr-json",
+      "result": "HTTP 200, resort identity and dated snow report verified"
+    },
+    {
+      "resortId": "epic-bc-kimberley-alpine-resort",
+      "provider": "rcr-json",
+      "result": "HTTP 200, resort identity and dated snow report verified"
+    },
+    {
+      "resortId": "epic-ab-nakiska-ski-area",
+      "provider": "rcr-json",
+      "result": "HTTP 200, resort identity and dated preview-weekend report verified"
+    },
+    {
+      "resortId": "ikon-ab-lake-louise-ski-resort",
+      "provider": "louise-page",
+      "result": "Official conditions page HTTP 200; November 21 observation, upper plot base 28 cm and 4 open lifts. Total lift inventory not supplied, remains null."
+    },
+    {
+      "resortId": "ikon-bc-sun-peaks-resort",
+      "provider": "sunpeaks-page",
+      "result": "Official report HTTP 200; parsed 24h snow, mid-mountain base and lift counts. Source timestamps still undergo future/stale gates."
+    },
+    {
+      "resortId": "ikon-bc-panorama",
+      "provider": "panorama-page",
+      "result": "Official report HTTP 200; explicit operations update is November 2, so readings remain hidden. Current weather does not refresh operations timestamp."
+    }
+  ],
+  "pending": [
+    {
+      "resortId": "ikon-ab-mt-norquay",
+      "url": "https://xml.banffnorquay.com/",
+      "error": "HTTP 403 Forbidden",
+      "action": "Keep official report link; do not evade restriction"
+    }
+  ],
+  "candidatePageAdapters": [
+    "Telluride",
+    "Killington / Pico",
+    "Snowriver / Granite Peak / Lutsen",
+    "Sun Peaks"
+  ],
+  "rules": [
+    "Public accessibility does not establish an unrestricted commercial redistribution license. Confirm terms before commercial launch.",
+    "10 minute cache; up to 6 hour stale cache on retrieval error. UI hides snow older than 24 hours and labels older lift reports.",
+    "RCR snowReport.resortOpenFlag is the operating-status source. liftReport.resortOpenText can misleadingly say Open while all lifts are closed; it is not used.",
+    "RCR liftReport contains Auto schedules and stale spring timestamps; do not convert Auto into Open or use it to establish winter opening.",
+    "RCR lift totals are explicit official report-page inventory denominators. Per-lift feeds may include different carpet inventories; no geometry counts are used.",
+    "SkiBig3 snowfall-total-lower is season snowfall, never base depth. Use base-lower and snowfall-24-hours-lower in cm.",
+    "SkiBig3 XML has no resort name; enable only the individually verified and pinned Sunshine URL. Other XML resorts require separate schema and identity validation.",
+    "Status audit fallback covers 39 resorts and expires in 48 hours. Fresh explicit reports override it. Past tentative opening dates never automatically become Open.",
+    "No Liftie requests and no map downloads were made. Existing terrain geometry does not establish operating status."
+  ],
+  "canadaAudit": {
+    "checkedDate": "2026-11-21",
+    "configuredReports": 11,
+    "officialLinksOnly": 8,
+    "staleReports": {
+      "ikon-on-blue-mountain": "2026-11-16",
+      "ikon-qc-tremblant": "2026-11-11",
+      "epic-bc-kimberley-alpine-resort": "2026-11-20; beyond 24h cutoff when checked",
+      "ikon-bc-panorama": "2026-11-02"
+    },
+    "http403": [
+      "ikon-bc-cypress-mountain",
+      "ikon-bc-red-mountain",
+      "ikon-bc-revelstoke-mountain-resort",
+      "ikon-bc-silverstar-mountain",
+      "ikon-ab-mt-norquay"
+    ],
+    "remainingPageResearch": [
+      "ikon-qc-le-massif-de-charlevoix",
+      "epic-qc-mont-sainte-anne",
+      "epic-qc-stoneham"
+    ],
+    "note": "No attempts to evade HTTP 403. Norquay XML is not retried. Fresh feed wrapper timestamps must not replace observation timestamps."
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "directoryCount": 104,
+  "weather": {
+    "noaa": 85,
+    "eccc": 19
+  },
+  "conditionAdapters": {
+    "mtnpowder": 18,
+    "sierra-page": 1,
+    "vail-page": 33,
+    "link": 30,
+    "holding-page": 3,
+    "alta-page": 1,
+    "boyne-print": 6,
+    "aspen-json": 4,
+    "panorama-page": 1,
+    "sunpeaks-page": 1,
+    "skibig3-xml": 1,
+    "louise-page": 1,
+    "rcr-json": 4
+  },
+  "mappedResorts": 37,
+  "cameraLinks": 89,
+  "officialTrailMapLinks": 80,
+  "note": "Configured adapters may have missing, stale or blocked upstream reports. API registration-required roads use official links until credentials are supplied.",
+  "statusAudit": {
+    "checkedAt": "2026-11-21T17:10:00Z",
+    "auditedResorts": 101,
+    "note": "Ikon opening list and OnTheSnow projected-opening snapshot; retained newer individual resort notices. 48 hour expiry. Projections and elapsed opening dates never establish operations."
+  },
+  "canadaReports": {
+    "configured": 11,
+    "linkOnly": 8,
+    "note": "Configured is not fresh. Blue Mountain, Tremblant, Kimberley and Panorama had old observations during November 21 audit; several other official sites returned HTTP 403."
+  },
+  "coloradoAudit": {
+    "checkedAt": "2026-11-22",
+    "statusProviders": [
+      "vail-page",
+      "mtnpowder"
+    ],
+    "newReportResorts": [
+      "epic-co-crested-butte"
+    ],
+    "note": "Shared status reconciliation now checks identified winter trails and source-specific status timestamps. Camera discovery includes provider page-data, HDRelay, IPCamLive, Roundshot and verified Steamboat YouTube fallbacks. Discovery is not a guarantee that playback is online."
+  }
+}

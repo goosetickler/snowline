@@ -1,0 +1,2717 @@
+{
+  "checkedDate": "2026-11-20",
+  "scope": "89 newly configured directory entries",
+  "resorts": [
+    {
+      "resortId": "ikon-ak-alyeska-resort",
+      "homepage": "https://www.alyeskaresort.com",
+      "homepageStatus": null,
+      "homepageError": "HTTP Error 307: Temporary Redirect",
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.alyeskaresort.com/mountain-report-winter/"
+      },
+      "cameraUrl": "https://www.alyeskaresort.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-id-schweitzer",
+      "homepage": "https://www.schweitzer.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.schweitzer.com/mountain-info/mountain-report",
+        "feedName": "Schweitzer"
+      },
+      "cameraUrl": "https://www.schweitzer.com/mountain-info/webcam",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-id-sun-valley",
+      "homepage": "https://www.sunvalley.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "holding-page",
+        "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+        "area": "bald"
+      },
+      "cameraUrl": "https://www.sunvalley.com/the-mountain/web-cams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-id-dollar-mountain",
+      "homepage": "https://www.sunvalley.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "holding-page",
+        "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+        "area": "dollar"
+      },
+      "cameraUrl": "https://www.sunvalley.com/the-mountain/web-cams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-alta-ski-area",
+      "homepage": "https://www.alta.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "alta-page",
+        "sourceUrl": "https://www.alta.com/weather"
+      },
+      "cameraUrl": "https://www.alta.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-brighton",
+      "homepage": "https://www.brightonresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.brightonresort.com/conditions",
+        "feedUrl": "https://printedreports.boyneresorts.com/br",
+        "timeZone": "America/Denver"
+      },
+      "cameraUrl": "https://www.brightonresort.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-deer-valley-resort",
+      "homepage": "https://www.deervalley.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
+        "feedName": "Deer Valley"
+      },
+      "cameraUrl": "https://www.deervalley.com/explore-the-mountain/webcams",
+      "trailMapUrl": "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-snowbasin",
+      "homepage": "https://www.snowbasin.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "holding-page",
+        "sourceUrl": "https://www.snowbasin.com/the-mountain/mountain-report/",
+        "area": "snowbasin"
+      },
+      "cameraUrl": "https://www.snowbasin.com/the-mountain/web-cams/",
+      "trailMapUrl": "https://www.snowbasin.com/the-mountain/trail-maps/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-snowbird",
+      "homepage": "https://www.snowbird.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/"
+      },
+      "cameraUrl": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+      "trailMapUrl": "https://www.snowbird.com/the-mountain/maps/winter-trail-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ut-solitude-mountain-resort",
+      "homepage": "https://www.solitudemountain.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.solitudemountain.com",
+        "feedName": "Solitude"
+      },
+      "cameraUrl": "https://www.solitudemountain.com/mountain-and-village/webcams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-arapahoe-basin",
+      "homepage": "https://www.arapahoebasin.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.arapahoebasin.com/snow-report/",
+        "feedName": "Arapahoe Basin"
+      },
+      "cameraUrl": "https://www.arapahoebasin.com/mountain-cams/",
+      "trailMapUrl": "https://www.arapahoebasin.com/trail-maps/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-aspen-mountain",
+      "homepage": "https://www.aspensnowmass.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "aspen-json",
+        "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/snow-and-grooming-report",
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenMountain"
+      },
+      "cameraUrl": "https://www.aspensnowmass.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-aspen-highlands",
+      "homepage": "https://www.aspensnowmass.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "aspen-json",
+        "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-highlands/snow-and-grooming-report",
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenHighlands"
+      },
+      "cameraUrl": "https://www.aspensnowmass.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-buttermilk",
+      "homepage": "https://www.aspensnowmass.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "aspen-json",
+        "sourceUrl": "https://www.aspensnowmass.com/four-mountains/buttermilk/snow-and-grooming-report",
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Buttermilk"
+      },
+      "cameraUrl": "https://www.aspensnowmass.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-snowmass",
+      "homepage": "https://www.aspensnowmass.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "aspen-json",
+        "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report",
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Snowmass"
+      },
+      "cameraUrl": "https://www.aspensnowmass.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-copper-mountain-resort",
+      "homepage": "https://www.coppercolorado.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/"
+      },
+      "cameraUrl": "https://www.coppercolorado.com/the-mountain/webcams/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-eldora-mountain-resort",
+      "homepage": "https://www.eldora.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/"
+      },
+      "cameraUrl": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+      "trailMapUrl": "https://www.eldora.com/the-mountain/maps/alpine-trail-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-steamboat",
+      "homepage": "https://www.steamboat.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.steamboat.com",
+        "feedName": "Steamboat"
+      },
+      "cameraUrl": "https://www.steamboat.com",
+      "trailMapUrl": "https://www.steamboat.com/the-mountain/trail-map",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-co-winter-park-resort",
+      "homepage": "https://www.winterparkresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.winterparkresort.com/the-mountain/mountain-report",
+        "feedName": "Winter Park"
+      },
+      "cameraUrl": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-mt-big-sky-resort",
+      "homepage": "https://www.bigskyresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions"
+      },
+      "cameraUrl": "https://www.bigskyresort.com/current-conditions/webcams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-wy-jackson-hole-mountain-resort",
+      "homepage": "https://www.jacksonhole.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report"
+      },
+      "cameraUrl": "https://www.jacksonhole.com/live-mountain-cams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-nm-taos-ski-valley",
+      "homepage": "https://www.skitaos.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skitaos.com"
+      },
+      "cameraUrl": "https://www.skitaos.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-pa-blue-mountain-resort",
+      "homepage": "https://www.skibluemt.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skibluemt.com"
+      },
+      "cameraUrl": "https://www.skibluemt.com/mountain-cams/",
+      "trailMapUrl": "https://www.skibluemt.com/winter-sports/skiing-snowboarding/trail-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-pa-camelback-resort",
+      "homepage": "https://www.camelbackresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions"
+      },
+      "cameraUrl": "https://www.camelbackresort.com",
+      "trailMapUrl": "https://www.camelbackresort.com/trail-map",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-mi-boyne-mountain",
+      "homepage": "https://www.boynemountain.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.boynemountain.com/conditions",
+        "feedUrl": "https://printedreports.boyneresorts.com/bm",
+        "timeZone": "America/New_York"
+      },
+      "cameraUrl": "https://www.boynemountain.com",
+      "trailMapUrl": "https://www.boynemountain.com/mountain-maps",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-mi-the-highlands",
+      "homepage": "https://www.highlandsharborsprings.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.highlandsharborsprings.com/conditions",
+        "feedUrl": "https://printedreports.boyneresorts.com/th",
+        "timeZone": "America/New_York"
+      },
+      "cameraUrl": "https://www.highlandsharborsprings.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-mi-snowriver-mountain-resort",
+      "homepage": "https://www.snowriver.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.snowriver.com/mountain-info/mountain-report"
+      },
+      "cameraUrl": "https://www.snowriver.com/mountain-info/our-webcams",
+      "trailMapUrl": "https://www.snowriver.com/mountain-info/trail-map-mountain-stats",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-wi-granite-peak-resort",
+      "homepage": "https://www.skigranitepeak.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report"
+      },
+      "cameraUrl": "https://www.skigranitepeak.com/mountain-info/live-web-cams",
+      "trailMapUrl": "https://www.skigranitepeak.com/mountain-info/trail-map-mountain-stats",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-vt-killington",
+      "homepage": "https://killington.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://killington.com/mountain-report"
+      },
+      "cameraUrl": "https://killington.com/webcams",
+      "trailMapUrl": "https://killington.com/winter-trail-map",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-vt-pico-mountain",
+      "homepage": "https://picomountain.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://picomountain.com/mountain-report/"
+      },
+      "cameraUrl": "https://picomountain.com/webcams",
+      "trailMapUrl": "https://picomountain.com/winter-trail-map",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-vt-stratton",
+      "homepage": "https://www.stratton.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.stratton.com",
+        "feedName": "Stratton"
+      },
+      "cameraUrl": "https://www.stratton.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-vt-sugarbush-resort",
+      "homepage": "https://www.sugarbush.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.sugarbush.com",
+        "feedName": "Sugarbush"
+      },
+      "cameraUrl": "https://www.sugarbush.com/mountain/webcams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-nh-loon-mountain",
+      "homepage": "https://www.loonmtn.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.loonmtn.com/conditions",
+        "feedUrl": "https://printedreports.boyneresorts.com/lm",
+        "timeZone": "America/New_York"
+      },
+      "cameraUrl": "https://www.loonmtn.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-mn-lutsen-mountains",
+      "homepage": "https://www.lutsen.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report"
+      },
+      "cameraUrl": "https://www.lutsen.com/mountain-info/our-webcam",
+      "trailMapUrl": "https://www.lutsen.com/mountain-info/trail-map-mountain-stats",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-wv-snowshoe",
+      "homepage": "https://www.snowshoemtn.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.snowshoemtn.com",
+        "feedName": "Snowshoe"
+      },
+      "cameraUrl": "https://www.snowshoemtn.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-me-sugarloaf",
+      "homepage": "https://www.sugarloaf.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.sugarloaf.com/conditions-and-cams",
+        "feedUrl": "https://printedreports.boyneresorts.com/sl",
+        "timeZone": "America/New_York"
+      },
+      "cameraUrl": "https://www.sugarloaf.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-me-sunday-river",
+      "homepage": "https://www.sundayriver.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "boyne-print",
+        "sourceUrl": "https://www.sundayriver.com/mountain-report",
+        "feedUrl": "https://printedreports.boyneresorts.com/sr",
+        "timeZone": "America/New_York"
+      },
+      "cameraUrl": "https://www.sundayriver.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-on-blue-mountain",
+      "homepage": "https://www.bluemountain.ca",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.bluemountain.ca/mountain/mountain-report",
+        "feedName": "Blue"
+      },
+      "cameraUrl": "https://www.bluemountain.ca/mountain/webcams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-bc-cypress-mountain",
+      "homepage": "https://www.cypressmountain.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.cypressmountain.com/mountain-report"
+      },
+      "cameraUrl": "https://www.cypressmountain.com",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-bc-panorama",
+      "homepage": "https://www.panoramaresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "panorama-page",
+        "sourceUrl": "https://www.panoramaresort.com/panorama-today/daily-snow-report"
+      },
+      "cameraUrl": "https://www.panoramaresort.com/panorama-today/mountain-webcams/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official HTML fetched and parser tested November 21; dated readings still pass normal freshness gates."
+    },
+    {
+      "resortId": "ikon-bc-red-mountain",
+      "homepage": "https://www.redresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.redresort.com/report?snowreport"
+      },
+      "cameraUrl": "https://www.redresort.com",
+      "trailMapUrl": "https://www.redresort.com/maps-stats/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-bc-revelstoke-mountain-resort",
+      "homepage": "https://www.revelstokemountainresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/"
+      },
+      "cameraUrl": "https://www.revelstokemountainresort.com/mountain/conditions/webcams/",
+      "trailMapUrl": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-bc-silverstar-mountain",
+      "homepage": "https://www.skisilverstar.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/"
+      },
+      "cameraUrl": "https://www.skisilverstar.com/the-mountain/webcams/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-bc-sun-peaks-resort",
+      "homepage": "https://www.sunpeaksresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "sunpeaks-page",
+        "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+        "reportYear": 2026
+      },
+      "cameraUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
+      "trailMapUrl": "https://www.sunpeaksresort.com/ski-ride/the-mountain/trail-maps-stats",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official HTML fetched and parser tested November 21; dated readings still pass normal freshness gates."
+    },
+    {
+      "resortId": "ikon-qc-le-massif-de-charlevoix",
+      "homepage": "https://www.lemassif.com/fr",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.lemassif.com/fr"
+      },
+      "cameraUrl": "https://www.lemassif.com/fr/montagne/hiver/neige-meteo-et-webcams",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-qc-tremblant",
+      "homepage": "https://www.tremblant.ca",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "mtnpowder",
+        "sourceUrl": "https://www.tremblant.ca",
+        "feedName": "Tremblant"
+      },
+      "cameraUrl": "https://www.tremblant.ca",
+      "trailMapUrl": "https://www.tremblant.ca/mountain-village/maps",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "ikon-ab-banff-sunshine",
+      "homepage": "https://www.skibanff.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "skibig3-xml",
+        "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
+        "feedUrl": "https://xml.skibanff.com/",
+        "feedName": "Banff Sunshine"
+      },
+      "cameraUrl": "https://www.skibanff.com/webcams",
+      "trailMapUrl": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Public first-party feed fetched HTTP 200 and schema validated November 21, 2026; see new-source-audit.json."
+    },
+    {
+      "resortId": "ikon-ab-lake-louise-ski-resort",
+      "homepage": "https://www.skilouise.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "louise-page",
+        "sourceUrl": "https://www.skilouise.com/snow-conditions/"
+      },
+      "cameraUrl": "https://www.skilouise.com/mountain-cam/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official HTML fetched and parser tested November 21; dated readings still pass normal freshness gates."
+    },
+    {
+      "resortId": "ikon-ab-mt-norquay",
+      "homepage": "https://banffnorquay.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://banffnorquay.com/"
+      },
+      "cameraUrl": "https://banffnorquay.com/webcam/",
+      "trailMapUrl": "https://banffnorquay.com/trail-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-vail",
+      "homepage": "https://www.vail.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-beaver-creek",
+      "homepage": "https://www.beavercreek.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.beavercreek.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-breckenridge",
+      "homepage": "https://www.breckenridge.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-keystone",
+      "homepage": "https://www.keystoneresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.keystoneresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-crested-butte",
+      "homepage": "https://www.skicb.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.skicb.com"
+      },
+      "cameraUrl": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-co-telluride",
+      "homepage": "https://tellurideskiresort.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://tellurideskiresort.com/snow-report/"
+      },
+      "cameraUrl": "https://tellurideskiresort.com/webcams/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-ut-park-city",
+      "homepage": "https://www.parkcitymountain.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "liftsUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-vt-stowe",
+      "homepage": "https://www.stowe.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-vt-okemo",
+      "homepage": "https://www.okemo.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-vt-mount-snow",
+      "homepage": "https://www.mountsnow.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "liftsUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-nh-attitash",
+      "homepage": "https://www.attitash.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.attitash.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-nh-crotched-mountain",
+      "homepage": "https://www.crotchedmtn.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.crotchedmtn.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-nh-wildcat",
+      "homepage": "https://www.skiwildcat.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skiwildcat.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-nh-mount-sunapee",
+      "homepage": "https://www.mountsunapee.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.mountsunapee.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-ny-hunter-mountain",
+      "homepage": "https://www.huntermtn.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-mn-afton-alps",
+      "homepage": "https://www.aftonalps.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.aftonalps.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-mi-mt-brighton",
+      "homepage": "https://www.mtbrighton.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-oh-mad-river-mountain",
+      "homepage": "https://www.skimadriver.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skimadriver.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-oh-alpine-valley",
+      "homepage": "https://www.alpinevalleyohio.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.alpinevalleyohio.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-oh-boston-mills",
+      "homepage": "https://www.bmbw.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+      },
+      "cameraUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-oh-brandywine",
+      "homepage": "https://www.bmbw.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+      },
+      "cameraUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-wi-wilmot-mountain",
+      "homepage": "https://www.wilmotmountain.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.wilmotmountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-mo-snow-creek",
+      "homepage": "https://www.skisnowcreek.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skisnowcreek.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-mo-hidden-valley",
+      "homepage": "https://www.hiddenvalleyski.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-in-paoli-peaks",
+      "homepage": "https://www.paolipeaks.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.paolipeaks.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-seven-springs",
+      "homepage": "https://www.7springs.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.7springs.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.7springs.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-laurel-mountain",
+      "homepage": "https://www.laurelmountainski.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.laurelmountainski.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-liberty-mountain",
+      "homepage": "https://www.libertymountainresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.libertymountainresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-hidden-valley",
+      "homepage": "https://www.hiddenvalleyresort.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.hiddenvalleyresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-jack-frost",
+      "homepage": "https://www.jfbb.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+      },
+      "cameraUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-big-boulder",
+      "homepage": "https://www.jfbb.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+      },
+      "cameraUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-roundtop-mountain",
+      "homepage": "https://www.skiroundtop.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skiroundtop.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-pa-whitetail-resort",
+      "homepage": "https://www.skiwhitetail.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+      },
+      "cameraUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.skiwhitetail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-bc-whistler-blackcomb",
+      "homepage": "https://www.whistlerblackcomb.com",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "vail-page",
+        "sourceUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "liftsUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+      },
+      "cameraUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "trailMapUrl": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-bc-fernie-alpine-resort",
+      "homepage": "https://skifernie.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "rcr-json",
+        "sourceUrl": "https://skifernie.com/conditions/snow-report/",
+        "feedUrl": "https://skifernie.com/wp-content/themes/kallyas-child/reportData/snowReport.json",
+        "feedName": "Fernie Alpine Resort",
+        "liftsTotal": 10
+      },
+      "cameraUrl": "https://skifernie.com/conditions/mountain-cam/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Public first-party feed fetched HTTP 200 and schema validated November 21, 2026; see new-source-audit.json."
+    },
+    {
+      "resortId": "epic-bc-kicking-horse-mountain-resort",
+      "homepage": "https://kickinghorseresort.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "rcr-json",
+        "sourceUrl": "https://kickinghorseresort.com/conditions/snow-report/",
+        "feedUrl": "https://kickinghorseresort.com/wp-content/themes/kallyas-child/reportData/snowReport.json",
+        "feedName": "Kicking Horse Mountain Resort",
+        "liftsTotal": 5
+      },
+      "cameraUrl": "https://kickinghorseresort.com/conditions/mountain-cam/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Public first-party feed fetched HTTP 200 and schema validated November 21, 2026; see new-source-audit.json."
+    },
+    {
+      "resortId": "epic-bc-kimberley-alpine-resort",
+      "homepage": "https://skikimberley.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "rcr-json",
+        "sourceUrl": "https://skikimberley.com/conditions/snow-report/",
+        "feedUrl": "https://skikimberley.com/wp-content/themes/kallyas-child/reportData/snowReport.json",
+        "feedName": "Kimberley Alpine Resort",
+        "liftsTotal": 5
+      },
+      "cameraUrl": "https://skikimberley.com/conditions/mountain-cam/",
+      "trailMapUrl": "https://skikimberley.com/discover-kimberley/resort-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Public first-party feed fetched HTTP 200 and schema validated November 21, 2026; see new-source-audit.json."
+    },
+    {
+      "resortId": "epic-ab-nakiska-ski-area",
+      "homepage": "https://skinakiska.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "rcr-json",
+        "sourceUrl": "https://skinakiska.com/conditions/snow-report/",
+        "feedUrl": "https://skinakiska.com/wp-content/themes/kallyas-child/reportData/snowReport.json",
+        "feedName": "Nakiska Ski Area",
+        "liftsTotal": 6
+      },
+      "cameraUrl": "https://skinakiska.com/conditions/mountain-cam/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Public first-party feed fetched HTTP 200 and schema validated November 21, 2026; see new-source-audit.json."
+    },
+    {
+      "resortId": "epic-qc-mont-sainte-anne",
+      "homepage": "https://mont-sainte-anne.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/"
+      },
+      "cameraUrl": "https://mont-sainte-anne.com/en/alpine-skiing-webcams/",
+      "trailMapUrl": null,
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    },
+    {
+      "resortId": "epic-qc-stoneham",
+      "homepage": "https://ski-stoneham.com/",
+      "homepageStatus": 200,
+      "homepageError": null,
+      "report": {
+        "provider": "link",
+        "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/"
+      },
+      "cameraUrl": "https://ski-stoneham.com/en/webcams/",
+      "trailMapUrl": "https://ski-stoneham.com/en/skiing-riding/trail-map/",
+      "coordinatePrecision": "approximate base area",
+      "verification": "Official homepage link discovery or indexed official page; data adapter may still fail or omit fields."
+    }
+  ],
+  "urlChecks": {
+    "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Alpine Valley Resort",
+      "bytesRead": 265214,
+      "genericBlock": false
+    },
+    "https://www.jacksonhole.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.jacksonhole.com/mountain-report",
+      "title": "Mountain Snow Report - Jackson Hole Mountain Resort",
+      "bytesRead": 213809,
+      "genericBlock": false
+    },
+    "https://www.lutsen.com/mountain-info/our-webcam": {
+      "status": 200,
+      "finalUrl": "https://www.lutsen.com/mountain-info/our-webcam",
+      "title": "Our Webcam | Lutsen Mountains",
+      "bytesRead": 68353,
+      "genericBlock": false
+    },
+    "https://www.bluemountain.ca/mountain/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.bluemountain.ca/mountain/webcams",
+      "title": "Webcams | Blue Mountain Resort",
+      "bytesRead": 172859,
+      "genericBlock": false
+    },
+    "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Live Minnesota Snow Web Cam | Afton Alps Resort",
+      "bytesRead": 288679,
+      "genericBlock": false
+    },
+    "https://picomountain.com/webcams": {
+      "status": 200,
+      "finalUrl": "https://picomountain.com/webcams",
+      "title": "Experience Pico Mountain's Live Webcams",
+      "bytesRead": 72321,
+      "genericBlock": false
+    },
+    "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Whitetail Weather Forecast - Snow &amp; Ski Conditions | Whitetail Mountain Resort",
+      "bytesRead": 372516,
+      "genericBlock": false
+    },
+    "https://www.highlandsharborsprings.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.highlandsharborsprings.com/mountain-report",
+      "title": "Mountain Report - Lift Status &amp; Condition Updates | The Highlands",
+      "bytesRead": 426632,
+      "genericBlock": false
+    },
+    "https://www.boynemountain.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.boynemountain.com/mountain-report",
+      "title": "Mountain Report - Latest Conditions for Skiing and Riding | Boyne Mountain",
+      "bytesRead": 686611,
+      "genericBlock": false
+    },
+    "https://kickinghorseresort.com/conditions/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://kickinghorseresort.com/conditions/snow-report/",
+      "title": "Snow Report &#8211; Kicking Horse Mountain Resort",
+      "bytesRead": 246548,
+      "genericBlock": false
+    },
+    "https://www.skiwildcat.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Wildcat Mountain Weather Forecast - Snow &amp; Ski Conditions | Wildcat Mountain Resort",
+      "bytesRead": 368346,
+      "genericBlock": false
+    },
+    "https://www.sugarloaf.com": {
+      "status": 200,
+      "finalUrl": "https://www.sugarloaf.com",
+      "title": "Sugarloaf.com | Sugarloaf",
+      "bytesRead": 514732,
+      "genericBlock": false
+    },
+    "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Wilmot Mountain Resort",
+      "bytesRead": 281187,
+      "genericBlock": false
+    },
+    "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.vail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Vail Live Mountain Cams | Vail Mountain",
+      "bytesRead": 318219,
+      "genericBlock": false
+    },
+    "https://www.camelbackresort.com/snow-report-conditions": {
+      "status": 200,
+      "finalUrl": "https://www.camelbackresort.com/snow-report-conditions",
+      "title": "Poconos Snow Report & Ski Conditions | Camelback Resort",
+      "bytesRead": 165920,
+      "genericBlock": false
+    },
+    "https://www.alta.com/lift-terrain-status": {
+      "status": 200,
+      "finalUrl": "https://www.alta.com/lift-terrain-status",
+      "title": "Lift and Terrain Status",
+      "bytesRead": 154139,
+      "genericBlock": false
+    },
+    "https://www.solitudemountain.com/mountain-and-village/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.solitudemountain.com/mountain-and-village/webcams",
+      "title": "Solitude Weather &amp; Live Webcams | Solitude Mountain Resort",
+      "bytesRead": 90782,
+      "genericBlock": false
+    },
+    "https://www.paolipeaks.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.paolipeaks.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Paoli Peaks Mountain Resort",
+      "bytesRead": 262972,
+      "genericBlock": false
+    },
+    "https://www.boynemountain.com/mountain-maps": {
+      "status": 200,
+      "finalUrl": "https://www.boynemountain.com/mountain-maps",
+      "title": "Interactive Mountain Trail Maps &amp; Resort Navigation Guides | Boyne Mountain",
+      "bytesRead": 680623,
+      "genericBlock": false
+    },
+    "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Breckenridge Weather | Forecast &amp; Snow Totals | Breckenridge Resort",
+      "bytesRead": 432465,
+      "genericBlock": false
+    },
+    "https://www.skibluemt.com/mountain-cams/": {
+      "status": 200,
+      "finalUrl": "https://www.skibluemt.com/mountain-cams/",
+      "title": "Live Blue Mountain Cams | See the Slopes in Real Time",
+      "bytesRead": 86059,
+      "genericBlock": false
+    },
+    "https://skifernie.com/conditions/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://skifernie.com/conditions/snow-report/",
+      "title": "Snow Report - Fernie Alpine Resort",
+      "bytesRead": 244141,
+      "genericBlock": false
+    },
+    "https://killington.com/webcams": {
+      "status": 200,
+      "finalUrl": "https://killington.com/webcams",
+      "title": "Live Webcams at Killington Resort",
+      "bytesRead": 84887,
+      "genericBlock": false
+    },
+    "https://www.sunpeaksresort.com/ski-ride/the-mountain/trail-maps-stats": {
+      "status": 200,
+      "finalUrl": "https://www.sunpeaksresort.com/ski-ride/the-mountain/trail-maps-stats",
+      "title": "Trail Maps &amp; Stats | Sun Peaks Resort",
+      "bytesRead": 93716,
+      "genericBlock": false
+    },
+    "https://www.skicb.com": {
+      "status": 200,
+      "finalUrl": "https://www.skicb.com",
+      "title": "Ski &amp; Snowboard Resort | Crested Butte Mountain Resort",
+      "bytesRead": 454486,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Hidden Valley Weather Forecast - Snow &amp; Ski Conditions | Hidden Valley PA",
+      "bytesRead": 339886,
+      "genericBlock": false
+    },
+    "https://www.redresort.com/maps-stats/": {
+      "status": 200,
+      "finalUrl": "https://www.redresort.com/maps-stats/",
+      "title": "RED Stats &amp; Maps - RED Mountain Resort",
+      "bytesRead": 221278,
+      "genericBlock": false
+    },
+    "https://tellurideskiresort.com/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://tellurideskiresort.com/snow-report/",
+      "title": "Snow Report | Telluride Ski &amp; Golf",
+      "bytesRead": 302662,
+      "genericBlock": false
+    },
+    "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Seven Springs Weather Forecast - Snow &amp; Ski Conditions | Seven Springs Ski Resort",
+      "bytesRead": 374780,
+      "genericBlock": false
+    },
+    "https://www.winterparkresort.com/the-mountain/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.winterparkresort.com/the-mountain/mountain-report",
+      "title": "Lift, Trail, Weather and Cams at Winter Park Resort",
+      "bytesRead": 72240,
+      "genericBlock": false
+    },
+    "https://www.keystoneresort.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.keystoneresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Keystone Trail Map | Keystone Ski Resort",
+      "bytesRead": 287598,
+      "genericBlock": false
+    },
+    "https://www.crotchedmtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Crotched Mountain Weather - Snow &amp; Ski Conditions | Crotched Mountain Resort",
+      "bytesRead": 378176,
+      "genericBlock": false
+    },
+    "https://www.bigskyresort.com/current-conditions/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.bigskyresort.com/current-conditions/webcams",
+      "title": "Webcams | Live Cameras | Big Sky Resort",
+      "bytesRead": 535947,
+      "genericBlock": false
+    },
+    "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Whistler Blackcomb",
+      "bytesRead": 374126,
+      "genericBlock": false
+    },
+    "https://skikimberley.com/conditions/mountain-cam/": {
+      "status": 200,
+      "finalUrl": "https://skikimberley.com/conditions/mountain-cam/",
+      "title": "Mountain Cams &#8211; Kimberley Alpine Resort",
+      "bytesRead": 172695,
+      "genericBlock": false
+    },
+    "https://www.snowriver.com/mountain-info/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+      "title": "Mountain Report | Snowriver Mountain Resort",
+      "bytesRead": 144358,
+      "genericBlock": false
+    },
+    "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/": {
+      "status": 200,
+      "finalUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+      "title": "SilverStar Mountain Resort",
+      "bytesRead": 261821,
+      "genericBlock": false
+    },
+    "https://tellurideskiresort.com/webcams/": {
+      "status": 200,
+      "finalUrl": "https://tellurideskiresort.com/webcams/",
+      "title": "Telluride Webcams | Telluride Ski &amp; Golf",
+      "bytesRead": 212995,
+      "genericBlock": false
+    },
+    "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Snow Stake Cam | Breckenridge Resort",
+      "bytesRead": 312868,
+      "genericBlock": false
+    },
+    "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Hunter Mountain Weather Forecast - Snow &amp; Ski Conditions | Hunter Mountain Resort",
+      "bytesRead": 403493,
+      "genericBlock": false
+    },
+    "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Jack Frost Big Boulder Resort",
+      "bytesRead": 283114,
+      "genericBlock": false
+    },
+    "https://www.sunvalley.com/the-mountain/web-cams": {
+      "status": 200,
+      "finalUrl": "https://www.sunvalley.com/the-mountain/web-cams",
+      "title": "Sun Valley Resort Mountain Web Cams | Sun Valley",
+      "bytesRead": 475522,
+      "genericBlock": false
+    },
+    "https://www.eldora.com/the-mountain/maps/alpine-trail-map/": {
+      "status": 200,
+      "finalUrl": "https://www.eldora.com/the-mountain/maps/alpine-trail-map/",
+      "title": "Eldora Trail Map | Colorado Ski Resort Maps",
+      "bytesRead": 474470,
+      "genericBlock": false
+    },
+    "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.7springs.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Seven Springs Ski Resort",
+      "bytesRead": 290915,
+      "genericBlock": false
+    },
+    "https://skifernie.com/conditions/mountain-cam/": {
+      "status": 200,
+      "finalUrl": "https://skifernie.com/conditions/mountain-cam/",
+      "title": "Mountain Cams - Fernie Alpine Resort",
+      "bytesRead": 190163,
+      "genericBlock": false
+    },
+    "https://www.mountsunapee.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mountsunapee.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Mountain Terrain &amp; Trail Maps | Mount Sunapee Ski Resort",
+      "bytesRead": 287604,
+      "genericBlock": false
+    },
+    "https://www.skigranitepeak.com/mountain-info/live-web-cams": {
+      "status": 200,
+      "finalUrl": "https://www.skigranitepeak.com/mountain-info/live-web-cams",
+      "title": "Live Web Cams | Granite Peak",
+      "bytesRead": 68336,
+      "genericBlock": false
+    },
+    "https://www.skiwildcat.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwildcat.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Wildcat Mountain Trail Map | Wildcat Mountain Resort",
+      "bytesRead": 264020,
+      "genericBlock": false
+    },
+    "https://www.panoramaresort.com/panorama-today/mountain-webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.panoramaresort.com/panorama-today/mountain-webcams",
+      "title": "Panorama Mountain Webcams | Panorama Today | Panorama Mountain Resort",
+      "bytesRead": 312594,
+      "genericBlock": false
+    },
+    "https://www.snowbasin.com/the-mountain/trail-maps/": {
+      "status": 200,
+      "finalUrl": "https://www.snowbasin.com/the-mountain/trail-maps/",
+      "title": "Snowbasin Resort Trail Maps | Snowbasin",
+      "bytesRead": 364274,
+      "genericBlock": false
+    },
+    "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Crotched Mountain Resort",
+      "bytesRead": 282783,
+      "genericBlock": false
+    },
+    "https://www.stratton.com": {
+      "status": 200,
+      "finalUrl": "https://www.stratton.com",
+      "title": "",
+      "bytesRead": 1047,
+      "genericBlock": false
+    },
+    "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Whistler Weather Forecast &amp; Ski Conditions | Whistler Blackcomb",
+      "bytesRead": 495594,
+      "genericBlock": false
+    },
+    "https://kickinghorseresort.com/conditions/mountain-cam/": {
+      "status": 200,
+      "finalUrl": "https://kickinghorseresort.com/conditions/mountain-cam/",
+      "title": "Mountain Cams &#8211; Kicking Horse Mountain Resort",
+      "bytesRead": 213010,
+      "genericBlock": false
+    },
+    "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.snowbird.com/the-mountain/webcams/view-all-webcams/",
+      "title": "Webcams | Snowbird",
+      "bytesRead": 521480,
+      "genericBlock": false
+    },
+    "https://www.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report": {
+      "status": 200,
+      "finalUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report",
+      "title": "Snowmass Snow and Grooming Report | Ski Conditions | Aspen Snowmass",
+      "bytesRead": 66603,
+      "genericBlock": false
+    },
+    "https://www.mountsunapee.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Mount Sunapee Weather Forecast - Snow &amp; Ski Conditions | Mount Sunapee Ski Resort",
+      "bytesRead": 375479,
+      "genericBlock": false
+    },
+    "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Vail Weather Forecast - Snow Conditions | Vail Mountain | Vail Mountain",
+      "bytesRead": 475805,
+      "genericBlock": false
+    },
+    "https://www.snowriver.com/mountain-info/our-webcams": {
+      "status": 200,
+      "finalUrl": "https://www.snowriver.com/mountain-info/our-webcams",
+      "title": "Our Webcams | Snowriver Mountain Resort",
+      "bytesRead": 76773,
+      "genericBlock": false
+    },
+    "https://www.skimadriver.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skimadriver.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Trail Map | Mad River Mountain Resort",
+      "bytesRead": 268270,
+      "genericBlock": false
+    },
+    "https://www.skigranitepeak.com/mountain-info/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+      "title": "Mountain Report | Granite Peak",
+      "bytesRead": 144629,
+      "genericBlock": false
+    },
+    "https://picomountain.com/mountain-report/": {
+      "status": 200,
+      "finalUrl": "https://picomountain.com/mountain-report",
+      "title": "Pico Mountain's Report",
+      "bytesRead": 97308,
+      "genericBlock": false
+    },
+    "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.stowe.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Terrain &amp; Trail Maps | Stowe",
+      "bytesRead": 289858,
+      "genericBlock": false
+    },
+    "https://www.mountsnow.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "error": "HTTP Error 404: Not Found",
+      "replacedBy": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx"
+    },
+    "https://www.libertymountainresort.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.libertymountainresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail and Resort Maps | Liberty Mountain Resort",
+      "bytesRead": 276993,
+      "genericBlock": false
+    },
+    "https://www.sundayriver.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.sundayriver.com/mountain-report",
+      "title": "Mountain Report | Sunday River Resort, Maine",
+      "bytesRead": 421617,
+      "genericBlock": false
+    },
+    "https://www.snowbasin.com/the-mountain/web-cams/": {
+      "status": 200,
+      "finalUrl": "https://www.snowbasin.com/the-mountain/web-cams/",
+      "title": "Webcams - Current Conditions | Snowbasin",
+      "bytesRead": 328561,
+      "genericBlock": false
+    },
+    "https://www.aspensnowmass.com/four-mountains/snow-report": {
+      "status": 200,
+      "finalUrl": "https://www.aspensnowmass.com/four-mountains/snow-report",
+      "title": "Aspen Snowmass Conditions | Snow Totals, Open Terrain &amp; Forecast",
+      "bytesRead": 72933,
+      "genericBlock": false
+    },
+    "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Mt Brighton Resort",
+      "bytesRead": 267415,
+      "genericBlock": false
+    },
+    "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mountsnow.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Mountain Terrain &amp; Trail Maps | Mount Snow Ski Resort",
+      "bytesRead": 303210,
+      "genericBlock": false
+    },
+    "https://www.schweitzer.com/mountain-info/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.schweitzer.com/mountain-info/mountain-report",
+      "title": "Mountain Report | Schweitzer",
+      "bytesRead": 75515,
+      "genericBlock": false
+    },
+    "https://www.aftonalps.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.aftonalps.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Afton Alps Trail Map | Afton Alps Resort",
+      "bytesRead": 269458,
+      "genericBlock": false
+    },
+    "https://www.arapahoebasin.com/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://www.arapahoebasin.com/snow-report/",
+      "title": "A-Basin Snow &amp; Weather Report | Conditions &amp; Forecast",
+      "bytesRead": 250493,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Hidden Valley Weather Forecast - Snow &amp; Ski Conditions | Hidden Valley Resort",
+      "bytesRead": 399532,
+      "genericBlock": false
+    },
+    "https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Hunter Mountain Trail Map | Hunter Mountain Resort",
+      "bytesRead": 279494,
+      "genericBlock": false
+    },
+    "https://www.arapahoebasin.com/trail-maps/": {
+      "status": 200,
+      "finalUrl": "https://www.arapahoebasin.com/trail-maps/",
+      "title": "A-Basin Ski &amp; Snowboard Trail Map | Frontside + The Beavers",
+      "bytesRead": 265841,
+      "genericBlock": false
+    },
+    "https://www.skibluemt.com": {
+      "status": 200,
+      "finalUrl": "https://www.skibluemt.com",
+      "title": "Ski Blue Mountain Resort \u2013 PA Skiing, Snowboarding &amp; Tubing",
+      "bytesRead": 104359,
+      "genericBlock": false
+    },
+    "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "New Hampshire Mountain Web Cam | Mount Sunapee Ski Resort",
+      "bytesRead": 297154,
+      "genericBlock": false
+    },
+    "https://www.skibluemt.com/winter-sports/skiing-snowboarding/trail-map/": {
+      "status": 200,
+      "finalUrl": "https://www.skibluemt.com/winter-sports/skiing-snowboarding/trail-map/",
+      "title": "Blue Mountain Trail Map &amp; Conditions | 40 Trails",
+      "bytesRead": 88053,
+      "genericBlock": false
+    },
+    "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Keystone Live Mountain Cam | Keystone Ski Resort",
+      "bytesRead": 318802,
+      "genericBlock": false
+    },
+    "https://www.skilouise.com": {
+      "status": 200,
+      "finalUrl": "https://www.skilouise.com",
+      "title": "The Lake Louise Ski Resort &amp; Summer Gondola | Alberta Ski Hill",
+      "bytesRead": 225551,
+      "genericBlock": false
+    },
+    "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Fairfield Pennsylvania Snow &amp; Weather Report | Liberty Mountain Resort",
+      "bytesRead": 380949,
+      "genericBlock": false
+    },
+    "https://www.deervalley.com/explore-the-mountain/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.deervalley.com/explore-the-mountain/webcams",
+      "title": "Deer Valley Mountain Webcam | Deer Valley Resort",
+      "bytesRead": 112146,
+      "genericBlock": false
+    },
+    "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Live Colorado Snow Cam | Beaver Creek Resort",
+      "bytesRead": 321840,
+      "genericBlock": false
+    },
+    "https://www.bluemountain.ca/mountain/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.bluemountain.ca/mountain/mountain-report",
+      "title": "Blue Mountain Weather &amp; Trail Conditions Report (View Webcam) | Blue Mountain Resort",
+      "bytesRead": 79473,
+      "genericBlock": false
+    },
+    "https://www.skiroundtop.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiroundtop.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail and Resort Maps | Roundtop Mountain Resort",
+      "bytesRead": 269652,
+      "genericBlock": false
+    },
+    "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Utah Live Mountain Cam | Park City Mountain Resort",
+      "bytesRead": 326622,
+      "genericBlock": false
+    },
+    "https://www.skimadriver.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Mad River Weather Forecast - Snow &amp; Ski Conditions | Mad River Mountain Resort",
+      "bytesRead": 369651,
+      "genericBlock": false
+    },
+    "https://www.lutsen.com/mountain-info/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+      "title": "Mountain Report | Lutsen Mountains",
+      "bytesRead": 149500,
+      "genericBlock": false
+    },
+    "https://www.skitaos.com": {
+      "status": 200,
+      "finalUrl": "https://www.skitaos.com",
+      "title": "Taos Ski Valley | Skiing &amp; Snowboarding in New Mexico",
+      "bytesRead": 259258,
+      "genericBlock": false
+    },
+    "https://www.steamboat.com": {
+      "status": 200,
+      "finalUrl": "https://www.steamboat.com",
+      "title": "",
+      "bytesRead": 1045,
+      "genericBlock": false
+    },
+    "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Fairfield Pennsylvania Snow Weather Cam | Liberty Mountain Resort",
+      "bytesRead": 316816,
+      "genericBlock": false
+    },
+    "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Mt. Brighton Weather Forecast - Snow &amp; Ski Conditions | Mt Brighton Resort",
+      "bytesRead": 359235,
+      "genericBlock": false
+    },
+    "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Boston Mills Brandywine Weather- Snow &amp; Ski Conditions | Boston Mills Brandywine Resort",
+      "bytesRead": 372338,
+      "genericBlock": false
+    },
+    "https://www.laurelmountainski.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.laurelmountainski.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Laurel Mountain Resort",
+      "bytesRead": 258456,
+      "genericBlock": false
+    },
+    "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Wildcat Mountain Resort",
+      "bytesRead": 287960,
+      "genericBlock": false
+    },
+    "https://www.eldora.com/the-mountain/current-conditions/webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.eldora.com/the-mountain/current-conditions/webcams/",
+      "title": "Eldora Mountain | Colorado Ski Resort",
+      "bytesRead": 476693,
+      "genericBlock": false
+    },
+    "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Live West Dover Snow Cam | Mount Snow Ski Resort",
+      "bytesRead": 312351,
+      "genericBlock": false
+    },
+    "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.attitash.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Attitash Mountain Resort",
+      "bytesRead": 267479,
+      "genericBlock": false
+    },
+    "https://www.alyeskaresort.com/mountain-report-winter/": {
+      "error": "HTTP Error 307: Temporary Redirect"
+    },
+    "https://www.schweitzer.com/mountain-info/webcam": {
+      "status": 200,
+      "finalUrl": "https://www.schweitzer.com/mountain-info/webcam",
+      "title": "Webcam | Schweitzer",
+      "bytesRead": 116716,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Hidden Valley Resort",
+      "bytesRead": 280363,
+      "genericBlock": false
+    },
+    "https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skicb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Crested Butte Trail Maps | Crested Butte Mountain Resort",
+      "bytesRead": 286414,
+      "genericBlock": false
+    },
+    "https://www.jacksonhole.com/live-mountain-cams": {
+      "status": 200,
+      "finalUrl": "https://www.jacksonhole.com/live-mountain-cams",
+      "title": "Jackson Hole Webcams | Jackson Hole Mountain Resort - Jackson Hole Mountain Resort",
+      "bytesRead": 170083,
+      "genericBlock": false
+    },
+    "https://www.skibanff.com/the-mountain/mountain-report/current-conditions": {
+      "status": 200,
+      "finalUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
+      "title": "Current Conditions | Banff Sunshine Village Ski &amp; Snowboard Resort",
+      "bytesRead": 198218,
+      "genericBlock": false
+    },
+    "https://www.beavercreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Beaver Creek Weather Forecast - Snow &amp; Ski Conditions | Beaver Creek Resort",
+      "bytesRead": 416688,
+      "genericBlock": false
+    },
+    "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Stowe Weather Forecast - Snow &amp; Ski Conditions | Stowe",
+      "bytesRead": 406809,
+      "genericBlock": false
+    },
+    "https://www.snowriver.com/mountain-info/trail-map-mountain-stats": {
+      "status": 200,
+      "finalUrl": "https://www.snowriver.com/mountain-info/trail-map-mountain-stats",
+      "title": "Trail Map &amp; Mountain Stats | Snowriver Mountain Resort",
+      "bytesRead": 102667,
+      "genericBlock": false
+    },
+    "https://www.7springs.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.7springs.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Seven Springs Ski Resort",
+      "bytesRead": 294873,
+      "genericBlock": false
+    },
+    "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Jack Frost Big Boulder Resort",
+      "bytesRead": 268493,
+      "genericBlock": false
+    },
+    "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.okemo.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Ludlow, Vermont Mountain Snow Webcam | Okemo Ski Resort",
+      "bytesRead": 300917,
+      "genericBlock": false
+    },
+    "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.okemo.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Mountain Terrain &amp; Trail Maps | Okemo Ski Resort",
+      "bytesRead": 287400,
+      "genericBlock": false
+    },
+    "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.vail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Vail Trail and Mountain Maps | Vail Mountain",
+      "bytesRead": 294091,
+      "genericBlock": false
+    },
+    "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.parkcitymountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Park City Trail Map | Park City Mountain Resort",
+      "bytesRead": 300920,
+      "genericBlock": false
+    },
+    "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Laurel Mountain Weather Forecast - Snow &amp; Ski Conditions | Laurel Mountain Resort",
+      "bytesRead": 338337,
+      "genericBlock": false
+    },
+    "https://www.parkcitymountain.com": {
+      "status": 200,
+      "finalUrl": "https://www.parkcitymountain.com",
+      "title": "Utah\u2019s Top Resort for Skiing, &amp; Snowboarding | Park City Mountain Resort",
+      "bytesRead": 474466,
+      "genericBlock": false
+    },
+    "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.stowe.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Stowe Mountain Snow Weather Cams | Stowe",
+      "bytesRead": 309513,
+      "genericBlock": false
+    },
+    "https://www.wilmotmountain.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Wilmot Mountain Weather Forecast - Snow &amp; Ski Conditions | Wilmot Mountain Resort",
+      "bytesRead": 398669,
+      "genericBlock": false
+    },
+    "https://www.aspensnowmass.com/four-mountains/aspen-mountain/snow-and-grooming-report": {
+      "status": 200,
+      "finalUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/snow-and-grooming-report",
+      "title": "Snow and Grooming | Aspen Mountain Ski Conditions | Aspen Snowmass",
+      "bytesRead": 66353,
+      "genericBlock": false
+    },
+    "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Mt. Brighton Trail Maps | Mt Brighton Resort",
+      "bytesRead": 263830,
+      "genericBlock": false
+    },
+    "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.bmbw.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Boston Mills Brandywine Resort",
+      "bytesRead": 274494,
+      "genericBlock": false
+    },
+    "https://www.revelstokemountainresort.com/discover/about/trail-maps/": {
+      "status": 200,
+      "finalUrl": "https://www.revelstokemountainresort.com/discover/about/trail-maps/",
+      "title": "Trail Maps | Revelstoke Mountain Resort | British Columbia, Canada | Revelstoke Mountain Resort | British Columbia, Canada",
+      "bytesRead": 137397,
+      "genericBlock": false
+    },
+    "https://skinakiska.com/conditions/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://skinakiska.com/conditions/snow-report/",
+      "title": "Snow Report &#8211; Nakiska Ski Area",
+      "bytesRead": 217657,
+      "genericBlock": false
+    },
+    "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Roundtop Mountain Weather - Snow &amp; Ski Conditions | Roundtop Mountain Resort",
+      "bytesRead": 371144,
+      "genericBlock": false
+    },
+    "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "JFBB Weather Forecast - Snow &amp; Ski Conditions | Jack Frost Big Boulder Resort",
+      "bytesRead": 346985,
+      "genericBlock": false
+    },
+    "https://www.skiwhitetail.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwhitetail.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail and Resort Maps | Whitetail Mountain Resort",
+      "bytesRead": 269804,
+      "genericBlock": false
+    },
+    "https://www.skisnowcreek.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Snow Creek Mountain Resort",
+      "bytesRead": 279249,
+      "genericBlock": false
+    },
+    "https://mont-sainte-anne.com/": {
+      "status": 200,
+      "finalUrl": "https://mont-sainte-anne.com/",
+      "title": "Accueil hiver au Mont-Sainte-Anne | Ski alpin au Mont-Sainte-Anne",
+      "bytesRead": 190735,
+      "genericBlock": false
+    },
+    "https://ski-stoneham.com/": {
+      "status": 200,
+      "finalUrl": "https://ski-stoneham.com/",
+      "title": "",
+      "bytesRead": 56700,
+      "genericBlock": false
+    },
+    "https://www.lutsen.com/mountain-info/trail-map-mountain-stats": {
+      "status": 200,
+      "finalUrl": "https://www.lutsen.com/mountain-info/trail-map-mountain-stats",
+      "title": "Trail Map &amp; Mountain Stats | Lutsen Mountains",
+      "bytesRead": 111786,
+      "genericBlock": false
+    },
+    "https://banffnorquay.com/webcam/": {
+      "status": 200,
+      "finalUrl": "https://banffnorquay.com/webcam/",
+      "title": "Mt Norquay Webcam | Live Mountain Views in Banff",
+      "bytesRead": 540357,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Trail Maps | Hidden Valley Resort",
+      "bytesRead": 269291,
+      "genericBlock": false
+    },
+    "https://www.skibanff.com/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.skibanff.com/webcams",
+      "title": "Webcams | Banff Sunshine Village Ski &amp; Snowboard Resort",
+      "bytesRead": 187723,
+      "genericBlock": false
+    },
+    "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps": {
+      "status": 200,
+      "finalUrl": "https://www.skibanff.com/the-mountain/lifts-terrain/trail-maps",
+      "title": "Trail Maps | Banff Sunshine Village Ski &amp; Snowboard Resort",
+      "bytesRead": 184177,
+      "genericBlock": false
+    },
+    "https://www.lemassif.com/fr": {
+      "status": 200,
+      "finalUrl": "https://www.lemassif.com/fr",
+      "title": "Le Massif de Charlevoix | Le resort de ski au Qu\u00e9bec",
+      "bytesRead": 163571,
+      "genericBlock": false
+    },
+    "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/": {
+      "status": 200,
+      "finalUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/",
+      "title": "Ski &amp; Weather Conditions Colorado | Eldora Mountain",
+      "bytesRead": 475972,
+      "genericBlock": false
+    },
+    "https://www.loonmtn.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.loonmtn.com/mountain-report",
+      "title": "Mountain Report | Loon Mountain Resort",
+      "bytesRead": 464627,
+      "genericBlock": false
+    },
+    "https://www.arapahoebasin.com/mountain-cams/": {
+      "status": 200,
+      "finalUrl": "https://www.arapahoebasin.com/mountain-cams/",
+      "title": "Arapahoe Basin Live Webcams &amp; Snow Conditions | Colorado Ski Area",
+      "bytesRead": 251050,
+      "genericBlock": false
+    },
+    "https://www.revelstokemountainresort.com/mountain/conditions/webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.revelstokemountainresort.com/mountain/conditions/webcams/",
+      "title": "Webcams | Revelstoke Mountain Resort | British Columbia, Canada",
+      "bytesRead": 125524,
+      "genericBlock": false
+    },
+    "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Afton Alps Weather Forecast - Snow &amp; Ski Conditions | Afton Alps Resort",
+      "bytesRead": 399645,
+      "genericBlock": false
+    },
+    "https://www.alpinevalleyohio.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.alpinevalleyohio.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Alpine Valley Resort",
+      "bytesRead": 261796,
+      "genericBlock": false
+    },
+    "https://www.keystoneresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Keystone Weather Forecast - Snow &amp; Ski Conditions | Keystone Ski Resort",
+      "bytesRead": 422441,
+      "genericBlock": false
+    },
+    "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Alpine Valley Weather Forecast - Snow &amp; Ski Conditions | Alpine Valley Resort",
+      "bytesRead": 362009,
+      "genericBlock": false
+    },
+    "https://www.deervalley.com/explore-the-mountain/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.deervalley.com/explore-the-mountain/mountain-report",
+      "title": "Deer Valley Weather &amp; Mountain Report | Deer Valley Resort",
+      "bytesRead": 83786,
+      "genericBlock": false
+    },
+    "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Whitetail Mountain Resort",
+      "bytesRead": 287680,
+      "genericBlock": false
+    },
+    "https://killington.com/winter-trail-map": {
+      "status": 200,
+      "finalUrl": "https://killington.com/winter-trail-map",
+      "title": "Winter Trail Map | All Trails & Ski Routes",
+      "bytesRead": 83242,
+      "genericBlock": false
+    },
+    "https://www.snowbasin.com/the-mountain/mountain-report/": {
+      "status": 200,
+      "finalUrl": "https://www.snowbasin.com/the-mountain/mountain-report/",
+      "title": "Mountain Report &amp; Conditions | Snowbasin",
+      "bytesRead": 690295,
+      "genericBlock": false
+    },
+    "https://www.wilmotmountain.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.wilmotmountain.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Wilmot Mountain Resort",
+      "bytesRead": 270668,
+      "genericBlock": false
+    },
+    "https://banffnorquay.com/trail-map/": {
+      "status": 200,
+      "finalUrl": "https://banffnorquay.com/trail-map/",
+      "title": "Trail Map | Mt. Norquay Ski Resort Banff",
+      "bytesRead": 377115,
+      "genericBlock": false
+    },
+    "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Boston Mills Brandywine Resort",
+      "bytesRead": 297110,
+      "genericBlock": false
+    },
+    "https://www.laurelmountainski.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Laurel Mountain Resort",
+      "bytesRead": 261870,
+      "genericBlock": false
+    },
+    "https://skikimberley.com/discover-kimberley/resort-map/": {
+      "status": 200,
+      "finalUrl": "https://skikimberley.com/discover-kimberley/resort-map/",
+      "title": "Resort Map &#8211; Kimberley Alpine Resort",
+      "bytesRead": 162751,
+      "genericBlock": false
+    },
+    "https://skikimberley.com/conditions/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://skikimberley.com/conditions/snow-report/",
+      "title": "Snow Report &#8211; Kimberley Alpine Resort",
+      "bytesRead": 225210,
+      "genericBlock": false
+    },
+    "https://www.cypressmountain.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.cypressmountain.com/mountain-report",
+      "title": "Mountain Conditions | Cypress Mountain",
+      "bytesRead": 351674,
+      "genericBlock": false
+    },
+    "https://www.skisilverstar.com/the-mountain/webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.skisilverstar.com/the-mountain/webcams/",
+      "title": "SilverStar Mountain Resort",
+      "bytesRead": 257854,
+      "genericBlock": false
+    },
+    "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Hunter Mountain Resort",
+      "bytesRead": 301188,
+      "genericBlock": false
+    },
+    "https://www.sugarbush.com": {
+      "status": 200,
+      "finalUrl": "https://www.sugarbush.com",
+      "title": "Resort Skiing - Vermont Ski Resorts | Sugarbush Resort",
+      "bytesRead": 170382,
+      "genericBlock": false
+    },
+    "https://www.snowshoemtn.com": {
+      "status": 200,
+      "finalUrl": "https://www.snowshoemtn.com",
+      "title": "",
+      "bytesRead": 1049,
+      "genericBlock": false
+    },
+    "https://www.winterparkresort.com/the-mountain/mountain-cams": {
+      "status": 200,
+      "finalUrl": "https://www.winterparkresort.com/the-mountain/mountain-cams",
+      "title": "Winter Park Snow Camera &amp; Live Mountain Cams",
+      "bytesRead": 86431,
+      "genericBlock": false
+    },
+    "https://www.camelbackresort.com/trail-map": {
+      "status": 200,
+      "finalUrl": "https://www.camelbackresort.com/trail-map",
+      "title": "Poconos Trail Map | Camelback Mountain Resort",
+      "bytesRead": 162662,
+      "genericBlock": false
+    },
+    "https://www.panoramaresort.com/panorama-today/daily-snow-report": {
+      "status": 200,
+      "finalUrl": "https://www.panoramaresort.com/panorama-today/daily-snow-report",
+      "title": "Daily Snow Report &amp; Weather | Panorama Today | Panorama Mountain Resort",
+      "bytesRead": 453855,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Hidden Valley PA",
+      "bytesRead": 270481,
+      "genericBlock": false
+    },
+    "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.attitash.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Attitash Mountain Resort",
+      "bytesRead": 287836,
+      "genericBlock": false
+    },
+    "https://skinakiska.com/conditions/mountain-cam/": {
+      "status": 200,
+      "finalUrl": "https://skinakiska.com/conditions/mountain-cam/",
+      "title": "Mountain Cams &#8211; Nakiska Ski Area",
+      "bytesRead": 123926,
+      "genericBlock": false
+    },
+    "https://picomountain.com/winter-trail-map": {
+      "status": 200,
+      "finalUrl": "https://picomountain.com/winter-trail-map",
+      "title": "Winter Trail Map & Visitor Guide at Pico Resort",
+      "bytesRead": 74494,
+      "genericBlock": false
+    },
+    "https://www.beavercreek.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.beavercreek.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Beaver Creek Trail Maps | Beaver Creek Resort",
+      "bytesRead": 281877,
+      "genericBlock": false
+    },
+    "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.whistlerblackcomb.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Whistler Ski &amp; Trail Map | Whistler Blackcomb",
+      "bytesRead": 322729,
+      "genericBlock": false
+    },
+    "https://www.skilouise.com/mountain-cam/": {
+      "status": 200,
+      "finalUrl": "https://www.skilouise.com/mountain-cam/",
+      "title": "Webcams | Ski Louise",
+      "bytesRead": 234175,
+      "genericBlock": false
+    },
+    "https://www.skigranitepeak.com/mountain-info/trail-map-mountain-stats": {
+      "status": 200,
+      "finalUrl": "https://www.skigranitepeak.com/mountain-info/trail-map-mountain-stats",
+      "title": "Trail Map &amp; Mountain Stats | Granite Peak",
+      "bytesRead": 104161,
+      "genericBlock": false
+    },
+    "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skicb.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Crested Butte Live Mountain Cam | Crested Butte Mountain Resort",
+      "bytesRead": 301671,
+      "genericBlock": false
+    },
+    "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/webcams",
+      "title": "Webcams | Sun Peaks Resort",
+      "bytesRead": 92018,
+      "genericBlock": false
+    },
+    "https://killington.com/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://killington.com/mountain-report",
+      "title": "Killington Resort's Mountain Report",
+      "bytesRead": 122381,
+      "genericBlock": false
+    },
+    "https://www.sunvalley.com/the-mountain/mountain-report": {
+      "status": 200,
+      "finalUrl": "https://www.sunvalley.com/the-mountain/mountain-report",
+      "title": "Mountain Report: Weather, Trail Status &amp; More | Sun Valley",
+      "bytesRead": 799989,
+      "genericBlock": false
+    },
+    "https://www.sugarbush.com/mountain/webcams": {
+      "status": 200,
+      "finalUrl": "https://www.sugarbush.com/mountain/webcams",
+      "title": "Webcams | Sugarbush Resort",
+      "bytesRead": 104081,
+      "genericBlock": false
+    },
+    "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/": {
+      "status": 200,
+      "finalUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+      "title": "Snow Report | Current Conditions &amp; Forecast | Snowbird",
+      "bytesRead": 507274,
+      "genericBlock": false
+    },
+    "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report": {
+      "status": 200,
+      "finalUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+      "title": "Weather &amp; Snow Report | Sun Peaks Resort",
+      "bytesRead": 109828,
+      "genericBlock": false
+    },
+    "https://banffnorquay.com/": {
+      "status": 200,
+      "finalUrl": "https://banffnorquay.com/",
+      "title": "Banff Skiing | Mt. Norquay, Banff&#039;s Backyard",
+      "bytesRead": 585106,
+      "genericBlock": false
+    },
+    "https://www.skisnowcreek.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skisnowcreek.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Trail Maps | Snow Creek Mountain Resort",
+      "bytesRead": 267477,
+      "genericBlock": false
+    },
+    "https://www.crotchedmtn.com/the-mountain/about-the-mountain/trail-maps.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.crotchedmtn.com/the-mountain/about-the-mountain/trail-maps.aspx",
+      "title": "Trail Maps | Crotched Mountain Resort",
+      "bytesRead": 274735,
+      "genericBlock": false
+    },
+    "https://www.paolipeaks.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Paoli Peaks Mountain Resort",
+      "bytesRead": 264648,
+      "genericBlock": false
+    },
+    "https://www.brightonresort.com/conditions": {
+      "status": 200,
+      "finalUrl": "https://www.brightonresort.com/conditions",
+      "title": "Conditions | Current Utah Mountain Snow &amp; Weather | Brighton Resort",
+      "bytesRead": 361050,
+      "genericBlock": false
+    },
+    "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map": {
+      "status": 200,
+      "finalUrl": "https://www.deervalley.com/explore-the-mountain/interactive-grooming-map",
+      "title": "Deer Valley Resort Interactive Grooming Trail Map",
+      "bytesRead": 95128,
+      "genericBlock": false
+    },
+    "https://www.tremblant.ca": {
+      "status": 200,
+      "finalUrl": "https://www.tremblant.ca",
+      "title": "",
+      "bytesRead": 1053,
+      "genericBlock": false
+    },
+    "https://www.hiddenvalleyresort.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.hiddenvalleyresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Trail Maps | Hidden Valley PA",
+      "bytesRead": 267672,
+      "genericBlock": false
+    },
+    "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+      "title": "Snow Report | Revelstoke Mountain Resort | British Columbia, Canada",
+      "bytesRead": 159552,
+      "genericBlock": false
+    },
+    "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Attitash Weather Forecast - Snow &amp; Ski Conditions | Attitash Mountain Resort",
+      "bytesRead": 367720,
+      "genericBlock": false
+    },
+    "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/": {
+      "status": 200,
+      "finalUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+      "title": "Snow Report | Copper Mountain Conditions",
+      "bytesRead": 578108,
+      "genericBlock": false
+    },
+    "https://www.bigskyresort.com/current-conditions": {
+      "status": 200,
+      "finalUrl": "https://www.bigskyresort.com/current-conditions",
+      "title": "Current Conditions | Lifts and Trails | Big Sky Resort",
+      "bytesRead": 555918,
+      "genericBlock": false
+    },
+    "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.breckenridge.com/the-mountain/about-the-mountain/trail-map.aspx",
+      "title": "Breckenridge Resort Map | Breckenridge Resort",
+      "bytesRead": 295701,
+      "genericBlock": false
+    },
+    "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Mad River Mountain Resort",
+      "bytesRead": 278735,
+      "genericBlock": false
+    },
+    "https://www.skisnowcreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Snow Creek Weather Forecast - Snow &amp; Ski Conditions | Snow Creek Mountain Resort",
+      "bytesRead": 397946,
+      "genericBlock": false
+    },
+    "https://www.skiroundtop.com/the-mountain/mountain-conditions/mountain-cams.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/mountain-cams.aspx",
+      "title": "Mountain Cams | Roundtop Mountain Resort",
+      "bytesRead": 273187,
+      "genericBlock": false
+    },
+    "https://www.solitudemountain.com": {
+      "status": 200,
+      "finalUrl": "https://www.solitudemountain.com",
+      "title": "Best Ski Area Near Salt Lake | Solitude Mountain Resort",
+      "bytesRead": 107197,
+      "genericBlock": false
+    },
+    "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Okemo Weather Forecast - Snow &amp; Ski Conditions | Okemo Ski Resort",
+      "bytesRead": 411094,
+      "genericBlock": false
+    },
+    "https://www.redresort.com/report?snowreport": {
+      "status": 200,
+      "finalUrl": "https://www.redresort.com/report/?snowreport",
+      "title": "Report - RED Mountain Resort",
+      "bytesRead": 273945,
+      "genericBlock": false
+    },
+    "https://www.paolipeaks.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx": {
+      "status": 200,
+      "finalUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "title": "Paoli Peaks Weather Forecast - Snow &amp; Ski Conditions | Paoli Peaks Mountain Resort",
+      "bytesRead": 362757,
+      "genericBlock": false
+    },
+    "https://www.coppercolorado.com/the-mountain/webcams/": {
+      "status": 200,
+      "finalUrl": "https://www.coppercolorado.com/the-mountain/webcams/",
+      "title": "Mountain Webcams | Copper Mountain Conditions",
+      "bytesRead": 597735,
+      "genericBlock": false
+    },
+    "https://www.lemassif.com/fr/montagne/hiver/neige-meteo-et-webcams": {
+      "status": 200,
+      "finalUrl": "https://www.lemassif.com/fr/montagne/hiver/neige-meteo-et-webcams",
+      "title": "Neige, M\u00e9t\u00e9o et Webcams au Massif | Suivez les Conditions",
+      "bytesRead": 73037,
+      "genericBlock": false
+    }
+  },
+  "notes": [
+    "Public HTTP access does not establish a commercial redistribution license.",
+    "Coordinates identify approximate resort base areas, not surveyed or summit measurements.",
+    "HTTP 200 validates page retrieval, not the presence, freshness or successful parsing of snow data.",
+    "Report adapter assignments may be upgraded separately; consult resort-services.json for the deployed provider.",
+    "Alyeska official winter-report URL was confirmed by indexed official page but returned HTTP307 in this runtime."
+  ]
+}

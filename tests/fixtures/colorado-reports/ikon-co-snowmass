@@ -1,0 +1,49 @@
+{
+  "lastUpdated": "09:49 AM Nov 28, 2026",
+  "today": "<div dir=\"ltr\">\n<div data-ccp-timestamp=\"1795702145548\">The AspenSnowmass app will give you access to everything you need to enjoy your on-mountain experience.</div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\"> </div>\n<div data-ccp-timestamp=\"1795702145548\">\n<table style=\"width: 14.7812px; height: 43.7812px;\"><colgroup><col style=\"width: 14px;\" width=\"645\"></colgroup>\n<tbody>\n<tr style=\"height: 43.7812px;\">\n<td class=\"xl25\" width=\"645\" height=\"47\"> </td>\n</tr>\n</tbody>\n</table>\n</div>\n</div>\n<p> </p>\n<p> </p>\n<p> </p>",
+  "status": "Open",
+  "todayInsider": null,
+  "todaySafety": null,
+  "snow24Hours": {
+    "centimeters": "5",
+    "inches": "2"
+  },
+  "snow48Hours": {
+    "centimeters": "5",
+    "inches": "2"
+  },
+  "snow72Hours": {
+    "centimeters": "5",
+    "inches": "2"
+  },
+  "snow7Days": {
+    "centimeters": "15",
+    "inches": "6"
+  },
+  "snowBase": {
+    "centimeters": "46",
+    "inches": "18"
+  },
+  "trails": {
+    "open": "1",
+    "total": "98",
+    "openCount": 1,
+    "totalCount": 98
+  },
+  "lifts": {
+    "open": "4",
+    "total": "20",
+    "openCount": 4,
+    "totalCount": 20
+  },
+  "acres": {
+    "open": "16",
+    "total": "3342",
+    "openCount": 16,
+    "totalCount": 3342
+  },
+  "percentBeginnerTerrainOpen": "12",
+  "percentIntermediateTerrainOpen": "0",
+  "percentAdvancedTerrainOpen": "0",
+  "percentExpertTerrainOpen": "0"
+}
