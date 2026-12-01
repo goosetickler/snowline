@@ -9,5 +9,7 @@ test('three report collections and one camera collection per Pacific day, includ
  }
  assert.equal(shouldCollect('workflow_dispatch',null),true);
  assert.equal(collectCameras('workflow_dispatch',null),true);
- assert.equal(shouldCollect('push',null),false);
+ assert.equal(shouldCollect('push',null),true);
+ assert.equal(collectCameras('push',null),true);
+ assert.equal(shouldCollect('pull_request',null),false);
 });

@@ -6,10 +6,10 @@ function schedules(now){
  return offset==='GMT-7'?['0 14 * * *','0 17 * * *','0 21 * * *']:['0 15 * * *','0 18 * * *','0 22 * * *'];
 }
 export function shouldCollect(event,schedule,now=new Date()){
- return event==='workflow_dispatch'||event==='schedule'&&schedules(now).includes(schedule);
+ return (event==='workflow_dispatch'||event==='push')||event==='schedule'&&schedules(now).includes(schedule);
 }
 export function collectCameras(event,schedule,now=new Date()){
- return event==='workflow_dispatch'||event==='schedule'&&schedule===schedules(now)[0];
+ return (event==='workflow_dispatch'||event==='push')||event==='schedule'&&schedule===schedules(now)[0];
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(process.argv[1]).href){
  const event=JSON.parse(fs.readFileSync(process.env.GITHUB_EVENT_PATH,'utf8')),now=new Date();
