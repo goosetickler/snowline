@@ -1,0 +1,21 @@
+{
+  "recoveredAt": "2026-12-01T03:55:54.501254+00:00",
+  "scope": "104-resort fresh audit, November30 Pacific; recovered checkpoint",
+  "provenance": "Recovered from successful production-parser replay summaries and local map audit tool output retained in this conversation. Temporary captures were lost during environment restart. This checkpoint is not substituted for per-resort evidence.",
+  "summary": {
+    "resorts": 104,
+    "acceptedLiftCounts": 65,
+    "confirmedStatuses": 86,
+    "verifiedHoursIncludingPlanned": 34,
+    "currentBaseDepths": 58,
+    "currentSnowfall": 55,
+    "linkOnly": 3,
+    "localMaps": 37,
+    "mapsStillToAssemble": 67,
+    "terrainDataEnabled": 39,
+    "officialTerrainFacts": 25,
+    "officialMapLinks": 101,
+    "missingOfficialMapLinks": 3,
+    "mapAssetIssues": 0
+  }
+}

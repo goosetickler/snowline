@@ -1,0 +1,317 @@
+{
+  "auditedAt": "2026-12-01T04:43:04.252078+00:00",
+  "scope": "20 resorts marked open/limited in latest full audit and missing logged hours. Pending/TBA resorts skipped. Popular destinations prioritized editorially; no measured visitor ranking claimed.",
+  "summary": {
+    "investigated": 20,
+    "publishedSchedulesConnected": 16,
+    "remainingHoursInvestigations": 4
+  },
+  "method": "Official sources only. Reviewed schedules retain original timestamps, have bounded review validity, and do not change snow/lift/status observations. Current collector hours take precedence. Schedule availability does not imply all lifts are running.",
+  "resorts": [
+    {
+      "id": "ikon-co-aspen-mountain",
+      "name": "Aspen Mountain",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/trail-maps",
+      "schedule": "9 AM\u20133:30 PM",
+      "note": "Current 2026/27 hours and official winter/uphill map links found on map page.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/trail-maps",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-co-aspen-mountain.html",
+        "bytes": 65871
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "epic-co-breckenridge",
+      "name": "Breckenridge",
+      "sourceUrl": "https://www.breckenridge.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20134 PM chairlifts; high alpine times vary",
+      "note": "",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.breckenridge.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/epic-co-breckenridge.html",
+        "bytes": 1868
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "epic-ut-park-city",
+      "name": "Park City",
+      "sourceUrl": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20134 PM daily ski lifts",
+      "note": "",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/epic-ut-park-city.html",
+        "bytes": 1868
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "ikon-ut-snowbird",
+      "name": "Snowbird",
+      "sourceUrl": "https://api.snowbird.com/api/v1/dor/lift-trail-report?alphabetical=true",
+      "schedule": "Gadzoom 9 AM\u20134 PM; Tram/Little Cloud 9 AM\u20133:45 PM; Wilbere 9 AM\u20134:30 PM; Chickadee 9 AM\u20135 PM",
+      "note": "Official lift-specific expected schedules; not proof each lift is running.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-02T04:43:04.252078+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://api.snowbird.com/api/v1/dor/lift-trail-report?alphabetical=true",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-ut-snowbird.html",
+        "bytes": 158266
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "ikon-co-snowmass",
+      "name": "Snowmass",
+      "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/trail-maps",
+      "schedule": "9 AM\u20133:30 PM",
+      "note": "Current 2026/27 hours and official winter/uphill map links found on map page.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.aspensnowmass.com/four-mountains/snowmass/trail-maps",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-co-snowmass.html",
+        "bytes": 68124
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "ikon-co-steamboat",
+      "name": "Steamboat",
+      "sourceUrl": "https://www.steamboat.com/the-mountain/hours-and-operations",
+      "schedule": null,
+      "note": "Search-readable published base lift schedule: Christie Peak 8:30\u20134, gondola last upload 4/download4:30, but entries say opens when conditions allow and direct HTML is blocked. Not accepted as current ski schedule.",
+      "method": "Investigated; unresolved ski schedule",
+      "capture": {
+        "url": "https://www.steamboat.com/the-mountain/hours-and-operations",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-co-steamboat.html",
+        "bytes": 212
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "epic-co-vail",
+      "name": "Vail",
+      "sourceUrl": "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20133:30 PM daily",
+      "note": "",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "error": "HTTP Error 403: Forbidden"
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "epic-bc-whistler-blackcomb",
+      "name": "Whistler Blackcomb",
+      "sourceUrl": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20133:30 PM base lifts through Jan 15; individual lift times vary",
+      "note": "Transport/scenic/dining schedules excluded. Whistler later periods: Jan 16\u2013Feb 12 9\u20134, Feb 13 onward 8:30\u20134.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/epic-bc-whistler-blackcomb.html",
+        "bytes": 1868
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "ikon-co-winter-park-resort",
+      "name": "Winter Park Resort",
+      "sourceUrl": "https://www.winterparkresort.com/the-mountain/hours-of-operation",
+      "schedule": "9 AM\u20134 PM daily through Dec 4; from Dec 5 weekends open 8 AM",
+      "note": "Source table says Nov 13\u2013Dec 5; explicit announcement establishes Dec 5 weekend change. Mary Jane opening remains separate.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.winterparkresort.com/the-mountain/hours-of-operation",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-co-winter-park-resort.html",
+        "bytes": 89171
+      },
+      "priority": "Popular open destination"
+    },
+    {
+      "id": "ikon-ak-alyeska-resort",
+      "name": "Alyeska Resort",
+      "sourceUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+      "schedule": null,
+      "note": "Current Nov 30 report has lift-hours section; automated source redirects. Tram scenic hours cannot stand in for ski-lift schedules.",
+      "method": "Investigated; unresolved ski schedule",
+      "capture": {
+        "url": "https://www.alyeskaresort.com/mountain-hours/",
+        "error": "HTTP Error 307: Temporary Redirect"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-co-arapahoe-basin",
+      "name": "Arapahoe Basin",
+      "sourceUrl": "https://www.arapahoebasin.com/operating-hours-/",
+      "schedule": "Mon\u2013Fri 9 AM\u20134 PM; weekends/select holidays 8:30 AM\u20134 PM; some lifts close earlier",
+      "note": "Lenawee and Pallavicini close 3:30 PM; Beavers and Zuma 3:15 PM. Uphill-access hours excluded.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.arapahoebasin.com/hours-of-operation/",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-ca-bear-mountain",
+      "name": "Bear Mountain",
+      "sourceUrl": "https://www.bigbearmountainresort.com/hours",
+      "schedule": "Date-specific November/December chairlift calendar",
+      "note": "Snow Summit scheduled closed Dec 1\u20132; Bear Mountain remains scheduled 9\u20134. Weekend hours 8:30\u20134. Not a whole-season closure.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-07T08:00:00Z",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.bigbearmountainresort.com/hours",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-ca-bear-mountain.html",
+        "bytes": 185366
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "epic-co-beaver-creek",
+      "name": "Beaver Creek",
+      "sourceUrl": "https://www.beavercreek.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20134 PM daily",
+      "note": "",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.beavercreek.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/epic-co-beaver-creek.html",
+        "bytes": 1868
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "epic-co-crested-butte",
+      "name": "Crested Butte",
+      "sourceUrl": "https://www.skicb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+      "schedule": "9 AM\u20134 PM daily",
+      "note": "",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.skicb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/epic-co-crested-butte.html",
+        "bytes": 1868
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "epic-ab-nakiska-ski-area",
+      "name": "Nakiska Ski Area",
+      "sourceUrl": "https://skinakiska.com/contact-us/",
+      "schedule": "9:30 AM\u20134:30 PM through Feb 7; individual lifts vary",
+      "note": "2026/27 schedule supersedes generic mountain-stats page saying 9\u20134. Gold Chair currently 11\u20134; Olympic 9:30\u20134:30. From Feb 8 regular hours 9\u20134.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://skinakiska.com/conditions/hours-of-operation/",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-id-schweitzer",
+      "name": "Schweitzer",
+      "sourceUrl": "https://www.schweitzer.com/mountain-info/hours",
+      "schedule": null,
+      "note": "Official hours page redirects lift questions to mountain report. Dining and old closed seasonal activities excluded; current individual ski schedule still needed.",
+      "method": "Investigated; unresolved ski schedule",
+      "capture": {
+        "url": "https://www.schweitzer.com/plan-your-trip/hours-of-operation",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-ca-snow-summit",
+      "name": "Snow Summit",
+      "sourceUrl": "https://www.bigbearmountainresort.com/hours",
+      "schedule": "Date-specific November/December chairlift calendar",
+      "note": "Snow Summit scheduled closed Dec 1\u20132; Bear Mountain remains scheduled 9\u20134. Weekend hours 8:30\u20134. Not a whole-season closure.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-07T08:00:00Z",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.bigbearmountainresort.com/hours",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-ca-snow-summit.html",
+        "bytes": 185352
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-ut-snowbasin",
+      "name": "Snowbasin",
+      "sourceUrl": "https://www.snowbasin.com/about/faqs/",
+      "schedule": "9 AM\u20134 PM daily during winter",
+      "note": "Winter FAQ and current mountain-report lift table agree; summer scenic operations excluded.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.snowbasin.com/the-mountain/hours-of-operation/",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-bc-sun-peaks-resort",
+      "name": "Sun Peaks Resort",
+      "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation",
+      "schedule": "Lift-specific: Sunburst 9:30 AM\u20134 PM; Sundance 9 AM\u20134:15 PM; West Bowl 10 AM\u20133:45 PM",
+      "note": "Other lifts have distinct hours; February 1 earlier openings are published. Village Platter 8:15 AM\u20137 PM; Nordic hours excluded.",
+      "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+      "validUntil": "2026-12-08T04:43:04.252087+00:00",
+      "method": "Reviewed official published schedule; original review time retained. Live report hours take precedence.",
+      "capture": {
+        "url": "https://www.sunpeaksresort.com/ski-ride/hours-of-operation",
+        "error": "HTTP Error 404: Not Found"
+      },
+      "priority": "Other audit-confirmed open destination"
+    },
+    {
+      "id": "ikon-qc-tremblant",
+      "name": "Tremblant",
+      "sourceUrl": "https://www.tremblant.ca/mountain-village/opening-hours",
+      "schedule": null,
+      "note": "Source direct response unusable; search finds panoramic gondola 8:30\u20133:30 through Jan22 but this is sightseeing. Alpine touring and ticket office hours excluded.",
+      "method": "Investigated; unresolved ski schedule",
+      "capture": {
+        "url": "https://www.tremblant.ca/mountain-village/mountain-info/hours-of-operations",
+        "file": "/workspace/scratch/c404333d56e2/hours-research/ikon-qc-tremblant.html",
+        "bytes": 212
+      },
+      "priority": "Other audit-confirmed open destination"
+    }
+  ]
+}

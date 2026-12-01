@@ -1,0 +1,449 @@
+{
+  "auditedAt": "2026-11-30T22:22:12.114Z",
+  "captureStartedAt": "2026-11-30T22:20:35.563455+00:00",
+  "scope": "Nine-resort next batch: Killington, Afton Alps, Summit at Snoqualmie, Snowbird, and five Tahoe resorts, November 30, 2026 Pacific",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 9,
+    "acceptedLiftCounts": 8,
+    "confirmedStatuses": 8,
+    "verifiedHours": 8,
+    "openWithMissingStats": 3,
+    "currentBaseDepths": 6,
+    "currentSnowfall": 6,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-vt-killington",
+      "name": "Killington",
+      "state": "VT",
+      "country": "United States",
+      "provider": "killington-page",
+      "sourceUrl": "https://killington.com/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://killington.com/mountain-report",
+        "bytes": 120466,
+        "checkedAt": "2026-11-30T22:20:15.870484+00:00"
+      },
+      "updatedAt": "2026-11-29T10:45:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T22:03:00.000Z",
+      "liftsOpen": 3,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": "2026-11-30T22:03:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://killington.com/mountain-report",
+        "checkedAt": "2026-11-30T22:03:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-report",
+      "operatingHours": {
+        "label": "Dec 1: 9:00 a.m.\u20134:00 p.m. \u00b7 scheduled ski lifts",
+        "checkedAt": "2026-11-30T22:03:00.000Z",
+        "validUntil": "2026-12-02T05:00:00.000Z",
+        "sourceUrl": "https://killington.com/mountain-report"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "epic-mn-afton-alps",
+      "name": "Afton Alps",
+      "state": "MN",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 401953,
+        "checkedAt": "2026-11-30T22:20:21.002551+00:00"
+      },
+      "updatedAt": "2026-08-03T17:03:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 20,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "checkedAt": "2026-11-30T22:17:17.220Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-trails",
+      "operatingHours": {
+        "label": "3:00 PM\u20138:00 PM \u00b7 opening week Nov 30\u2013Dec 4",
+        "checkedAt": "2026-11-30T22:22:12.001Z",
+        "sourceUrl": "https://www.aftonalps.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "validUntil": "2026-12-05T06:00:00Z"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "ikon-wa-the-summit-at-snoqualmie",
+      "name": "The Summit at Snoqualmie",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "bytes": 65622,
+        "checkedAt": "2026-11-30T22:20:26.177882+00:00"
+      },
+      "updatedAt": "2026-11-30T17:23:12.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": "surface",
+      "operatingStatusNote": "Latitude 47 pop-up park only at the tubing hill; main ski areas are not open. One covered conveyor; tubing hours are separate.",
+      "reportMessageUpdatedAt": "2026-11-30T17:18:58Z",
+      "liftsOpen": 1,
+      "liftsTotal": null,
+      "liftsUpdatedAt": "2026-11-30T22:22:12.014Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "limited",
+        "label": "Jib park only",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/events/jib-zone",
+        "checkedAt": "2026-11-30T22:22:12.014Z",
+        "note": "Latitude 47 pop-up park only at the tubing hill; main ski areas are not open. One covered conveyor; tubing hours are separate."
+      },
+      "statusEvidence": "dated-conveyor-park-event",
+      "operatingHours": {
+        "label": "4:00 PM\u20138:00 PM \u00b7 Latitude 47 jib park only \u00b7 Nov 30\u2013Dec 2",
+        "checkedAt": "2026-11-30T22:22:12.014Z",
+        "validUntil": "2026-12-03T08:00:00Z",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/events/jib-zone"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-ut-snowbird",
+      "name": "Snowbird",
+      "state": "UT",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+      "feedUrl": "https://api.snowbird.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.snowbird.com/api/v1/dor/agent-friendly/snow-reports",
+        "bytes": 1572,
+        "checkedAt": "2026-11-30T22:20:15.868719+00:00"
+      },
+      "updatedAt": "2026-11-30T12:30:00.000Z",
+      "baseDepthIn": 38,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-11-30T22:22:12.018Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+        "checkedAt": "2026-11-30T22:22:12.018Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "Aerial Tram, Little Cloud: 9 am - 3:45 pm\nChickadee: 9 am - 5 pm\nGadzoom: 9 am - 4 pm\nWilbere: 9 am - 4:30 pm",
+        "checkedAt": "2026-11-30T22:22:12.018Z"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-ca-palisades-tahoe",
+      "name": "Palisades Tahoe",
+      "state": "CA",
+      "country": "United States",
+      "provider": "mtnpowder",
+      "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://mtnpowder.com/feed/",
+        "bytes": 2370213,
+        "checkedAt": "2026-11-30T22:20:15.871185+00:00"
+      },
+      "updatedAt": "2026-11-30T10:13:15-0800",
+      "baseDepthIn": 19,
+      "baseDepthRangeIn": "19\u201327",
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 7,
+      "liftsTotal": 39,
+      "liftsUpdatedAt": "2026-11-30T10:13:15-0800",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+        "checkedAt": "2026-11-30T10:13:15-0800",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": null,
+      "operatingHours": {
+        "label": "9:00 AM\u20134:00 PM daily \u00b7 chairlifts, Funitel, tram and Base to Base; conditions permitting",
+        "checkedAt": "2026-11-30T22:22:12.072Z",
+        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/hours-of-operation"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-ca-sierra-at-tahoe",
+      "name": "Sierra-at-Tahoe",
+      "state": "CA",
+      "country": "United States",
+      "provider": "sierra-page",
+      "sourceUrl": "https://sierraattahoe.com/weather-snow-report/",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://sierraattahoe.com/weather-snow-report/",
+        "bytes": 340857,
+        "checkedAt": "2026-11-30T22:20:15.874098+00:00"
+      },
+      "updatedAt": "2026-11-30T13:33:00.000Z",
+      "baseDepthIn": 16,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 14,
+      "liftsUpdatedAt": "2026-11-30T13:33:00.000Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://sierraattahoe.com/weather-snow-report/",
+        "checkedAt": "2026-11-30T13:33:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "Mon\u2013Fri 9:00 AM\u20134:00 PM; weekends/peak dates 8:30 AM\u20134:00 PM. Peak dates: Nov 27\u201328, Dec 19\u2013Jan 3, Jan 16\u201318, Feb 13\u201321; conditions permitting.",
+        "checkedAt": "2026-11-30T22:22:12.077Z",
+        "sourceUrl": "https://sierraattahoe.com/hours-of-operation/"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "epic-ca-heavenly",
+      "name": "Heavenly",
+      "state": "CA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 424441,
+        "checkedAt": "2026-11-30T22:20:25.449053+00:00"
+      },
+      "updatedAt": "2026-11-29T14:38:00.000Z",
+      "baseDepthIn": 19,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 9,
+      "liftsTotal": 27,
+      "liftsUpdatedAt": "2026-11-30T22:14:10.223Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-30T22:14:10.223Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-trails",
+      "operatingHours": {
+        "label": "9:00 AM\u20134:00 PM daily \u00b7 skiing/riding; conditions permitting",
+        "checkedAt": "2026-11-30T22:22:12.094Z",
+        "sourceUrl": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "epic-ca-kirkwood",
+      "name": "Kirkwood",
+      "state": "CA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 436190,
+        "checkedAt": "2026-11-30T22:20:21.171206+00:00"
+      },
+      "updatedAt": "2026-11-30T13:14:00.000Z",
+      "baseDepthIn": 30,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 2,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Official sources disagree: the live lift/trail feed reports open terrain, but the hours page announces a December 4 opening. Confirm with the resort before travel.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 6,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-11-30T22:20:17.799Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status needs confirmation",
+        "sourceUrl": "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "checkedAt": "2026-11-30T22:22:12.100Z",
+        "note": "Official sources disagree: the live lift/trail feed reports open terrain, but the hours page announces a December 4 opening. Confirm with the resort before travel."
+      },
+      "statusEvidence": "official-opening-notice",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "epic-ca-northstar-california",
+      "name": "Northstar California",
+      "state": "CA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 424631,
+        "checkedAt": "2026-11-30T22:20:21.257711+00:00"
+      },
+      "updatedAt": "2026-11-30T14:19:00.000Z",
+      "baseDepthIn": 29,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 2,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 8,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": "2026-11-30T22:12:52.002Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-11-30T22:12:52.002Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-trails",
+      "operatingHours": {
+        "label": "Big Springs Gondola 8:30 AM\u20134:00 PM; Vista, Arrow, Comstock and Big Easy 9:00 AM\u20134:00 PM. Highlands Gondola village transport 7:45 AM\u20138:00 PM; other lifts opening soon\u2014check official status.",
+        "checkedAt": "2026-11-30T22:22:12.113Z",
+        "sourceUrl": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+      },
+      "error": null,
+      "gaps": []
+    }
+  ],
+  "warnings": [],
+  "comparison": {
+    "before": {
+      "resorts": 9,
+      "acceptedLiftCounts": 8,
+      "confirmedStatuses": 8,
+      "verifiedHours": 0,
+      "openWithMissingStats": 3,
+      "currentBaseDepths": 5,
+      "currentSnowfall": 5,
+      "linkOnly": 0
+    },
+    "after": {
+      "resorts": 9,
+      "acceptedLiftCounts": 8,
+      "confirmedStatuses": 8,
+      "verifiedHours": 8,
+      "openWithMissingStats": 3,
+      "currentBaseDepths": 6,
+      "currentSnowfall": 6,
+      "linkOnly": 0
+    }
+  },
+  "scopeLimitations": [
+    "Targeted nine-resort replay, not a new 104-resort total.",
+    "Lift counts describe latest accepted official daily reports; captures without a prior cache may omit retained daytime counts.",
+    "A missing or stale snow measurement is not zero; snow freshness is independent from current lift/status updates.",
+    "Kirkwood conflicting official sources are deliberately unresolved.",
+    "No road, trail map or terrain-facts re-audit in this pass."
+  ]
+}

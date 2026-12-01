@@ -1,0 +1,243 @@
+{
+  "auditedAt": "2026-11-30T21:52:08.415Z",
+  "captureStartedAt": "2026-11-30T21:51:55.971531+00:00",
+  "scope": "Five next-priority resorts investigated November 30, 2026 Pacific",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 5,
+    "acceptedLiftCounts": 4,
+    "confirmedStatuses": 5,
+    "verifiedHours": 3,
+    "openWithMissingStats": 0,
+    "currentBaseDepths": 4,
+    "currentSnowfall": 4,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-ut-alta-ski-area",
+      "name": "Alta Ski Area",
+      "state": "UT",
+      "country": "United States",
+      "provider": "alta-page",
+      "sourceUrl": "https://www.alta.com/weather",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.alta.com/weather",
+        "bytes": 182856,
+        "checkedAt": "2026-11-30T21:51:44.687463+00:00"
+      },
+      "updatedAt": "2026-11-30T21:00:00.000Z",
+      "baseDepthIn": 36,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 5,
+      "liftsUpdatedAt": "2026-11-30T21:52:08.359Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.alta.com/weather",
+        "checkedAt": "2026-11-30T21:52:08.359Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "9:15 AM\u20134:30 PM daily \u00b7 individual lifts vary",
+        "checkedAt": "2026-11-30T21:52:08.378Z",
+        "sourceUrl": "https://www.alta.com/about"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-co-copper-mountain-resort",
+      "name": "Copper Mountain Resort",
+      "state": "CO",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+      "feedUrl": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/snow-reports",
+        "bytes": 1092,
+        "checkedAt": "2026-11-30T21:51:44.684257+00:00"
+      },
+      "updatedAt": "2026-11-30T12:00:38.000Z",
+      "baseDepthIn": 18,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 23,
+      "liftsUpdatedAt": "2026-11-30T21:52:08.382Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
+        "checkedAt": "2026-11-30T21:52:08.382Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "American Eagle, American Flyer, Easy Rider, Pitchfork: 9A-4P\nExcelerator: 9A-3:30P",
+        "checkedAt": "2026-11-30T21:52:08.382Z"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-wy-jackson-hole-mountain-resort",
+      "name": "Jackson Hole Mountain Resort",
+      "state": "WY",
+      "country": "United States",
+      "provider": "jackson-json",
+      "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+      "feedUrl": "https://jacksonhole-prod.zaneray.com/api/all.json",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://jacksonhole-prod.zaneray.com/api/all.json",
+        "bytes": 79437,
+        "checkedAt": "2026-11-30T21:51:44.685563+00:00"
+      },
+      "updatedAt": "2026-11-30T13:15:00.000Z",
+      "baseDepthIn": 16,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 1,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 4,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-11-30T21:52:08.387Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+        "checkedAt": "2026-11-30T21:52:08.387Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "Most lifts 9:00 AM\u20134:00 PM; tram until 3:30 PM; Sublette/Thunder 9:15 AM\u20133:40 PM; Moose Creek until 2:30 PM. Apres Vous, Teewinot and Sweetwater open 8:30 AM weekends/holidays; conditions permitting. Granite Ridge Tow 9:00 AM\u20132:00 PM; Marmot 9:15 AM\u20134:00 PM.",
+        "checkedAt": "2026-11-30T21:52:08.392Z",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-bc-revelstoke-mountain-resort",
+      "name": "Revelstoke Mountain Resort",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "official-status-page",
+      "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+        "bytes": 159576,
+        "checkedAt": "2026-11-30T21:51:49.711831+00:00"
+      },
+      "updatedAt": "2026-11-30T21:52:08.393Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Resort-announced opening December 5; conditions permitting.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 5",
+        "sourceUrl": "https://www.revelstokemountainresort.com/mountain/conditions/snow-report/",
+        "checkedAt": "2026-11-30T21:52:08.393Z",
+        "note": "Resort-announced opening December 5; conditions permitting."
+      },
+      "statusEvidence": "official-opening-notice",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "epic-vt-mount-snow",
+      "name": "Mount Snow",
+      "state": "VT",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "bytes": 450550,
+        "checkedAt": "2026-11-30T21:51:49.609098+00:00"
+      },
+      "updatedAt": "2026-11-30T12:19:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Not yet open for skiing and riding; awaiting snowmaking conditions.",
+      "reportMessageUpdatedAt": "2026-11-30T05:00:00.000Z",
+      "liftsOpen": 0,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": "2026-11-30T05:00:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Preseason",
+        "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+        "checkedAt": "2026-11-30T05:00:00.000Z",
+        "note": "Not yet open for skiing and riding; awaiting snowmaking conditions."
+      },
+      "statusEvidence": "dated-preopening-closure",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    }
+  ],
+  "warnings": [],
+  "hoursInvestigation": {
+    "Revelstoke": {
+      "sourceUrl": "https://www.revelstokemountainresort.com/mountain/hours-of-operations/",
+      "kind": "planned early winter from announced December 5 opening; not current operations",
+      "schedule": "Lower gondola 9:00\u201315:00 (last download17:00); upper9:00\u201315:10 (last download16:30); Stoke/Stellar9:00\u201315:30; Ripper9:30\u201315:00; Cupcake9:30\u201315:30; Lil Bit closed. Mid/late winter hours differ."
+    },
+    "Mount Snow": {
+      "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
+      "kind": "not yet operating; no verified current lift hours"
+    }
+  }
+}

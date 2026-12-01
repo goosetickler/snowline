@@ -1,0 +1,237 @@
+{
+  "auditedAt": "2026-12-01T00:29:59.430Z",
+  "captureStartedAt": "2026-12-01T00:27:13.630155+00:00",
+  "scope": "Mt. Bachelor, Cypress Mountain, SilverStar and Mt. Norquay; November 30, 2026 Pacific",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 4,
+    "acceptedLiftCounts": 3,
+    "confirmedStatuses": 3,
+    "verifiedHours": 1,
+    "openWithMissingStats": 1,
+    "currentBaseDepths": 2,
+    "currentSnowfall": 2,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-or-mt-bachelor",
+      "name": "Mt. Bachelor",
+      "state": "OR",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+      "feedUrl": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
+        "bytes": 1793,
+        "checkedAt": "2026-12-01T00:27:07.704005+00:00"
+      },
+      "updatedAt": "2026-11-30T15:00:00.000Z",
+      "baseDepthIn": 5,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Opening postponed; new opening date has not been announced.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 14,
+      "liftsUpdatedAt": "2026-12-01T00:29:59.393Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "preseason",
+        "label": "Preseason",
+        "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+        "checkedAt": "2026-11-30T15:00:00.000Z",
+        "note": "Opening postponed; new opening date has not been announced."
+      },
+      "statusEvidence": "dated-opening-postponement",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-bc-cypress-mountain",
+      "name": "Cypress Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+      "feedUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+        "bytes": 43052,
+        "checkedAt": "2026-12-01T00:27:07.706205+00:00"
+      },
+      "updatedAt": "2026-11-19T23:04:32.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-19T23:04:32Z",
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "statusEvidence": "official-resort-status",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "ikon-bc-silverstar-mountain",
+      "name": "SilverStar Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "silverstar-json",
+      "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+      "feedUrl": "https://api.skisilverstar.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.skisilverstar.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+        "bytes": 10865,
+        "checkedAt": "2026-12-01T00:27:07.704755+00:00"
+      },
+      "updatedAt": "2026-11-30T15:00:00.000Z",
+      "baseDepthIn": 19.3,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 3.5,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Alpine opening tentative; current Nordic skiing and gondola access are separate.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 8,
+      "liftsUpdatedAt": "2026-11-30T15:00:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 4",
+        "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+        "checkedAt": "2026-11-30T15:00:00.000Z",
+        "note": "Alpine opening tentative; current Nordic skiing and gondola access are separate."
+      },
+      "statusEvidence": "dated-alpine-opening-notice",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-ab-mt-norquay",
+      "name": "Mt. Norquay",
+      "state": "AB",
+      "country": "Canada",
+      "provider": "norquay-page",
+      "sourceUrl": "https://banffnorquay.com/conditions/",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://banffnorquay.com/conditions/",
+        "bytes": 751822,
+        "checkedAt": "2026-12-01T00:27:07.705753+00:00"
+      },
+      "updatedAt": "2026-12-01T00:29:59.421Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 2,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": "2026-12-01T00:29:59.421Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://banffnorquay.com/conditions/",
+        "checkedAt": "2026-12-01T00:29:59.421Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": {
+        "label": "9:30 AM\u20134:30 PM \u00b7 daytime chairlifts and Sundance Carpet; Rundle Carpet 10:30 AM\u20134:30 PM when operating. Night skiing is a separate schedule.",
+        "checkedAt": "2026-12-01T00:29:59.430Z",
+        "sourceUrl": "https://banffnorquay.com/hours-of-operation/"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall"
+      ]
+    }
+  ],
+  "warnings": [],
+  "comparison": {
+    "before": {
+      "resorts": 4,
+      "acceptedLiftCounts": 0,
+      "confirmedStatuses": 0,
+      "verifiedHours": 0,
+      "openWithMissingStats": 0,
+      "currentBaseDepths": 2,
+      "currentSnowfall": 2,
+      "linkOnly": 0
+    },
+    "after": {
+      "resorts": 4,
+      "acceptedLiftCounts": 3,
+      "confirmedStatuses": 3,
+      "verifiedHours": 1,
+      "openWithMissingStats": 1,
+      "currentBaseDepths": 2,
+      "currentSnowfall": 2,
+      "linkOnly": 0
+    }
+  },
+  "hoursInvestigation": {
+    "Mt. Bachelor": {
+      "kind": "planned only; opening postponed, not connected as current hours",
+      "sourceUrl": "https://api.mtbachelor.com/api/v1/dor/lift-trail-report?alphabetical=true",
+      "notes": "Most winter lifts 9\u20133:30; Little Pine/Pine Marten/Skyliner/Sunrise 9\u20134; Summit 9\u20133; Red Chair select days; Chipmunk Carpet ski school only. Summer duplicates excluded."
+    },
+    "Cypress Mountain": {
+      "kind": "no verified current downhill hours",
+      "sourceUrl": "https://www.cypressmountain.com/hours",
+      "notes": "Page exposes preseason guest services/rental/dining hours; these are not downhill lift hours. Winter tab not recovered as readable downhill schedule."
+    },
+    "SilverStar Mountain": {
+      "kind": "Nordic transport hours only, not connected as alpine hours",
+      "sourceUrl": "https://api.skisilverstar.com/api/v1/dor/lift-trail-report?alphabetical=true",
+      "notes": "Des Schumann gondola notes Nordic-only access, 9\u20134 with last ride from top/bottom 3:45. Alpine opening tentative December 4; alpine hours page not recovered as readable schedule."
+    },
+    "Mt. Norquay": {
+      "kind": "connected daytime winter schedule",
+      "sourceUrl": "https://banffnorquay.com/hours-of-operation/",
+      "notes": "Chairlifts and Sundance Carpet 9:30\u20134:30; Rundle Carpet10:30\u20134:30 when operating. Night schedule separate."
+    }
+  }
+}

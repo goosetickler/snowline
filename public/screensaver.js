@@ -1,7 +1,7 @@
 (()=>{
 let dialog,stop,interval,resize,opener,previousOverflow,game;
 function facts(resorts,now=Date.now()){
- const cards=[];for(const r of resorts){let report,weather;try{report=JSON.parse(localStorage.getItem('snowline-report-v5-'+r.id));weather=JSON.parse(localStorage.getItem('snowline-weather-v2-'+r.id))}catch{}
+ const cards=[];for(const r of resorts){let report,weather;try{report=JSON.parse(localStorage.getItem('snowline-report-v9-'+r.id));weather=JSON.parse(localStorage.getItem('snowline-weather-v2-'+r.id))}catch{}
  const age=now-Date.parse(report?.updatedAt),fresh=Number.isFinite(age)&&age>=-300000&&age<86400000&&!report?.refreshFailed;
  const add=(kind,label,value,detail,section)=>cards.push({id:r.id,title:r.name,kind,label,value,detail:detail||r.location,section});
  if(fresh&&report.newSnow24In>=0)add('snow','Fresh snow · 24H',report.newSnow24In+'″ new snow',r.location);
@@ -9,7 +9,7 @@ function facts(resorts,now=Date.now()){
  const liftAge=now-Date.parse(report?.liftsUpdatedAt||report?.updatedAt);if(fresh&&liftAge<86400000&&liftAge>=-300000&&Number.isInteger(report.liftsOpen))add('lifts','Lifts · latest report',report.liftsOpen+(report.liftsTotal>0?' of '+report.liftsTotal:'')+' lifts',r.location);
  const message=report?.reportMessage?.trim(),messageAge=now-Date.parse(report?.reportMessageUpdatedAt||report?.updatedAt);
  if(!report?.refreshFailed&&message&&message!=='--'&&messageAge>=-300000&&messageAge<86400000)add('update','Resort update','Mountain news',message.length>150?message.slice(0,147)+'…':message,'updates');
- const hours=report?.operatingHours,hoursAge=now-Date.parse(hours?.checkedAt);if(hours?.label&&hoursAge>=-300000&&hoursAge<86400000)add('hours','Scheduled lift hours',hours.label,'Resort local time · '+r.location);
+ const hours=report?.operatingHours,hoursAge=now-Date.parse(hours?.checkedAt);if(hours?.label&&hoursAge>=-300000&&hoursAge<(hours.scheduleOnly&&hours.timestampKind==='reviewed'&&hours.validUntil?7*86400000:86400000)&&(!hours.validUntil||now<Date.parse(hours.validUntil)))add('hours','Scheduled lift hours',hours.label,'Resort local time · '+r.location);
  const props=weather?.forecast?.properties,weatherAge=now-Date.parse(props?.updateTime||props?.generatedAt),period=props?.periods?.find(p=>Date.parse(p.endTime)>now);
  if(period&&Number.isFinite(period.temperature)&&weatherAge>=-300000&&weatherAge<86400000&&now-weather.fetchedAt<21600000&&!weather.refreshFailed){add('weather',period.name+' · Forecast',period.temperature+'°'+(period.temperatureUnit||'F'),period.shortForecast+' · '+r.location);if(period.windSpeed)add('wind','Mountain wind forecast',period.windSpeed,(period.windDirection||'')+' · '+r.location)}
  if(!cards.some(c=>c.id===r.id))add('resort','Explore the mountain',r.location,r.passName+' · '+r.country);

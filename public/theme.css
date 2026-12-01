@@ -1,0 +1,98 @@
+/* Snowline: indigo foundation, baby-blue controls, restrained yellow accents. */
+:root{--navy:#001f59;--sky:#4dbeff;--accent:#fff800;--bg:#061936;--card:#0a2b61;--edge:#345782;--text:#f4f8ff;--muted:#b3c8e5;--lime:var(--accent);--cyan:var(--sky)}
+[hidden]{display:none!important}
+body{background:var(--bg)}
+.logo:before{color:var(--sky)}
+.controls{background:var(--bg)}
+select,#location-picker-button,.search-toggle,.favorites-toggle{background:#10366d;border-color:var(--edge);color:var(--text)}
+.search,.location-search-wrap{background:#061c42;border-color:var(--edge)}
+.search input::placeholder,.location-search::placeholder{color:#a6bddb;opacity:1}
+.resort{background:var(--card);border-color:var(--edge)}
+.resort[open]{border-color:var(--sky)}
+.metrics,.metric+.metric,.panel-inner,.road-route,.terrain-disclosure[open]>.terrain-toggle{border-color:var(--edge)}
+.metrics .metric b{color:var(--text)}
+.metric span,.weather-caption,.weather-stamp,.forecast-day em{color:var(--muted)}
+.favorite{color:#a9c7ec}.favorite[aria-pressed=true]{color:var(--accent)}
+.name-icon,.directions-link{color:var(--sky)}
+.name-icon:hover,.directions-link:hover{background:#163f78}
+.pass{background:#4dbeff12;border-color:#4777a7;color:#83d2ff}
+.pass.epic{background:#ffffff08;border-color:#627da5;color:#dbeaff}
+.terrain,.resort-status-panel,.forecast-detail,.day,.op{background:#071f48;border-color:var(--edge)}
+.forecast-day[aria-pressed=true]{background:#133b73;border-color:var(--sky)}
+.weather-refresh,.report-refresh,.collapse-card:before,.location-close,.camera-close{background:#123972;border-color:#456c9e;color:var(--text)}
+.collapse-card{color:var(--sky)}
+.link{background:#153d76;border-color:#456c9e}.link.primary,.camera-play{background:var(--sky);border-color:var(--sky);color:var(--navy)}
+.sponsor{background:#4dbeff05;border-color:#456c9e}.sponsor-icon,.sponsor small{color:var(--sky)}
+.primary-nav{background:#001944f2;border-color:var(--edge)}
+.primary-nav button{color:var(--muted)}.primary-nav button[aria-pressed=true]{color:var(--accent)}
+.today-card{background:radial-gradient(ellipse at 100% 0%,#4dbeff18,transparent 65%),linear-gradient(145deg,#0a326d,#092451);border-color:var(--edge)}
+.today-card strong,.today-base strong{color:var(--sky)}
+.today-card .today-icon,.today-base .today-icon,.today-lifts .today-icon,.today-opening .today-icon{color:var(--sky)}
+.today-sun .today-icon{color:var(--accent)}
+.today-card small{color:#a5deff}.today-card .today-value-unit{color:var(--muted)}
+.screensaver-start{background:#10366d;border-color:var(--edge);color:var(--sky)}
+.today-loading{background:radial-gradient(ellipse at top,#4dbeff16,transparent 70%);border-color:var(--edge)}
+.location-dialog{background:#071e48;border-color:var(--edge)}
+.location-dialog::backdrop{background:#020c24ba}
+.location-header{background:#082451;border-color:var(--edge)}
+.location-header h2{font-size:21px}.location-header p{font-size:14px}
+.location-close{border-radius:12px}
+.location-countries button,.location-favorites,.location-recent,.location-all,.location-result{background:#10366d;border-color:var(--edge);color:var(--text)}
+.location-countries button[aria-pressed=true],.location-favorites[aria-pressed=true]{background:#fff80012;border-color:var(--accent);color:var(--accent)}
+.location-tile{background:radial-gradient(ellipse at top right,#4dbeff12,transparent),#0b2d63;border-color:var(--edge)}
+.location-code{color:#90d7ff}.location-name{font-size:14px}.location-number{background:#061e46;color:var(--muted)}
+.location-tile[aria-pressed=true],.location-recent[aria-pressed=true],.location-all[aria-pressed=true]{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.location-tile[aria-pressed=true] .location-code{color:var(--accent)}
+.location-search-wrap:focus-within{border-color:var(--sky)}
+.location-result strong{font-size:16px}.location-result span{font-size:14px}
+.load-more,.choose-mountains{display:block;min-height:44px;padding:11px 18px;border:1px solid #4dbeff70;border-radius:999px;background:#10366d;color:var(--sky);font-size:14px;font-weight:650;margin:16px auto 0}
+.choose-mountains{background:var(--sky);color:var(--navy);border-color:var(--sky)}
+.empty{font-size:16px;line-height:1.5;background:#082451;border-color:var(--edge)}
+.camera-dialog{background:#071e48;color:var(--text)}.camera-links a{color:var(--sky)}
+.screensaver-play{background:#fff80012;color:var(--accent)}
+.toast{background:var(--accent);color:var(--navy)}
+
+/* Larger names and distinct highlight icons without stretching the cards. */
+#today-highlights{--today-card-height:124px}
+.today-card{height:auto;min-height:var(--today-card-height);padding:14px 18px;gap:0;box-shadow:inset 0 1px 0 #ffffff12,0 4px 14px #00000018}
+.today-card small{font-size:14px;line-height:1.25;letter-spacing:.5px;margin:0 0 5px;padding-right:42px}
+.today-card strong{font-size:34px;line-height:1.1;margin:0 0 8px}
+.today-card h2{font-size:21px;line-height:1.2;font-weight:750;letter-spacing:-.3px;color:#fff;text-shadow:0 1px 8px #00143870}
+.today-card .today-value-unit{font-size:16px}
+.today-opening strong,.today-update strong{font-size:27px}
+.today-card .today-icon{top:17px;right:17px;opacity:1;filter:drop-shadow(0 0 8px currentColor)}
+.today-card .today-icon svg{width:32px;height:32px}
+.today-snow .today-icon{color:#79d9ff}
+.today-lifts .today-icon{color:#fff800}
+.today-base .today-icon{color:#b7a5ff}
+.today-sun .today-icon{color:#fff800}
+.today-opening .today-icon,.today-update .today-icon{color:#6be2bd}
+.today-card p{font-size:14px;line-height:1.35}
+@media(max-width:600px){
+ .location-dialog{position:fixed;inset:0;margin:0;width:100%;max-width:none;height:100dvh;max-height:none;border:0;border-radius:0;flex-direction:column}
+ .location-dialog[open]{display:flex}
+ .location-header{flex-shrink:0;padding:calc(18px + env(safe-area-inset-top)) 18px 16px;gap:12px}
+ .location-header h2{font-size:22px}.location-header p{line-height:1.35}
+ .location-close{flex-shrink:0;min-width:40px}
+ .location-content{flex:1;min-height:0;max-height:none;padding:16px 18px calc(22px + env(safe-area-inset-bottom))}
+ .today-card{padding:13px 15px}
+ .today-card h2{font-size:21px}
+}
+/* Fit all five highlights between the header and bottom navigation on phones. */
+@media(max-width:699px){
+ .app:has(#today-page:not([hidden])){height:100dvh;min-height:650px;display:flex;flex-direction:column;padding-top:10px;padding-bottom:calc(76px + env(safe-area-inset-bottom))}
+ .app:has(#today-page:not([hidden])) .mast{flex-shrink:0;margin-bottom:8px}
+ #today-page:not([hidden]){flex:1;min-height:0;display:flex;flex-direction:column}
+ .today-heading{flex-shrink:0;margin-bottom:9px}
+ #today-highlights{flex:1;min-height:0;grid-template-rows:repeat(5,minmax(0,1fr));gap:8px;--today-card-height:100px}
+ .today-card{height:100%;min-height:0;padding:9px 14px}
+ .today-card small{font-size:14px;margin-bottom:3px}
+ .today-card strong{font-size:30px;line-height:1.05;margin-bottom:4px}
+ .today-card h2{font-size:20px;line-height:1.15}
+ .today-opening strong,.today-update strong{font-size:25px}
+ .today-card .today-icon{top:12px;right:14px}
+ .today-card .today-icon svg{width:29px;height:29px}
+ .today-card p{display:none}
+}
+
+.status-coverage{color:var(--muted);font-size:14px;line-height:1.45;margin:9px 0 0}.resort-status-panel[data-state=limited] .status-panel-heading>span{color:var(--accent)}

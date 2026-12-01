@@ -1,0 +1,352 @@
+{
+  "auditedAt": "2026-11-30T21:18:19.800Z",
+  "captureStartedAt": "2026-11-30T21:16:05.989237+00:00",
+  "scope": "Targeted follow-up: seven resorts with positive lift counts but unconfirmed status in the November 29 audit",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 7,
+    "acceptedLiftCounts": 7,
+    "confirmedStatuses": 5,
+    "verifiedHours": 1,
+    "openWithMissingStats": 2,
+    "currentBaseDepths": 3,
+    "currentSnowfall": 3,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-ca-sierra-at-tahoe",
+      "name": "Sierra-at-Tahoe",
+      "state": "CA",
+      "country": "United States",
+      "provider": "sierra-page",
+      "sourceUrl": "https://sierraattahoe.com/weather-snow-report/",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://sierraattahoe.com/weather-snow-report/",
+        "bytes": 340858,
+        "checkedAt": "2026-11-30T21:15:53.942790+00:00"
+      },
+      "updatedAt": "2026-11-30T13:33:00.000Z",
+      "baseDepthIn": 16,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 14,
+      "liftsUpdatedAt": "2026-11-30T13:33:00.000Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://sierraattahoe.com/weather-snow-report/",
+        "checkedAt": "2026-11-30T13:33:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-trails",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-wa-the-summit-at-snoqualmie",
+      "name": "The Summit at Snoqualmie",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "bytes": 65622,
+        "checkedAt": "2026-11-30T21:15:59.887610+00:00"
+      },
+      "updatedAt": "2026-11-30T17:23:12.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T17:18:58Z",
+      "liftsOpen": 0,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": "2026-11-30T17:23:12.000Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-ut-snowbird",
+      "name": "Snowbird",
+      "state": "UT",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+      "feedUrl": "https://api.snowbird.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.snowbird.com/api/v1/dor/agent-friendly/snow-reports",
+        "bytes": 1572,
+        "checkedAt": "2026-11-30T21:15:53.941879+00:00"
+      },
+      "updatedAt": "2026-11-30T12:30:00.000Z",
+      "baseDepthIn": 38,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": null,
+      "liftsUpdatedAt": "2026-11-30T12:30:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.snowbird.com/the-mountain/mountain-report/current-conditions-weather/",
+        "checkedAt": "2026-11-30T12:30:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-lift-schedule",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-co-eldora-mountain-resort",
+      "name": "Eldora Mountain Resort",
+      "state": "CO",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/",
+      "feedUrl": "https://api.eldora.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://api.eldora.com/api/v1/dor/agent-friendly/snow-reports",
+        "bytes": 5279,
+        "checkedAt": "2026-11-30T21:15:53.941181+00:00"
+      },
+      "updatedAt": "2026-11-30T12:33:07.000Z",
+      "baseDepthIn": 20,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 1,
+      "liftsTotal": null,
+      "liftsUpdatedAt": "2026-11-30T12:33:07.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/",
+        "checkedAt": "2026-11-30T12:33:07.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-lift-schedule",
+      "operatingHours": {
+        "label": "9:00 AM\u20134:00 PM",
+        "checkedAt": "2026-11-30T21:18:19.725Z",
+        "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-vt-killington",
+      "name": "Killington",
+      "state": "VT",
+      "country": "United States",
+      "provider": "killington-page",
+      "sourceUrl": "https://killington.com/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://killington.com/mountain-report",
+        "bytes": 121211,
+        "checkedAt": "2026-11-30T21:15:53.942373+00:00"
+      },
+      "updatedAt": "2026-11-29T10:45:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T14:54:00.000Z",
+      "liftsOpen": 3,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": "2026-11-30T14:54:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://killington.com/mountain-report",
+        "checkedAt": "2026-11-30T14:54:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-report",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "epic-vt-stowe",
+      "name": "Stowe",
+      "state": "VT",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 446824,
+        "checkedAt": "2026-11-30T21:15:58.932786+00:00"
+      },
+      "updatedAt": "2026-11-29T21:00:00.000Z",
+      "baseDepthIn": 12,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 1,
+      "liftsTotal": 12,
+      "liftsUpdatedAt": "2026-11-30T21:11:20.692Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Lift count is reported; current lift-served skiing is not yet confirmed."
+      },
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ]
+    },
+    {
+      "id": "epic-mn-afton-alps",
+      "name": "Afton Alps",
+      "state": "MN",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 401932,
+        "checkedAt": "2026-11-30T21:15:53.944271+00:00"
+      },
+      "updatedAt": "2026-08-03T17:03:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 4,
+      "liftsTotal": 20,
+      "liftsUpdatedAt": "2026-11-30T21:15:12.622Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "checkedAt": "2026-11-30T21:15:12.622Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "winter-trails",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ]
+    }
+  ],
+  "warnings": [],
+  "comparison": {
+    "before": {
+      "resorts": 7,
+      "acceptedLiftCounts": 7,
+      "confirmedStatuses": 2,
+      "verifiedHours": 1,
+      "openWithMissingStats": 2,
+      "currentBaseDepths": 3,
+      "currentSnowfall": 3,
+      "linkOnly": 0
+    },
+    "after": {
+      "resorts": 7,
+      "acceptedLiftCounts": 7,
+      "confirmedStatuses": 5,
+      "verifiedHours": 1,
+      "openWithMissingStats": 2,
+      "currentBaseDepths": 3,
+      "currentSnowfall": 3,
+      "linkOnly": 0
+    },
+    "fixedStatuses": [
+      "ikon-ut-snowbird",
+      "ikon-ca-sierra-at-tahoe",
+      "ikon-co-eldora-mountain-resort"
+    ]
+  },
+  "limitations": [
+    "Only these seven were recaptured on November 30; the previous 104-resort counts remain historical.",
+    "Positive lift counts alone do not establish winter skiing status; transport, tubing, and jib-park activity are excluded from that inference."
+  ]
+}

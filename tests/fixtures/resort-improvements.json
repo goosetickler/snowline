@@ -1,0 +1,1115 @@
+{
+  "bigSky": {
+    "name": "Big Sky",
+    "updated": "2026-11-30T20:28:08Z",
+    "liftsUpdated": "2026-11-30T20:28:08Z",
+    "commentsUpdated": "2026-11-30T20:28:08Z",
+    "operations": {
+      "resortStatus": "Open",
+      "openTime": "09:00",
+      "closeTime": "16:00",
+      "nightOpenTime": null,
+      "nightCloseTime": null,
+      "uphillStatus": null,
+      "summerLiftStatus": "Closed"
+    },
+    "currentConditions": {
+      "resortwide": {
+        "totalTrailArea": {
+          "acres": 5850,
+          "hectares": 2368
+        },
+        "totalTrailLength": {
+          "miles": 0,
+          "kilometers": 0
+        },
+        "areaOpen": {
+          "acres": 414,
+          "hectares": 168
+        },
+        "lengthOpen": {
+          "miles": 0,
+          "kilometers": 0
+        },
+        "numTrailsTotal": 318,
+        "numTrailsOpen": 18,
+        "numTrailsGroomed": 10,
+        "numTrailsSnowMaking": 0,
+        "numLiftsTotal": 40,
+        "numLiftsOpen": 10,
+        "numLiftsOnHold": 0,
+        "numLiftsClosed": 30,
+        "numParksTotal": 6,
+        "numParksOpen": 0,
+        "numPipesTotal": null,
+        "numPipesOpen": null,
+        "numParkFeaturesOpen": 0,
+        "numSummerTrailsTotal": 58,
+        "numSummerTrailsOpen": 0,
+        "numSummerLiftsTotal": 4,
+        "numSummerLiftsOpen": 0
+      },
+      "resortLocations": {
+        "location": [
+          {
+            "name": "Big Sky Resort",
+            "elevation": null,
+            "primarySurface": null,
+            "secondarySurface": null,
+            "snowOverNight": {
+              "inches": "5",
+              "centimeters": "13"
+            },
+            "snowOverNightLabel": "Snow Overnight",
+            "snowSince5am": null,
+            "snowSince5amLabel": "Snow Since 5am",
+            "snow12Hours": null,
+            "snow12HoursLabel": "Snow 12 Hrs.",
+            "snow24Hours": {
+              "inches": "5",
+              "centimeters": "13"
+            },
+            "snow24HoursLabel": "Snow 24 Hrs.",
+            "snow48Hours": {
+              "inches": "5",
+              "centimeters": "13"
+            },
+            "snow48HoursLabel": "Snow 48 Hrs.",
+            "snow72Hours": {
+              "inches": "10",
+              "centimeters": "25"
+            },
+            "snow72HoursLabel": "Snow 72 Hrs.",
+            "snow7Days": {
+              "inches": "11",
+              "centimeters": "28"
+            },
+            "snow7DaysLabel": "Snow 7 Days",
+            "snowSeasonTotal": null,
+            "snowSeasonTotalLabel": "Snow Season Total",
+            "base": {
+              "inches": "22",
+              "centimeters": "56"
+            },
+            "baseLabel": "Base Depth",
+            "baseMin": {
+              "inches": "22",
+              "centimeters": "56"
+            },
+            "baseMinLabel": "Base Depth",
+            "baseMax": {
+              "inches": "22",
+              "centimeters": "56"
+            },
+            "baseMaxLabel": "Base Depth",
+            "tracksetOpen": null,
+            "tracksetOpenLabel": "Trackset Open",
+            "skateGroomed": null,
+            "skateGroomedLabel": "Skate Groomed",
+            "snowshoeGroomed": null,
+            "snowshoeGroomedLabel": "Snowshoe Groomed",
+            "fatTireOpen": null,
+            "fatTireOpenLabel": "Fat Tire Open"
+          }
+        ]
+      },
+      "roads": null
+    },
+    "facilities": {
+      "areas": {
+        "area": [
+          {
+            "name": "Cascade Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Cascade 3",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Little Thunder 2",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Challenger Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Challenger 3",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Dakota Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Dakota 3",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Derringer Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Derringer 4",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Jayhawk 3",
+                  "status": "Closed"
+                },
+                {
+                  "name": "One&Only Gondola",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Pea Shooter Carpet",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Skiwee Carpet",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Explorer Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Explorer Gondola",
+                  "status": "Open"
+                },
+                {
+                  "name": "First Light Carpet",
+                  "status": "Open"
+                },
+                {
+                  "name": "Sun Dog Carpet",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Headwaters Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Headwaters 2",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Iron Horse Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Iron Horse 4",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Lone Moose Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Lone Moose 3",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Lone Peak Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Lone Peak Tram",
+                  "status": "Scenic Only"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Lone Tree Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Lone Tree 4",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Madison Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Madison 8",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "North Summit Area",
+            "lifts": {
+              "lift": []
+            }
+          },
+          {
+            "name": "Pony Express Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Pony Express 3",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Powder Seeker Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Powder Seeker 6",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Ramcharger Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Bear Back",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Ramcharger 8",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Shedhorn Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Shedhorn 4",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Southern Comfort Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Southern Comfort 4",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Spanish Peaks Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Spanish Peaks Carpet",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Spanish Peaks Carpet 2",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Lewis and Clark 4",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Cabin 3",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Sacajawea 3",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Highlands 3",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Homer Poma",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Pull-Up Tow",
+                  "status": "Closed"
+                },
+                {
+                  "name": "Tweener Poma",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Stagecoach Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Stagecoach 2",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Swift Current Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Middle Basin Carpet",
+                  "status": "Open"
+                },
+                {
+                  "name": "Portable Park Tow",
+                  "status": "Open"
+                },
+                {
+                  "name": "Small Fry Carpet",
+                  "status": "Open"
+                },
+                {
+                  "name": "Swift Current 6",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Thunder Wolf Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Thunder Wolf 4",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "White Otter Area",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "White Otter 2",
+                  "status": "Closed"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "comments": {
+      "comment": []
+    }
+  },
+  "brighton": {
+    "name": "Brighton",
+    "updated": "2026-11-30T18:29:15Z",
+    "liftsUpdated": "2026-11-30T18:29:08Z",
+    "commentsUpdated": "2026-11-30T18:29:15Z",
+    "operations": {
+      "resortStatus": "Open",
+      "openTime": null,
+      "closeTime": null,
+      "nightOpenTime": null,
+      "nightCloseTime": null,
+      "uphillStatus": null,
+      "summerLiftStatus": null
+    },
+    "currentConditions": {
+      "resortwide": {
+        "totalTrailArea": {
+          "acres": 0,
+          "hectares": 0
+        },
+        "totalTrailLength": {
+          "miles": 0,
+          "kilometers": 0
+        },
+        "areaOpen": {
+          "acres": 0,
+          "hectares": 0
+        },
+        "lengthOpen": {
+          "miles": 0,
+          "kilometers": 0
+        },
+        "numTrailsTotal": 76,
+        "numTrailsOpen": 33,
+        "numTrailsGroomed": 28,
+        "numTrailsSnowMaking": null,
+        "numLiftsTotal": 8,
+        "numLiftsOpen": 4,
+        "numLiftsOnHold": 0,
+        "numLiftsClosed": 4,
+        "numParksTotal": 6,
+        "numParksOpen": 3,
+        "numPipesTotal": null,
+        "numPipesOpen": null,
+        "numParkFeaturesOpen": 0,
+        "numSummerTrailsTotal": 6,
+        "numSummerTrailsOpen": 0,
+        "numSummerLiftsTotal": 2,
+        "numSummerLiftsOpen": 0
+      },
+      "resortLocations": {
+        "location": [
+          {
+            "name": "Brighton",
+            "elevation": null,
+            "primarySurface": "Packed Powder",
+            "secondarySurface": "Packed Powder",
+            "snowOverNight": {
+              "inches": "0",
+              "centimeters": "0"
+            },
+            "snowOverNightLabel": "Snow Overnight",
+            "snowSince5am": null,
+            "snowSince5amLabel": "Snow Since 5am",
+            "snow12Hours": {
+              "inches": "0",
+              "centimeters": "0"
+            },
+            "snow12HoursLabel": "Snow 12 Hrs.",
+            "snow24Hours": {
+              "inches": "0",
+              "centimeters": "0"
+            },
+            "snow24HoursLabel": "Snow 24 Hrs.",
+            "snow48Hours": {
+              "inches": "0",
+              "centimeters": "0"
+            },
+            "snow48HoursLabel": "Snow 48 Hrs.",
+            "snow72Hours": {
+              "inches": "6",
+              "centimeters": "15"
+            },
+            "snow72HoursLabel": "Snow 72 Hrs.",
+            "snow7Days": {
+              "inches": "6",
+              "centimeters": "15"
+            },
+            "snow7DaysLabel": "Snow 7 Days",
+            "snowSeasonTotal": {
+              "inches": "83",
+              "centimeters": "211"
+            },
+            "snowSeasonTotalLabel": "Snow Season Total",
+            "base": {
+              "inches": "30",
+              "centimeters": "76"
+            },
+            "baseLabel": "Base Depth",
+            "baseMin": {
+              "inches": "30",
+              "centimeters": "76"
+            },
+            "baseMinLabel": "Base Depth",
+            "baseMax": {
+              "inches": "30",
+              "centimeters": "76"
+            },
+            "baseMaxLabel": "Base Depth",
+            "tracksetOpen": null,
+            "tracksetOpenLabel": "Trackset Open",
+            "skateGroomed": null,
+            "skateGroomedLabel": "Skate Groomed",
+            "snowshoeGroomed": null,
+            "snowshoeGroomedLabel": "Snowshoe Groomed",
+            "fatTireOpen": null,
+            "fatTireOpenLabel": "Fat Tire Open"
+          }
+        ]
+      },
+      "roads": null
+    },
+    "facilities": {
+      "areas": {
+        "area": [
+          {
+            "name": "Caterpillar",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Caterpillar",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Crest 6",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Crest 6",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Explorer",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Explorer",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Great Western Express",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Great Western Express",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Majestic",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Majestic",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Milly Express",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Milly Express",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Porcupine",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Porcupine",
+                  "status": "Closed"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Snake Creek Express",
+            "lifts": {
+              "lift": [
+                {
+                  "name": "Snake Creek",
+                  "status": "Open"
+                }
+              ]
+            }
+          },
+          {
+            "name": "Terrain Park",
+            "lifts": {
+              "lift": []
+            }
+          }
+        ]
+      }
+    },
+    "comments": {
+      "comment": []
+    }
+  },
+  "sunPeaksRows": [
+    "<article id=\"node-77\"  data-history-node-id=\"77\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-burfield-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Burfield Chairlift</span>\n\n                    <span class=\"notes\"> 9:30am to 4:00pm <br />\n9:00am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-78\"  data-history-node-id=\"78\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-crystal-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Crystal Chairlift</span>\n\n                    <span class=\"notes\"> 9:30am to 4:00pm <br />\n9:00am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-79\"  data-history-node-id=\"79\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-elevation-chairlift cat-126\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Elevation Chairlift</span>\n\n                    <span class=\"notes\"> 9:30am to 4:00pm <br />\n9:00am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                            <span class=\"icon-open\"></span>\n                                                \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-350\"  data-history-node-id=\"350\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-learning-zone-carpet cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Learning Zone Carpet</span>\n\n                    <span class=\"notes\"> 9:00am to 4:00pm </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-5800\"  data-history-node-id=\"5800\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-lower-carpet cat-126\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Lower Carpet</span>\n\n                    <span class=\"notes\"> 9:00am to 7:00pm </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                            <span class=\"icon-open\"></span>\n                                                \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-76\"  data-history-node-id=\"76\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-morrisey-express-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Morrisey Express Chairlift</span>\n\n                    <span class=\"notes\"> 9:00am to 4:00pm <br />\n8:30am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-81\"  data-history-node-id=\"81\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-morrisey-platter cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Morrisey Platter</span>\n\n                    <span class=\"notes\"> 8:45am to 4:00pm <br />\n8:15am to 4:00pm, starting February 1  </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-1678\"  data-history-node-id=\"1678\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-orient-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Orient Chairlift</span>\n\n                    <span class=\"notes\"> 8:45am to 4:00pm <br />\n8:15am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-72\"  data-history-node-id=\"72\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-sunburst-express-chairlift cat-126\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Sunburst Express Chairlift</span>\n\n                    <span class=\"notes\"> 9:30am to 4:00pm\u00a0<br />\n9:00am to 4:00pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                            <span class=\"icon-open\"></span>\n                                                \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-75\"  data-history-node-id=\"75\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-sundance-express-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Sundance Express Chairlift</span>\n\n                    <span class=\"notes\"> 9:00am to 4:15pm <br />\n8:30am to 4:15pm, starting February 1 </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-83\"  data-history-node-id=\"83\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-upper-carpet cat-126\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Upper Carpet</span>\n\n                    <span class=\"notes\"> 9:00am to 7:00pm </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                            <span class=\"icon-open\"></span>\n                                                \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-82\"  data-history-node-id=\"82\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-village-platter cat-126\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">Village Platter</span>\n\n                    <span class=\"notes\"> 8:15am to 7:00pm </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                            <span class=\"icon-open\"></span>\n                                                \n        \n    </div>\n\n\n    \n\n\n    \n</article>",
+    "<article id=\"node-80\"  data-history-node-id=\"80\" class=\"node node-type-lift node-view-row iso-item cat-a-hreftaxonomy-termwinter-hreflangenwintera label-west-bowl-express-chairlift cat-127\" >\n\n    \n    <div class=\"row-cell name\">\n        <span class=\"field field--name-title field--type-string field--label-hidden\">West Bowl Express Chairlift</span>\n\n                    <span class=\"notes\"> 10:00am to 3:45pm <br />\n9:30am to 3:45pm, starting February 1  </span>\n            </div>\n\n    <div class=\"row-cell status\">\n\n        \n                                        <span class=\"icon-close\"></span>\n                                    \n        \n    </div>\n\n\n    \n\n\n    \n</article>"
+  ],
+  "taosLiftData": {
+    "winter": {
+      "total": 13,
+      "data": [
+        {
+          "_id": "5d5af7a5770a3b2377b6aa64",
+          "name": "Gondolita",
+          "status": "closed",
+          "hours": {}
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aadc",
+          "name": "Kachina Peak",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aad4",
+          "name": "Lift 1",
+          "status": "open",
+          "hours": {
+            "mo": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "tu": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "we": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "th": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "fr": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "sa": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "su": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aacc",
+          "name": "Lift 2",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aac3",
+          "name": "Lift 4",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aabb",
+          "name": "Lift 7",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aab2",
+          "name": "Lift 7A",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aaab",
+          "name": "Lift 8",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "65a955deb83a8e704109743f",
+          "name": "Pika Peak",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aaa2",
+          "name": "Pioneers",
+          "status": "open",
+          "hours": {
+            "mo": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "tu": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "we": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "th": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "fr": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "sa": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "su": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            }
+          }
+        },
+        {
+          "_id": "5d5af7a6770a3b2377b6aa9c",
+          "name": "Rueggli",
+          "status": "closed",
+          "hours": {
+            "fr": {
+              "close": "",
+              "open": ""
+            },
+            "mo": {
+              "close": "",
+              "open": ""
+            },
+            "sa": {
+              "close": "",
+              "open": ""
+            },
+            "su": {
+              "close": "",
+              "open": ""
+            },
+            "th": {
+              "close": "",
+              "open": ""
+            },
+            "tu": {
+              "close": "",
+              "open": ""
+            },
+            "we": {
+              "close": "",
+              "open": ""
+            }
+          }
+        },
+        {
+          "_id": "65672f161494e30a8e3d1e51",
+          "name": "Zipper 1",
+          "status": "open",
+          "hours": {
+            "mo": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "tu": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "we": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "th": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "fr": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "sa": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "su": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            }
+          }
+        },
+        {
+          "_id": "65672f6a1494e30a8e3d26a8",
+          "name": "Zipper 2",
+          "status": "open",
+          "hours": {
+            "mo": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "tu": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "we": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "th": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "fr": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "sa": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            },
+            "su": {
+              "open": "9:00am",
+              "close": "4:00pm"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

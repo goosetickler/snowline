@@ -1,0 +1,1423 @@
+{
+  "auditedAt": "2026-12-01T04:36:11.864Z",
+  "captureStartedAt": "2026-12-01T04:30:03.621162+00:00",
+  "scope": "Targeted follow-up of the 19 unresolved resorts from the preceding 104-resort full audit",
+  "method": "37 primary captures plus 56 supplemental source requests, production parser replay without prior daily cache; HTTP success is not treated as usable content. Wider findings logged even when status remains unresolved. Search-only evidence and association estimates are not promoted to direct resort confirmation.",
+  "summary": {
+    "resorts": 19,
+    "acceptedLiftCounts": 6,
+    "confirmedStatuses": 5,
+    "verifiedHours": 2,
+    "openWithMissingStats": 0,
+    "currentBaseDepths": 3,
+    "currentSnowfall": 2,
+    "linkOnly": 2,
+    "stillUnresolved": 14,
+    "newStatusResolutions": 5,
+    "newHoursSchedules": 1,
+    "newTerrainProfiles": 1
+  },
+  "resorts": [
+    {
+      "id": "epic-ca-kirkwood",
+      "name": "Kirkwood",
+      "state": "CA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 436196,
+        "checkedAt": "2026-12-01T04:29:51.576531+00:00"
+      },
+      "updatedAt": "2026-11-30T13:14:00.000Z",
+      "baseDepthIn": 30,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 2,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 6,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-12-01T04:22:49.996Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.kirkwood.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "checkedAt": "2026-12-01T04:22:49.996Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": "winter-trails",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ],
+      "investigation": "Old December 4 hours-page notice superseded by official November 20 release announcing November 23 opening, corroborated by current winter terrain. Removed conflict override. Opening-day-only 9 AM–4 PM schedule was not generalized.",
+      "researchSources": [
+        {
+          "url": "https://www.kirkwood.com",
+          "checkedAt": "2026-12-01T04:30:21.212920+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.kirkwood.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:20.353357+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.kirkwood.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:24.235224+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": false
+    },
+    {
+      "id": "ikon-pa-camelback-resort",
+      "name": "Camelback Resort",
+      "state": "PA",
+      "country": "United States",
+      "provider": "camelback-page",
+      "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions",
+      "feedUrl": "https://conditions.camelbackresort.com/conditions/snow-report/",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://conditions.camelbackresort.com/conditions/",
+        "bytes": 29812,
+        "checkedAt": "2026-12-01T04:29:38.204453+00:00"
+      },
+      "updatedAt": "2026-11-05T15:15:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Current 2026/27 passes available; hours coming soon. Conditions report remains old. December 3 opening article belongs to 2025/26, rejected. Official map already linked.",
+      "researchSources": [
+        {
+          "url": "https://www.camelbackresort.com",
+          "checkedAt": "2026-12-01T04:30:19.779911+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.camelbackresort.com/trail-map",
+          "checkedAt": "2026-12-01T04:30:19.790003+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.camelbackresort.com/lift-tickets-and-passes",
+          "checkedAt": "2026-12-01T04:30:51.063066+00:00",
+          "httpStatus": 200,
+          "kind": "status-hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "ikon-vt-stratton",
+      "name": "Stratton",
+      "state": "VT",
+      "country": "United States",
+      "provider": "mtnpowder",
+      "sourceUrl": "https://www.stratton.com",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://mtnpowder.com/feed/",
+        "bytes": 2368340,
+        "checkedAt": "2026-12-01T04:29:38.206901+00:00"
+      },
+      "updatedAt": "2026-11-30T14:52:31-0500",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 14,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.stratton.com",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "investigation": "Official event search result reports November 25 opening postponed with no replacement date. Direct event and pre-arrival pages return anti-bot incident HTML despite HTTP 200. Candidate planned hours: weekdays 9–4, weekends/holidays 8:30–4; not connected until independently machine-verifiable.",
+      "researchSources": [
+        {
+          "url": "https://www.stratton.com",
+          "checkedAt": "2026-12-01T04:30:20.547744+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.stratton.com/things-to-do/events/opening-day",
+          "checkedAt": "2026-12-01T04:30:50.193634+00:00",
+          "httpStatus": 200,
+          "kind": "status"
+        },
+        {
+          "url": "https://www.stratton.com/plan-your-trip/pre-arrival-guide",
+          "checkedAt": "2026-12-01T04:30:49.963581+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "ikon-nh-loon-mountain",
+      "name": "Loon Mountain",
+      "state": "NH",
+      "country": "United States",
+      "provider": "boyne-print",
+      "sourceUrl": "https://www.loonmtn.com/conditions",
+      "feedUrl": "https://printedreports.boyneresorts.com/lm",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://printedreports.boyneresorts.com/lm",
+        "bytes": 56701,
+        "checkedAt": "2026-12-01T04:29:38.210310+00:00"
+      },
+      "updatedAt": "2026-11-30T16:58:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.loonmtn.com/conditions",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "investigation": "Official mountain-report search result describes delayed skiing; scenic gondola schedule is separate. Hours candidate: weekdays 9 AM, weekends/holidays 8 AM, closing varies. Automated pages are JavaScript shells; printed report does not establish current winter opening.",
+      "researchSources": [
+        {
+          "url": "https://www.loonmtn.com",
+          "checkedAt": "2026-12-01T04:30:19.942716+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.loonmtn.com/mountain-maps",
+          "checkedAt": "2026-12-01T04:30:20.178490+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.loonmtn.com/mountain-report",
+          "checkedAt": "2026-12-01T04:30:50.359397+00:00",
+          "httpStatus": 200,
+          "kind": "status"
+        },
+        {
+          "url": "https://www.loonmtn.com/hours",
+          "checkedAt": "2026-12-01T04:30:50.535216+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "ikon-bc-cypress-mountain",
+      "name": "Cypress Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+      "feedUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+        "bytes": 43052,
+        "checkedAt": "2026-12-01T04:29:43.561494+00:00"
+      },
+      "updatedAt": "2026-11-19T23:04:32.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-19T23:04:32Z",
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": "official-resort-status",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "ReportPal observation remains November 19. Typical mid-November to mid-December season range is not a current opening estimate. Rental pickup, cafe and scenic hours excluded. Official trail-map/stats source retained.",
+      "researchSources": [
+        {
+          "url": "https://www.cypressmountain.com",
+          "checkedAt": "2026-12-01T04:30:23.733709+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.cypressmountain.com/trail-maps-and-stats",
+          "checkedAt": "2026-12-01T04:30:23.762738+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.cypressmountain.com/hours",
+          "checkedAt": "2026-12-01T04:30:51.236688+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-ny-hunter-mountain",
+      "name": "Hunter Mountain",
+      "state": "NY",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 434666,
+        "checkedAt": "2026-12-01T04:29:48.060345+00:00"
+      },
+      "updatedAt": "2026-06-23T22:22:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 12,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.huntermtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 25 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Added official 2026/27 press-kit terrain facts: 320 acres, 67 trails, 1,600 ft vertical, 12 lifts; three parks and glade areas, 100% snowmaking. Typical late-November season and December 5 event do not establish actual opening.",
+      "researchSources": [
+        {
+          "url": "https://www.huntermtn.com",
+          "checkedAt": "2026-12-01T04:30:24.992470+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.huntermtn.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:24.959124+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.huntermtn.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:29.108695+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        },
+        {
+          "url": "https://news.vailresorts.com/Hunter-Mountain-Winter-Tip-Sheet-2026?submitted=1",
+          "checkedAt": "2026-12-01T04:30:54.233012+00:00",
+          "httpStatus": 200,
+          "kind": "terrain"
+        }
+      ],
+      "terrainFacts": {
+        "provider": "Vail Resorts official press kit",
+        "sourceUrl": "https://news.vailresorts.com/Hunter-Mountain-Winter-Tip-Sheet-2026?submitted=1",
+        "checkedAt": "2026-11-30",
+        "note": "Resort-published terrain totals; not live operating status. Three terrain parks, three glade areas and 100% snowmaking coverage.",
+        "stats": [
+          {
+            "value": "320",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "1,600 ft",
+            "label": "Vertical rise"
+          },
+          {
+            "value": "67",
+            "label": "Named trails"
+          },
+          {
+            "value": "12",
+            "label": "Lifts"
+          }
+        ]
+      },
+      "followupRequired": true
+    },
+    {
+      "id": "epic-mn-afton-alps",
+      "name": "Afton Alps",
+      "state": "MN",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 401939,
+        "checkedAt": "2026-12-01T04:29:43.144153+00:00"
+      },
+      "updatedAt": "2026-08-03T17:03:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 4,
+      "liftsTotal": 20,
+      "liftsUpdatedAt": "2026-12-01T04:29:47.170Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Lift count is reported; current lift-served skiing is not yet confirmed."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": {
+        "label": "3:00 PM–8:00 PM · opening week Nov 30–Dec 4",
+        "checkedAt": "2026-12-01T04:36:11.783Z",
+        "sourceUrl": "https://www.aftonalps.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "validUntil": "2026-12-05T06:00:00Z"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Operating status unconfirmed",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Current opening-week skiing schedule retained: November 30–December 4, 3–8 PM. Announced November 28 opening alone is insufficient proof of actual opening. Accepted lift count and season status remain separate; fresh confirmation needed.",
+      "researchSources": [
+        {
+          "url": "https://www.aftonalps.com",
+          "checkedAt": "2026-12-01T04:30:24.648924+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.aftonalps.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:24.591750+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.aftonalps.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:29.102592+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-mi-mt-brighton",
+      "name": "Mt. Brighton",
+      "state": "MI",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 389701,
+        "checkedAt": "2026-12-01T04:29:56.472303+00:00"
+      },
+      "updatedAt": "2026-03-04T20:10:00.000Z",
+      "baseDepthIn": 23,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": "Opening announcement pending; ski lift hours not yet confirmed.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 12,
+      "liftsUpdatedAt": "2026-12-01T04:36:11.788Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Opening date TBA",
+        "sourceUrl": "https://www.mtbrighton.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "checkedAt": "2026-12-01T04:36:11.788Z",
+        "note": "Opening announcement pending; ski lift hours not yet confirmed."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": true,
+      "openingDateEstimated": false,
+      "statusEvidence": "official-current-season-preopening",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Current official hours page says stay tuned for an opening announcement. Connected preseason/TBA notice. Shop hours excluded from ski hours.",
+      "researchSources": [
+        {
+          "url": "https://www.mtbrighton.com",
+          "checkedAt": "2026-12-01T04:30:29.354812+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.mtbrighton.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:28.915074+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.mtbrighton.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:33.195208+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": false
+    },
+    {
+      "id": "epic-mo-hidden-valley",
+      "name": "Hidden Valley",
+      "state": "MO",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 401861,
+        "checkedAt": "2026-12-01T04:29:47.235762+00:00"
+      },
+      "updatedAt": "2026-01-26T16:12:00.000Z",
+      "baseDepthIn": 36,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 10,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.hiddenvalleyski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Hours page still says closed for 25/26 winter. Opening information coming soon refers to tubing. Last-season skiing schedule excluded; current season status still unknown.",
+      "researchSources": [
+        {
+          "url": "https://www.hiddenvalleyski.com",
+          "checkedAt": "2026-12-01T04:30:29.294255+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.hiddenvalleyski.com/the-mountain/about-the-mountain/trail-maps.aspx",
+          "checkedAt": "2026-12-01T04:30:29.370858+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.hiddenvalleyski.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:33.552054+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-seven-springs",
+      "name": "Seven Springs",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 405907,
+        "checkedAt": "2026-12-01T04:29:42.879355+00:00"
+      },
+      "updatedAt": "2026-06-23T22:23:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 14,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.7springs.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 5 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Hours page says opening not ready to announce, but holiday table contains December 2024/January 2025 dates. Mixed-season source rejected for current status and hours.",
+      "researchSources": [
+        {
+          "url": "https://www.7springs.com",
+          "checkedAt": "2026-12-01T04:30:33.588756+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.7springs.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:33.850982+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.7springs.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:37.899522+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-laurel-mountain",
+      "name": "Laurel Mountain",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 369168,
+        "checkedAt": "2026-12-01T04:29:51.940947+00:00"
+      },
+      "updatedAt": "2026-03-09T04:07:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.laurelmountainski.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "No current explicit opening notice recovered from homepage or hours page. Winter hiring banner is not operating evidence. Official links retained.",
+      "researchSources": [
+        {
+          "url": "https://www.laurelmountainski.com",
+          "checkedAt": "2026-12-01T04:30:33.965329+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.laurelmountainski.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:34.163204+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.laurelmountainski.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:38.326771+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-liberty-mountain",
+      "name": "Liberty Mountain",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 412211,
+        "checkedAt": "2026-12-01T04:29:52.716308+00:00"
+      },
+      "updatedAt": "2026-02-23T18:53:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": "Upcoming winter schedule published; opening date remains pending.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 7,
+      "liftsUpdatedAt": "2026-12-01T04:36:11.836Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Opening date TBA",
+        "sourceUrl": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "checkedAt": "2026-12-01T04:36:11.836Z",
+        "note": "Upcoming winter schedule published; opening date remains pending."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": true,
+      "openingDateEstimated": false,
+      "statusEvidence": "official-current-season-preopening",
+      "operatingHours": {
+        "label": "Planned winter skiing: Mon–Wed 9 AM–8 PM; Thu 9 AM–9 PM; Fri 9 AM–10 PM; Sat 8 AM–10 PM; Sun 8 AM–8 PM. Holiday exceptions; opening pending.",
+        "checkedAt": "2026-12-01T04:36:11.839Z",
+        "sourceUrl": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "validUntil": "2027-04-01T04:00:00Z"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Upcoming ski/snowboard schedule supported by 2026/27 ticket-office section and matching holiday calendar. Connected preseason/TBA and explicitly planned regular hours. Holidays differ; no actual opening inferred.",
+      "researchSources": [
+        {
+          "url": "https://www.libertymountainresort.com",
+          "checkedAt": "2026-12-01T04:30:37.756979+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.libertymountainresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:37.513605+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:42.073459+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": false
+    },
+    {
+      "id": "epic-pa-hidden-valley",
+      "name": "Hidden Valley",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 370463,
+        "checkedAt": "2026-12-01T04:29:47.035874+00:00"
+      },
+      "updatedAt": "2026-03-24T13:19:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": "Winter 2026/27 operating announcement and hours pending.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 8,
+      "liftsUpdatedAt": "2026-12-01T04:36:11.845Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Opening date TBA",
+        "sourceUrl": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "checkedAt": "2026-12-01T04:36:11.845Z",
+        "note": "Winter 2026/27 operating announcement and hours pending."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": true,
+      "openingDateEstimated": false,
+      "statusEvidence": "official-current-season-preopening",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Official page explicitly says Winter 26/27 hours coming soon. Connected preseason/TBA notice; no invented hours.",
+      "researchSources": [
+        {
+          "url": "https://www.hiddenvalleyresort.com",
+          "checkedAt": "2026-12-01T04:30:38.435659+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.hiddenvalleyresort.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:38.578015+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:43.938818+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": false
+    },
+    {
+      "id": "epic-pa-jack-frost",
+      "name": "Jack Frost",
+      "state": "PA",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 388458,
+        "checkedAt": "2026-12-01T04:29:48.269784+00:00"
+      },
+      "updatedAt": null,
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "investigation": "Shared JFBB inventory has empty resort-specific lift/trail arrays. Hours page shows prior 2025/26 closures. No connected numeric collector or verified current date; avoid allocating combined counts to each resort.",
+      "researchSources": [
+        {
+          "url": "https://www.jfbb.com",
+          "checkedAt": "2026-12-01T04:30:41.667951+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:41.919889+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.jfbb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:46.711340+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-big-boulder",
+      "name": "Big Boulder",
+      "state": "PA",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 388458,
+        "checkedAt": "2026-12-01T04:29:48.269784+00:00"
+      },
+      "updatedAt": null,
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "investigation": "Shared JFBB inventory has empty resort-specific lift/trail arrays. Hours page shows prior 2025/26 closures. No connected numeric collector or verified current date; avoid allocating combined counts to each resort.",
+      "researchSources": [
+        {
+          "url": "https://www.jfbb.com",
+          "checkedAt": "2026-12-01T04:30:41.667951+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.jfbb.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:41.919889+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.jfbb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:46.711340+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-roundtop-mountain",
+      "name": "Roundtop Mountain",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 401595,
+        "checkedAt": "2026-12-01T04:29:57.010681+00:00"
+      },
+      "updatedAt": "2026-03-19T12:39:00.000Z",
+      "baseDepthIn": 26,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 9,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skiroundtop.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Hours page remains 2025/26; no current explicit opening announcement recovered. Old closure not carried forward as current.",
+      "researchSources": [
+        {
+          "url": "https://www.skiroundtop.com",
+          "checkedAt": "2026-12-01T04:30:42.595988+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.skiroundtop.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:42.322592+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.skiroundtop.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:47.119229+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-pa-whitetail-resort",
+      "name": "Whitetail Resort",
+      "state": "PA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 402928,
+        "checkedAt": "2026-12-01T04:29:59.331786+00:00"
+      },
+      "updatedAt": "2026-02-23T18:55:00.000Z",
+      "baseDepthIn": 36,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 7,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skiwhitetail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Upcoming-hours page says opening announcement pending; other sections remain 25/26. Candidate schedule Mon–Wed 9–5, Thu–Sun 9–9, holidays 9–9 logged but not connected as current verified hours.",
+      "researchSources": [
+        {
+          "url": "https://www.skiwhitetail.com",
+          "checkedAt": "2026-12-01T04:30:46.568324+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://www.skiwhitetail.com/the-mountain/about-the-mountain/trail-map.aspx",
+          "checkedAt": "2026-12-01T04:30:46.119709+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://www.skiwhitetail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "checkedAt": "2026-12-01T04:30:51.683494+00:00",
+          "httpStatus": 200,
+          "kind": "hours"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    },
+    {
+      "id": "epic-qc-mont-sainte-anne",
+      "name": "Mont-Sainte-Anne",
+      "state": "QC",
+      "country": "Canada",
+      "provider": "quebec-refresh",
+      "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+      "feedUrl": "https://mont-sainte-anne.com/refresh/refresh.php?lang=en",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://mont-sainte-anne.com/refresh/refresh.php?lang=en",
+        "bytes": 138449,
+        "checkedAt": "2026-12-01T04:29:38.206430+00:00"
+      },
+      "updatedAt": "2026-11-11T14:38:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": "Mountain access prohibited until the official 2026/27 winter opening; date pending.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 0,
+      "liftsTotal": 9,
+      "liftsUpdatedAt": "2026-12-01T04:36:11.861Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Opening date TBA",
+        "sourceUrl": "https://mont-sainte-anne.com/mise-a-jour-travaux-a-la-montagne/",
+        "checkedAt": "2026-12-01T04:36:11.861Z",
+        "note": "Mountain access prohibited until the official 2026/27 winter opening; date pending."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": true,
+      "openingDateEstimated": false,
+      "statusEvidence": "official-current-season-preopening",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Current 2026/27 banner explicitly prohibits mountain access until official winter opening. Connected preseason/TBA. Older June closure in same article excluded. Construction update mentions future lift projects, not current lift inventory.",
+      "researchSources": [
+        {
+          "url": "https://mont-sainte-anne.com/",
+          "checkedAt": "2026-12-01T04:30:46.634241+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://mont-sainte-anne.com/cartes-des-pistes-ski-alpin/",
+          "checkedAt": "2026-12-01T04:30:46.604448+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://mont-sainte-anne.com/mise-a-jour-travaux-a-la-montagne/",
+          "checkedAt": "2026-12-01T04:30:51.197479+00:00",
+          "httpStatus": 200,
+          "kind": "status"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": false
+    },
+    {
+      "id": "epic-qc-stoneham",
+      "name": "Stoneham",
+      "state": "QC",
+      "country": "Canada",
+      "provider": "quebec-refresh",
+      "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+      "feedUrl": "https://ski-stoneham.com/refresh/refresh.php?lang=en",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://ski-stoneham.com/refresh/refresh.php?lang=en",
+        "bytes": 127928,
+        "checkedAt": "2026-12-01T04:29:38.212439+00:00"
+      },
+      "updatedAt": "2026-04-07T10:51:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "nextOpeningDate": null,
+      "openingDateTba": false,
+      "openingDateEstimated": false,
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Association listing gives planned December 4, 2026 opening, alongside old end-of-season narrative. Logged as association target awaiting direct resort confirmation. Resort feed remains April 7. Candidate static facts: 43 runs, three parks, Olympic halfpipe; not connected as resort-verified facts.",
+      "researchSources": [
+        {
+          "url": "https://ski-stoneham.com/",
+          "checkedAt": "2026-12-01T04:30:47.574010+00:00",
+          "httpStatus": 200,
+          "kind": "homepage"
+        },
+        {
+          "url": "https://ski-stoneham.com/en/skiing-riding/trail-map/",
+          "checkedAt": "2026-12-01T04:30:47.537619+00:00",
+          "httpStatus": 200,
+          "kind": "official-map"
+        },
+        {
+          "url": "https://maneige.ski/en/stations/station-touristique-stoneham/",
+          "checkedAt": "2026-12-01T04:30:55.935983+00:00",
+          "httpStatus": 200,
+          "kind": "operator-association"
+        }
+      ],
+      "terrainFacts": null,
+      "followupRequired": true
+    }
+  ],
+  "warnings": [],
+  "beforeSummary": {
+    "resorts": 19,
+    "acceptedLiftCounts": 2,
+    "confirmedStatuses": 0,
+    "verifiedHours": 1,
+    "openWithMissingStats": 0,
+    "currentBaseDepths": 3,
+    "currentSnowfall": 2,
+    "linkOnly": 2
+  }
+}

@@ -8,5 +8,5 @@ r=read('public/resorts.json')['resorts'];c=read('public/data/terrain-coverage.js
 c=read('public/data/coverage.json');c['mappedResorts']=sum(bool(x.get('map',{}).get('data')) for x in r);c['officialTrailMapLinks']=sum(bool(x.get('trailMap')) for x in r);write('public/data/coverage.json',c)
 s=read('config/resort-services.json')
 for x in r:
- if '-ut-' in x['id'] or '-co-' in x['id']:s['resorts'][x['id']]['availability']['terrain']='local-map' if x.get('map',{}).get('data') else 'official-map' if x.get('trailMap') else 'not-connected'
+ s['resorts'][x['id']].setdefault('availability',{})['terrain']='local-map' if x.get('map',{}).get('data') else 'official-map' if x.get('trailMap') else 'not-connected'
 write('config/resort-services.json',s,True)

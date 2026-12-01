@@ -70,6 +70,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": false
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-bear-mountain": {
@@ -89,7 +92,51 @@
       "report": {
         "provider": "mtnpowder",
         "feedName": "Bear Mountain",
-        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information"
+        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-07T08:00:00Z",
+          "sourceUrl": "https://www.bigbearmountainresort.com/hours",
+          "label": "Published ski schedule \u00b7 Date-specific November/December chairlift calendar",
+          "segments": [
+            {
+              "validFrom": "2026-11-30T08:00:00+00:00",
+              "validUntil": "2026-12-01T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-11-30"
+            },
+            {
+              "validFrom": "2026-12-01T08:00:00+00:00",
+              "validUntil": "2026-12-02T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-01"
+            },
+            {
+              "validFrom": "2026-12-02T08:00:00+00:00",
+              "validUntil": "2026-12-03T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-02"
+            },
+            {
+              "validFrom": "2026-12-03T08:00:00+00:00",
+              "validUntil": "2026-12-04T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-03"
+            },
+            {
+              "validFrom": "2026-12-04T08:00:00+00:00",
+              "validUntil": "2026-12-05T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-04"
+            },
+            {
+              "validFrom": "2026-12-05T08:00:00+00:00",
+              "validUntil": "2026-12-06T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-05"
+            },
+            {
+              "validFrom": "2026-12-06T08:00:00+00:00",
+              "validUntil": "2026-12-07T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-06"
+            }
+          ]
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -148,6 +195,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": true
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-snow-summit": {
@@ -167,7 +217,51 @@
       "report": {
         "provider": "mtnpowder",
         "feedName": "Snow Summit",
-        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information"
+        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-07T08:00:00Z",
+          "sourceUrl": "https://www.bigbearmountainresort.com/hours",
+          "label": "Published ski schedule \u00b7 Date-specific November/December chairlift calendar",
+          "segments": [
+            {
+              "validFrom": "2026-11-30T08:00:00+00:00",
+              "validUntil": "2026-12-01T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-11-30"
+            },
+            {
+              "validFrom": "2026-12-01T08:00:00+00:00",
+              "validUntil": "2026-12-02T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 Closed \u00b7 2026-12-01"
+            },
+            {
+              "validFrom": "2026-12-02T08:00:00+00:00",
+              "validUntil": "2026-12-03T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 Closed \u00b7 2026-12-02"
+            },
+            {
+              "validFrom": "2026-12-03T08:00:00+00:00",
+              "validUntil": "2026-12-04T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-03"
+            },
+            {
+              "validFrom": "2026-12-04T08:00:00+00:00",
+              "validUntil": "2026-12-05T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-04"
+            },
+            {
+              "validFrom": "2026-12-05T08:00:00+00:00",
+              "validUntil": "2026-12-06T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-05"
+            },
+            {
+              "validFrom": "2026-12-06T08:00:00+00:00",
+              "validUntil": "2026-12-07T08:00:00+00:00",
+              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-06"
+            }
+          ]
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -226,6 +320,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": true
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-snow-valley": {
@@ -245,7 +342,24 @@
       "report": {
         "provider": "mtnpowder",
         "feedName": "Snow Valley",
-        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information"
+        "sourceUrl": "https://www.bigbearmountainresort.com/mountain-information",
+        "statusNotice": {
+          "sourceUrl": "https://www.bigbearmountainresort.com/hours",
+          "openingDate": "2026-12-04",
+          "closureFrom": "2026-11-30T08:00:00Z",
+          "closureUntil": "2026-12-04T08:00:00Z",
+          "confirmPattern": "Chairlift Hours for December 2026.{0,850}1 Valley Closed.{0,350}2 Valley Closed.{0,350}3 Valley Closed.{0,350}4 Valley 9AM-4PM",
+          "overrideStatus": true,
+          "note": "Official calendar: Snow Valley closed Nov30\u2013Dec3; next scheduled operation Dec4,9 AM\u20134 PM. Weather/operations may change."
+        },
+        "hoursUrl": "https://www.bigbearmountainresort.com/hours",
+        "hoursSchedule": {
+          "season": 2026,
+          "validFrom": "2026-11-30T08:00:00Z",
+          "validUntil": "2026-12-07T08:00:00Z",
+          "pattern": "Chairlift Hours for December 2026.{0,1300}4 Valley 9AM-4PM.{0,150}5 Valley 8:30AM-4PM.{0,150}6 Valley 8:30AM-4PM",
+          "label": "Nov30\u2013Dec3 closed; Dec4,9 AM\u20134 PM; Dec5\u20136,8:30 AM\u20134 PM. Official calendar; subject to change."
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -304,6 +418,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": true
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-june-mountain": {
@@ -323,7 +440,14 @@
       "report": {
         "provider": "mtnpowder",
         "feedName": "June Mountain",
-        "sourceUrl": "https://www.junemountain.com/mountain-information/mountain-report"
+        "sourceUrl": "https://www.junemountain.com/mountain-information/mountain-report",
+        "statusNotice": {
+          "sourceUrl": "https://www.junemountain.com/things-to-do/opening-day",
+          "timeZone": "America/Los_Angeles",
+          "openingDate": "2026-12-19",
+          "confirmPattern": "Opening Day is December 19, 2026",
+          "estimated": true
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -375,6 +499,9 @@
         "openingKind": "tentative",
         "openingTba": false,
         "openingDate": "2026-12-19"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-palisades-tahoe": {
@@ -394,7 +521,13 @@
       "report": {
         "provider": "mtnpowder",
         "feedName": "Palisades Tahoe",
-        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report"
+        "sourceUrl": "https://www.palisadestahoe.com/mountain-information/mountain-report",
+        "hoursUrl": "https://www.palisadestahoe.com/mountain-information/hours-of-operation",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Lift Operations Chairlifts 9:00am - 4:00pm: Daily.{0,240}2026/27",
+          "label": "9:00 AM\u20134:00 PM daily \u00b7 chairlifts, Funitel, tram and Base to Base; conditions permitting"
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -446,6 +579,9 @@
         "openingKind": "tentative",
         "openingTba": false,
         "openingDate": "2026-11-21"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ca-sierra-at-tahoe": {
@@ -464,7 +600,13 @@
       },
       "report": {
         "provider": "sierra-page",
-        "sourceUrl": "https://sierraattahoe.com/weather-snow-report/"
+        "sourceUrl": "https://sierraattahoe.com/weather-snow-report/",
+        "hoursUrl": "https://sierraattahoe.com/hours-of-operation/",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "2026/27.{0,1800}Lift Operations Monday-Friday: 9:00 a.m. &#8211; 4:00 p.m. Saturday-Sunday: 8:30 a.m. &#8211; 4:00 p.m.",
+          "label": "Mon\u2013Fri 9:00 AM\u20134:00 PM; weekends/peak dates 8:30 AM\u20134:00 PM. Peak dates: Nov 27\u201328, Dec 19\u2013Jan 3, Jan 16\u201318, Feb 13\u201321; conditions permitting."
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -516,6 +658,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": true
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "epic-ca-heavenly": {
@@ -535,7 +680,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.skiheavenly.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "hoursUrl": "https://www.skiheavenly.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "open for the 2026/27 ski and ride season!.{0,80}7 days a week, 9am - 4pm",
+          "label": "9:00 AM\u20134:00 PM daily \u00b7 skiing/riding; conditions permitting"
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -588,6 +739,9 @@
         "openingKind": "projected",
         "openingTba": false,
         "openingDate": "2026-11-20"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "epic-ca-kirkwood": {
@@ -661,6 +815,9 @@
         "openingKind": "projected",
         "openingTba": false,
         "openingDate": "2026-12-04"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "epic-ca-northstar-california": {
@@ -680,7 +837,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.northstarcalifornia.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "hoursUrl": "https://www.northstarcalifornia.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "WINTER 26-27 LIFTS.{0,100}Big Springs Gondola Open Daily 8:30 a.m. - 4:00 p.m..{0,400}Vista Express Open Daily 9:00 a.m. - 4:00 p.m.",
+          "label": "Big Springs Gondola 8:30 AM\u20134:00 PM; Vista, Arrow, Comstock and Big Easy 9:00 AM\u20134:00 PM. Highlands Gondola village transport 7:45 AM\u20138:00 PM; other lifts opening soon\u2014check official status."
+        }
       },
       "roads": {
         "provider": "caltrans",
@@ -732,6 +895,9 @@
         "openingKind": "projected",
         "openingTba": false,
         "openingDate": "2026-11-20"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-wa-crystal-mountain": {
@@ -751,7 +917,17 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
-        "feedName": "Crystal Mountain"
+        "feedName": "Crystal Mountain",
+        "statusNotice": {
+          "sourceUrl": "https://www.crystalmountainresort.com/media/news/opening-day-2627",
+          "openingDate": "2026-12-04",
+          "timeZone": "America/Los_Angeles",
+          "closureFrom": "2026-11-30T08:00:00Z",
+          "closureUntil": "2026-12-04T08:00:00Z",
+          "confirmPattern": "closed Monday[-\u2013]Thursday as we reassess snow conditions for a potential reopening Friday, December 4",
+          "overrideStatus": true,
+          "note": "Closed November 30\u2013December 3 after the limited opening weekend. Potential reopening December 4; snow and conditions permitting."
+        }
       },
       "cameras": {
         "provider": "embed-list",
@@ -796,14 +972,18 @@
         -121.504
       ],
       "seasonStatus": {
-        "state": "unknown",
-        "checkedAt": "2026-11-21T17:10:00Z",
-        "validUntil": "2026-11-23T17:10:00Z",
-        "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
-        "sourceLabel": "Ikon Pass",
-        "sourceUpdatedDate": "2026-11-20",
+        "state": "temporary-closed",
+        "checkedAt": "2026-12-01T00:47:17.105673+00:00",
+        "validUntil": "2026-12-04T08:00:00Z",
+        "sourceUrl": "https://www.crystalmountainresort.com/media/news/opening-day-2627",
+        "sourceLabel": "Crystal Mountain official update",
         "openingKind": "tentative",
-        "openingTba": true
+        "openingDate": "2026-12-04",
+        "estimatedReopening": true,
+        "note": "Closed Nov 30\u2013Dec 3 after the limited opening weekend. Potential reopening Dec 4; snow and conditions permitting."
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-wa-the-summit-at-snoqualmie": {
@@ -821,8 +1001,21 @@
         "timeZone": "America/Los_Angeles"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report"
+        "provider": "reportpal-json",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+        "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "feedName": "Snoqualmie",
+        "snowLocation": "Summit West",
+        "excludeAreas": [
+          "Alpental"
+        ],
+        "activityUrl": "https://www.summitatsnoqualmie.com/events/jib-zone",
+        "activityNotice": {
+          "from": "2026-11-30T08:00:00Z",
+          "until": "2026-12-03T08:00:00Z",
+          "pattern": "November 30.{0,20}December 2.{0,20}4:00 PM.{0,20}8:00 PM.{0,500}2026-27"
+        },
+        "preopeningNoticePattern": "season pass.{0,30}for the upcoming winter"
       },
       "cameras": {
         "provider": "embed-list",
@@ -875,6 +1068,9 @@
         "sourceUpdatedDate": "2026-11-20",
         "openingKind": "tentative",
         "openingTba": true
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-wa-alpental": {
@@ -892,8 +1088,14 @@
         "timeZone": "America/Los_Angeles"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report"
+        "provider": "reportpal-json",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+        "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "feedName": "Snoqualmie",
+        "snowLocation": "Alpental",
+        "area": "Alpental",
+        "commentName": "Alpental Comment",
+        "preopeningNoticePattern": "getting everything ready for opening day"
       },
       "cameras": {
         "provider": "embed-list",
@@ -942,6 +1144,9 @@
         "checkedAt": "2026-11-21T16:00:00Z",
         "validUntil": "2026-11-23T16:00:00Z",
         "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-or-mt-bachelor": {
@@ -959,8 +1164,13 @@
         "timeZone": "America/Los_Angeles"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/"
+        "provider": "dor-markdown",
+        "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+        "feedUrl": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
+        "liftsFeedUrl": "https://api.mtbachelor.com/api/v1/dor/lift-trail-report?alphabetical=true",
+        "expectedLiftCount": 14,
+        "allowSummerEntries": true,
+        "timeZone": "America/Los_Angeles"
       },
       "cameras": {
         "provider": "embed-list",
@@ -1013,6 +1223,9 @@
         "openingKind": "tentative",
         "openingTba": false,
         "openingDate": "2026-12-04"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "epic-wa-stevens-pass": {
@@ -1032,7 +1245,15 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report",
-        "liftsUrl": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.stevenspass.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://news.vailresorts.com/stevens-pass-winter-2026-27",
+          "openingDate": "2026-12-04",
+          "timeZone": "America/Los_Angeles",
+          "confirmPattern": "Target Opening Day: Friday, December 4, 2026, conditions permitting",
+          "estimated": true,
+          "note": "Resort target: December 4, conditions permitting. Not a confirmed operating day."
+        }
       },
       "cameras": {
         "provider": "embed-list",
@@ -1080,6 +1301,9 @@
         "openingKind": "projected",
         "openingTba": false,
         "openingDate": "2026-12-04"
+      },
+      "availability": {
+        "terrain": "local-map"
       }
     },
     "ikon-ak-alyeska-resort": {
@@ -1116,19 +1340,17 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
-        "state": "preseason",
-        "checkedAt": "2026-11-21T17:10:00Z",
-        "validUntil": "2026-11-23T17:10:00Z",
-        "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
-        "sourceLabel": "Ikon Pass",
-        "sourceUpdatedDate": "2026-11-20",
-        "openingKind": "tentative",
-        "openingTba": false,
-        "openingDate": "2026-11-28"
+        "state": "open",
+        "checkedAt": "2026-12-01T01:39:28.347320+00:00",
+        "validUntil": "2026-12-01T09:00:00Z",
+        "sourceUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+        "sourceLabel": "Alyeska official November30 report; manually verified",
+        "openingKind": "confirmed",
+        "note": "Limited Glacier Bowl Express skiing with Aerial Tram access; no beginner terrain. Manual official-source check expires at local midnight."
       }
     },
     "ikon-id-schweitzer": {
@@ -1170,7 +1392,7 @@
       "availability": {
         "snowReport": "connected",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -1203,7 +1425,17 @@
       "report": {
         "provider": "holding-page",
         "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
-        "area": "bald"
+        "area": "bald",
+        "hoursUrl": "https://www.sunvalley.com/the-mountain/hours-of-operation/",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "91st winter season.{0,350}open 7 days a week from 9am",
+          "label": "9 AM\u20134 PM daily during winter operations; individual lift schedules vary."
+        },
+        "statusNotice": {
+          "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
+          "openPattern": "Open for the 91st Season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1224,7 +1456,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -1257,7 +1489,20 @@
       "report": {
         "provider": "holding-page",
         "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
-        "area": "dollar"
+        "area": "dollar",
+        "statusNotice": {
+          "sourceUrl": "https://www.sunvalley.com/the-mountain/hours-of-operation/",
+          "timeZone": "America/Denver",
+          "season": 2026,
+          "preopeningPattern": "Dollar Mountain will reopen in December",
+          "note": "Planned for December2026; exact day not announced. Bald Mountain status is separate."
+        },
+        "hoursUrl": "https://www.sunvalley.com/the-mountain/hours-of-operation/",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Dollar Mountain will reopen in December.{0,250}9am",
+          "label": "Planned after Dollar opens in December:9 AM\u20134 PM daily. No exact opening day announced."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1278,7 +1523,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       }
     },
@@ -1299,7 +1544,18 @@
       },
       "report": {
         "provider": "alta-page",
-        "sourceUrl": "https://www.alta.com/weather"
+        "sourceUrl": "https://www.alta.com/weather",
+        "liftsUrl": "https://www.alta.com/lift-terrain-status",
+        "hoursUrl": "https://www.alta.com/about",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Lifts Open Daily.{0,60}9:15.{0,20}4:30",
+          "label": "9:15 AM\u20134:30 PM daily \u00b7 individual lifts vary"
+        },
+        "statusNotice": {
+          "sourceUrl": "https://www.alta.com/",
+          "openPattern": "89th Season.{0,250}all five lifts open daily"
+        }
       },
       "cameras": {
         "provider": "link",
@@ -1351,10 +1607,13 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "boyne-print",
+        "provider": "reportpal-json",
         "sourceUrl": "https://www.brightonresort.com/conditions",
-        "feedUrl": "https://printedreports.boyneresorts.com/br",
-        "timeZone": "America/Denver"
+        "feedUrl": "https://www.brightonresort.com/api/reportpal?resortName=br&useReportPal=true",
+        "timeZone": "America/Denver",
+        "feedName": "Brighton",
+        "snowLocation": "Brighton",
+        "hoursUrl": "https://www.brightonresort.com/hours"
       },
       "cameras": {
         "provider": "link",
@@ -1469,7 +1728,18 @@
       "report": {
         "provider": "holding-page",
         "sourceUrl": "https://www.snowbasin.com/the-mountain/mountain-report/",
-        "area": "snowbasin"
+        "area": "snowbasin",
+        "statusNotice": {
+          "sourceUrl": "https://www.snowbasin.com/the-mountain/mountain-report/",
+          "openPattern": "Opening weekend was a blast, and the season is just getting started"
+        },
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.snowbasin.com/about/faqs/",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily during winter"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1530,7 +1800,19 @@
           "Chickadee",
           "Aerial Tram",
           "Little Cloud"
-        ]
+        ],
+        "liftsFeedUrl": "https://api.snowbird.com/api/v1/dor/lift-trail-report?alphabetical=true",
+        "excludeLiftNames": [
+          "Peruvian Tunnel"
+        ],
+        "expectedLiftCount": 14,
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-02T04:43:04.252078+00:00",
+          "sourceUrl": "https://api.snowbird.com/api/v1/dor/lift-trail-report?alphabetical=true",
+          "label": "Published ski schedule \u00b7 Gadzoom 9 AM\u20134 PM; Tram/Little Cloud 9 AM\u20133:45 PM; Wilbere 9 AM\u20134:30 PM; Chickadee 9 AM\u20135 PM"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1584,7 +1866,13 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.solitudemountain.com",
-        "feedName": "Solitude"
+        "feedName": "Solitude",
+        "hoursUrl": "https://www.solitudemountain.com/mountain-and-village/mountain-information/hours-of-operation",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Winter 26/27 WINTER LIFT OPERATIONS.{0,400}Early Season",
+          "label": "Early season: Apex/Moonbeam/Link/Eagle/Sunrise/Powderhorn9 AM\u20134 PM; Summit/Honeycomb9 AM\u20133:30 PM. Earlier8 AM starts are a separate future phase."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1637,7 +1925,14 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.arapahoebasin.com/snow-report/",
-        "feedName": "Arapahoe Basin"
+        "feedName": "Arapahoe Basin",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.arapahoebasin.com/operating-hours-/",
+          "label": "Published ski schedule \u00b7 Mon\u2013Fri 9 AM\u20134 PM; weekends/select holidays 8:30 AM\u20134 PM; some lifts close earlier"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1690,7 +1985,14 @@
       "report": {
         "provider": "aspen-json",
         "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/snow-and-grooming-report",
-        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenMountain"
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=AspenMountain",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/trail-maps",
+          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1852,7 +2154,14 @@
       "report": {
         "provider": "aspen-json",
         "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/snow-and-grooming-report",
-        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Snowmass"
+        "feedUrl": "https://www.aspensnowmass.com/AspenSnowmass/SnowReport/Feed?mountain=Snowmass",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/trail-maps",
+          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1906,7 +2215,9 @@
       "report": {
         "provider": "dor-markdown",
         "sourceUrl": "https://www.coppercolorado.com/the-mountain/conditions-weather/snow-report/",
-        "feedUrl": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/snow-reports"
+        "feedUrl": "https://api.coppercolorado.com/api/v1/dor/agent-friendly/snow-reports",
+        "liftsFeedUrl": "https://api.coppercolorado.com/api/v1/dor/lift-trail-report?alphabetical=true",
+        "expectedLiftCount": 23
       },
       "cameras": {
         "provider": "html-embeds",
@@ -1960,7 +2271,10 @@
       "report": {
         "provider": "dor-markdown",
         "sourceUrl": "https://www.eldora.com/the-mountain/current-conditions/snow-report-weather/",
-        "feedUrl": "https://api.eldora.com/api/v1/dor/agent-friendly/snow-reports"
+        "feedUrl": "https://api.eldora.com/api/v1/dor/agent-friendly/snow-reports",
+        "liftNames": [
+          "Alpenglow"
+        ]
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2078,7 +2392,14 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.winterparkresort.com/the-mountain/mountain-report",
-        "feedName": "Winter Park"
+        "feedName": "Winter Park",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.winterparkresort.com/the-mountain/hours-of-operation",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily through Dec 4; from Dec 5 weekends 8 AM\u20134 PM, weekdays 9 AM\u20134 PM"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2129,11 +2450,12 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "official-status-page",
+        "provider": "reportpal-json",
         "sourceUrl": "https://www.bigskyresort.com/current-conditions",
-        "statusNotice": {
-          "openPattern": "We(?:'re| are) Open for the Season"
-        }
+        "feedUrl": "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
+        "feedName": "Big Sky",
+        "snowLocation": "Big Sky Resort",
+        "excludeScenicOnly": true
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2150,7 +2472,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2181,8 +2503,15 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.jacksonhole.com/mountain-report"
+        "provider": "jackson-json",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+        "feedUrl": "https://jacksonhole-prod.zaneray.com/api/all.json",
+        "hoursUrl": "https://www.jacksonhole.com/mountain-report",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Winter 2026-27 Season: November 27, 2026.{0,30}2027 Aerial Tram 9am - 3:30pm Moose Creek 9am - 2:30pm Apres Vous 9am - 4pm",
+          "label": "Most lifts 9:00 AM\u20134:00 PM; tram until 3:30 PM; Sublette/Thunder 9:15 AM\u20133:40 PM; Moose Creek until 2:30 PM. Apres Vous, Teewinot and Sweetwater open 8:30 AM weekends/holidays; conditions permitting. Granite Ridge Tow 9:00 AM\u20132:00 PM; Marmot 9:15 AM\u20134:00 PM."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2199,7 +2528,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2234,7 +2563,8 @@
         "sourceUrl": "https://www.skitaos.com/weather",
         "statusNotice": {
           "openPattern": "We are open for the Winter 27 season"
-        }
+        },
+        "feedUrl": "https://www.skitaos.com/lifts"
       },
       "cameras": {
         "provider": "link",
@@ -2251,7 +2581,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2282,8 +2612,15 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.skibluemt.com"
+        "provider": "official-status-page",
+        "sourceUrl": "https://www.skibluemt.com/",
+        "statusNotice": {
+          "openingDate": "2026-12-04",
+          "timeZone": "America/New_York",
+          "confirmPattern": "SKIING & RIDING Anticipated opening day: 12/4/26",
+          "estimated": true,
+          "note": "Anticipated skiing/riding opening December4; official snow/lift statistics not connected."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2327,8 +2664,9 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions"
+        "provider": "camelback-page",
+        "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions",
+        "feedUrl": "https://conditions.camelbackresort.com/conditions/snow-report/"
       },
       "cameras": {
         "provider": "link",
@@ -2378,7 +2716,14 @@
         "provider": "boyne-print",
         "sourceUrl": "https://www.boynemountain.com/conditions",
         "feedUrl": "https://printedreports.boyneresorts.com/bm",
-        "timeZone": "America/New_York"
+        "timeZone": "America/New_York",
+        "statusNotice": {
+          "sourceUrl": "https://globalconditionsfeed.azurewebsites.net/bm/printablereports",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "will not be opening for skiing and riding this weekend",
+          "note": "No skiing December5\u20136; next opening update pending."
+        }
       },
       "cameras": {
         "provider": "link",
@@ -2428,7 +2773,15 @@
         "provider": "boyne-print",
         "sourceUrl": "https://www.highlandsharborsprings.com/conditions",
         "feedUrl": "https://printedreports.boyneresorts.com/th",
-        "timeZone": "America/New_York"
+        "timeZone": "America/New_York",
+        "statusNotice": {
+          "sourceUrl": "https://www.highlandsharborsprings.com/weekly-happenings",
+          "timeZone": "America/New_York",
+          "openingDate": "2026-12-11",
+          "confirmPattern": "slopes targeting a December 11 opening",
+          "estimated": true,
+          "note": "Slopes target December11; lodging December10 is separate. Conditions permitting."
+        }
       },
       "cameras": {
         "provider": "link",
@@ -2445,7 +2798,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2476,7 +2829,7 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
+        "provider": "midwest-page",
         "sourceUrl": "https://www.snowriver.com/mountain-info/mountain-report"
       },
       "cameras": {
@@ -2525,8 +2878,16 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report"
+        "provider": "midwest-page",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+        "snowUrl": "https://www.skigranitepeak.com/mountain-info/snow-weather",
+        "timeZone": "America/Chicago",
+        "hoursUrl": "https://www.skigranitepeak.com/mountain-info/hours-of-operation",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "2026/27 Winter Hours of Operation[\\s\\S]*?Nov 28-29.*?Dec 4-6[\\s\\S]*?10:00am-4:00pm",
+          "label": "Early season Nov 28\u201329 & Dec 4\u20136 (tentative): 10 AM\u20134 PM. Regular hours start Dec 11 and vary by day; see official schedule."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2622,8 +2983,21 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://picomountain.com/mountain-report/"
+        "provider": "pico-page",
+        "sourceUrl": "https://picomountain.com/mountain-report/",
+        "statusNotice": {
+          "sourceUrl": "https://picomountain.com/hours",
+          "timeZone": "America/New_York",
+          "openingDate": "2026-12-11",
+          "confirmPattern": "2026/27 Operating Schedule Scheduled opening day: December 11, 2026",
+          "estimated": true
+        },
+        "hoursUrl": "https://picomountain.com/hours",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "2026/27 Operating Schedule Scheduled opening day: December 11, 2026",
+          "label": "Planned from Dec11: Mon/Thu/Fri9 AM\u20134 PM; weekends/peak days8:30 AM\u20134 PM. Tue/Wed closed except listed holidays; check peak-date calendar."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2722,7 +3096,14 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.sugarbush.com",
-        "feedName": "Sugarbush"
+        "feedName": "Sugarbush",
+        "statusNotice": {
+          "sourceUrl": "https://blog.sugarbush.com/mountain/state-of-the-mountain-11-27-26/",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "we continue to postpone our Opening Day",
+          "note": "Official November27 update postpones opening; no replacement date announced."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2739,7 +3120,7 @@
       "availability": {
         "snowReport": "connected",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2789,7 +3170,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2819,8 +3200,12 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report"
+        "provider": "midwest-page",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+        "timeZone": "America/Chicago",
+        "surfaceLiftName": "Flapjack Conveyor",
+        "snowUrl": "https://www.lutsen.com/mountain-info/snow-weather",
+        "ignoreZeroBase": true
       },
       "cameras": {
         "provider": "html-embeds",
@@ -2891,14 +3276,14 @@
         "roadConditions": "official-link"
       },
       "seasonStatus": {
-        "state": "unknown",
-        "checkedAt": "2026-11-21T17:10:00Z",
-        "validUntil": "2026-11-23T17:10:00Z",
-        "sourceUrl": "https://www.ikonpass.com/en/opening-closing-dates/",
-        "sourceLabel": "Ikon Pass",
-        "sourceUpdatedDate": "2026-11-20",
+        "state": "preseason",
+        "openingDate": "2026-12-04",
         "openingKind": "tentative",
-        "openingTba": true
+        "checkedAt": "2026-12-01T02:01:47.859936+00:00",
+        "validUntil": "2026-12-04T05:00:00Z",
+        "sourceUrl": "https://www.snowshoemtn.com/discover-snowshoe/~/link.aspx?_id=31C463DFD5A4441499774E761C1B8AC3&_z=z",
+        "sourceLabel": "Official Nov30\u2013Dec6 weekly update; web verified",
+        "note": "Target December4, weather dependent. Celebration8:30\u201310 AM is not a full-day lift schedule."
       }
     },
     "ikon-me-sugarloaf": {
@@ -2937,7 +3322,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -2988,7 +3373,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3021,7 +3406,14 @@
       "report": {
         "provider": "mtnpowder",
         "sourceUrl": "https://www.bluemountain.ca/mountain/mountain-report",
-        "feedName": "Blue"
+        "feedName": "Blue",
+        "statusNotice": {
+          "sourceUrl": "https://www.bluemountain.ca/~/link.aspx?_id=ECF1B28331F946AEA9DEAF56126405A9&_z=z",
+          "timeZone": "America/Toronto",
+          "openingDate": "2026-12-10",
+          "confirmPattern": "Opening Day for the 2026/27 Season is Thursday, December 10",
+          "estimated": true
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3038,7 +3430,7 @@
       "availability": {
         "snowReport": "connected",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3070,8 +3462,11 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.cypressmountain.com/mountain-report"
+        "provider": "reportpal-json",
+        "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+        "feedUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+        "feedName": "Cypress Mountain",
+        "snowLocation": "Cypress Base"
       },
       "cameras": {
         "provider": "link",
@@ -3088,7 +3483,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "official-site",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3137,7 +3532,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3169,8 +3564,26 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.redresort.com/report?snowreport"
+        "provider": "red-json",
+        "sourceUrl": "https://www.redresort.com/report?snowreport",
+        "feedUrl": "https://api.redresort.com/report/full",
+        "excludeLiftNames": [
+          "Mt. Kirkup Cat"
+        ],
+        "statusNotice": {
+          "sourceUrl": "https://www.redresort.com/opening-day-2026/",
+          "openingDate": "2026-12-12",
+          "timeZone": "America/Vancouver",
+          "confirmPattern": "Opening Day is tentatively scheduled for December 12, 2026",
+          "estimated": true,
+          "note": "Resort target December12; snow conditions and operational readiness permitting."
+        },
+        "hoursUrl": "https://www.redresort.com/hours/",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Opening Day.{0,40}Dec. 12, 2026.{0,800}Monday\u2014Sunday: 9:30am.{0,8}3:30pm",
+          "label": "Planned from Dec 12: most lifts 9:30 AM\u20133:30 PM; Paradise 10:00 AM\u20133:30 PM. Night skiing is separate; opening and lift availability conditional."
+        }
       },
       "cameras": {
         "provider": "link",
@@ -3275,8 +3688,10 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/"
+        "provider": "silverstar-json",
+        "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+        "feedUrl": "https://api.skisilverstar.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+        "liftsUrl": "https://api.skisilverstar.com/api/v1/dor/lift-trail-report?alphabetical=true"
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3327,7 +3742,15 @@
       "report": {
         "provider": "sunpeaks-page",
         "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
-        "reportYear": 2026
+        "reportYear": 2026,
+        "liftsUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/lifts-trail-status",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation",
+          "label": "Published ski schedule \u00b7 Lift-specific: Sunburst 9:30 AM\u20134 PM; Sundance 9 AM\u20134:15 PM; West Bowl 10 AM\u20133:45 PM"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3372,8 +3795,22 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.lemassif.com/fr"
+        "provider": "massif-page",
+        "sourceUrl": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+        "statusNotice": {
+          "sourceUrl": "https://www.lemassif.com/en/activities-events/events-calendar/launch-of-the-2026-27-winter-season",
+          "openingDate": "2026-12-05",
+          "timeZone": "America/Toronto",
+          "confirmPattern": "Launch of the 2026-27 Winter Season.{0,80}December 5, 2026",
+          "estimated": true,
+          "note": "Resort-announced season launch December5; conditions permitting."
+        },
+        "hoursUrl": "https://www.lemassif.com/en/the-mountain/winter/hours-of-operation",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Season schedule 2026-27.{0,80}December 5, 2026 to January 7, 2027.{0,20}8:30 a.m. to 3:15 p.m.",
+          "label": "Planned: Dec 5\u2013Jan 7, 8:30 AM\u20133:15 PM; Jan 8\u201328, 8:30 AM\u20133:30 PM; Jan 29\u2013Apr 11, 8:30 AM\u20134:00 PM. Check individual gondola/service exceptions."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3390,7 +3827,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3476,7 +3913,13 @@
         "provider": "skibig3-xml",
         "sourceUrl": "https://www.skibanff.com/the-mountain/mountain-report/current-conditions",
         "feedUrl": "https://xml.skibanff.com/",
-        "feedName": "Banff Sunshine"
+        "feedName": "Banff Sunshine",
+        "hoursUrl": "https://www.skibanff.com/the-mountain/mountain-report/hours-of-operation",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "2026/27 season.{0,500}Chair and Conveyor Lifts",
+          "label": "Chair/conveyor lifts9:30 AM\u20134:30 PM daily; Jackrabbit until5 PM. Access gondola8:30 AM\u20136 PM Sat\u2013Thu, until10:30 PM Friday."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3542,7 +3985,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -3573,8 +4016,14 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://banffnorquay.com/"
+        "provider": "norquay-page",
+        "sourceUrl": "https://banffnorquay.com/conditions/",
+        "hoursUrl": "https://banffnorquay.com/hours-of-operation/",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Winter Daytime Until April 18.{0,20}2027 Lifts Opens Closes Cascade 9:30 4:30 Spirit 9:30 4:30",
+          "label": "9:30 AM\u20134:30 PM \u00b7 daytime chairlifts and Sundance Carpet; Rundle Carpet 10:30 AM\u20134:30 PM when operating. Night skiing is a separate schedule."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3623,7 +4072,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.vail.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.vail.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM daily"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3677,7 +4133,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.beavercreek.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.beavercreek.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3731,7 +4194,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.breckenridge.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.breckenridge.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM chairlifts; high alpine times vary"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3785,7 +4255,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.keystoneresort.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "hoursUrl": "https://www.keystoneresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Winter 2026-27.{0,800}River Run Gondola: 9:00 am - 4:00 pm",
+          "label": "River Run Gondola, Summit Express, Peru Express and Montezuma9 AM\u20134 PM; other lifts vary with conditions and patrol work."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3839,7 +4315,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.skicb.com/the-mountain/mountain-conditions/weather-report",
-        "liftsUrl": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.skicb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.skicb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3944,7 +4427,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/weather-report.aspx",
-        "liftsUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.parkcitymountain.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily ski lifts"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -3998,7 +4488,9 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.stowe.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "winterNarrative": true,
+        "timeZone": "America/New_York"
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4048,7 +4540,9 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "winterNarrative": true,
+        "timeZone": "America/New_York"
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4098,7 +4592,9 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/weather-report.aspx",
-        "liftsUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.mountsnow.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "winterNarrative": true,
+        "timeZone": "America/New_York"
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4148,7 +4644,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.attitash.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.attitash.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.attitash.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.attitash.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "NOT YET OPEN FOR THE 26/27 SEASON"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4198,7 +4700,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.crotchedmtn.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.crotchedmtn.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "Not Yet Open For The 26/27 Season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4248,7 +4756,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.skiwildcat.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.skiwildcat.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "not yet open for the 2026/2027 winter season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4298,7 +4812,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.mountsunapee.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.mountsunapee.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "Not Yet Open for the 26/27 Season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4398,7 +4918,15 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.aftonalps.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "hoursUrl": "https://www.aftonalps.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "2026/27 season hours.{0,700}11/30 - 12/4: 3pm-8pm",
+          "label": "3:00 PM\u20138:00 PM \u00b7 opening week Nov 30\u2013Dec 4",
+          "validFrom": "2026-11-30T06:00:00Z",
+          "validUntil": "2026-12-05T06:00:00Z"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4448,7 +4976,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.mtbrighton.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.mtbrighton.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "season": 2026,
+          "preopeningPattern": "Stay tuned for an opening announcement",
+          "note": "Opening announcement pending; ski lift hours not yet confirmed."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4498,7 +5032,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.skimadriver.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.skimadriver.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "Stay tuned for our opening annoucement 26/27"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4548,7 +5088,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.alpinevalleyohio.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.alpinevalleyohio.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "Stay tuned for our opening announcement WINTER 26/27"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4596,9 +5142,14 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+        "provider": "official-status-page",
+        "sourceUrl": "https://www.bmbw.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "statusNotice": {
+          "season": 2026,
+          "preopeningPattern": "STAY TUNED FOR OUR OPENING ANNOUNCEMENT Winter 26/27",
+          "note": "Winter2026/27 opening announcement and individual mountain hours pending."
+        },
+        "coverageNote": "Shared current-season opening notice applies to both mountains; empty individual lift inventories are not treated as zero."
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4646,9 +5197,14 @@
         "coordinateNote": "Approximate resort base area; weather grid may represent a nearby elevation."
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "coverageNote": "Official report groups sister mountains; individual mountain totals are not connected."
+        "provider": "official-status-page",
+        "sourceUrl": "https://www.bmbw.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "statusNotice": {
+          "season": 2026,
+          "preopeningPattern": "STAY TUNED FOR OUR OPENING ANNOUNCEMENT Winter 26/27",
+          "note": "Winter2026/27 opening announcement and individual mountain hours pending."
+        },
+        "coverageNote": "Shared current-season opening notice applies to both mountains; empty individual lift inventories are not treated as zero."
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4698,7 +5254,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.wilmotmountain.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.wilmotmountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/Chicago",
+          "season": 2026,
+          "preopeningPattern": "2026/27 season hours are coming soon"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4748,7 +5310,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.skisnowcreek.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.skisnowcreek.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/Chicago",
+          "season": 2026,
+          "preopeningPattern": "not yet opened for the 26/27 season"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4848,7 +5416,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.paolipeaks.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.paolipeaks.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "timeZone": "America/New_York",
+          "season": 2026,
+          "preopeningPattern": "STAY TUNED FOR OPENING ANNOUNCEMENT 26/27"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -4987,7 +5561,20 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.libertymountainresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "season": 2026,
+          "preopeningPattern": "the Season is right around the corner!.{0,6000}Ticket Office 2026-27 Season Hours",
+          "note": "Upcoming winter schedule published; opening date remains pending."
+        },
+        "hoursUrl": "https://www.libertymountainresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+        "hoursSchedule": {
+          "season": 2026,
+          "pattern": "Upcoming Winter Hours of Operations:.{0,80}Monday - Wednesday: 9AM - 8PM Thursday: 9AM - 9PM Friday: 9AM - 10PM Saturday: 8AM - 10PM Sunday: 8AM - 8PM.{0,6000}Ticket Office 2026-27",
+          "label": "Planned winter skiing: Mon\u2013Wed 9 AM\u20138 PM; Thu 9 AM\u20139 PM; Fri 9 AM\u201310 PM; Sat 8 AM\u201310 PM; Sun 8 AM\u20138 PM. Holiday exceptions; opening pending.",
+          "validUntil": "2027-04-01T04:00:00Z"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -5037,7 +5624,13 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx"
+        "liftsUrl": "https://www.hiddenvalleyresort.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "statusNotice": {
+          "sourceUrl": "https://www.hiddenvalleyresort.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "season": 2026,
+          "preopeningPattern": "Winter\\s*26/27 hours of operation are coming soon",
+          "note": "Winter 2026/27 operating announcement and hours pending."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -5288,7 +5881,14 @@
       "report": {
         "provider": "vail-page",
         "sourceUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
-        "liftsUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx"
+        "liftsUrl": "https://www.whistlerblackcomb.com/the-mountain/mountain-conditions/terrain-and-lift-status.aspx",
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
+          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM base lifts through Jan 15; individual lift times vary"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -5358,7 +5958,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -5407,7 +6007,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -5488,7 +6088,14 @@
         "sourceUrl": "https://skinakiska.com/conditions/snow-report/",
         "feedUrl": "https://skinakiska.com/wp-content/themes/kallyas-child/reportData/snowReport.json",
         "feedName": "Nakiska Ski Area",
-        "liftsTotal": 6
+        "liftsTotal": 6,
+        "reviewedHours": {
+          "season": 2026,
+          "checkedAt": "2026-12-01T04:43:04.252078+00:00",
+          "validUntil": "2026-12-08T04:43:04.252087+00:00",
+          "sourceUrl": "https://skinakiska.com/contact-us/",
+          "label": "Published ski schedule \u00b7 9:30 AM\u20134:30 PM through Feb 7; individual lifts vary"
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -5505,7 +6112,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -5537,8 +6144,15 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/"
+        "provider": "quebec-refresh",
+        "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+        "feedUrl": "https://mont-sainte-anne.com/refresh/refresh.php?lang=en",
+        "statusNotice": {
+          "sourceUrl": "https://mont-sainte-anne.com/mise-a-jour-travaux-a-la-montagne/",
+          "season": 2026,
+          "preopeningPattern": "acc\u00e8s \u00e0 la montagne demeure strictement interdit jusqu.{0,100}ouverture officielle.{0,100}2026-2027",
+          "note": "Mountain access prohibited until the official 2026/27 winter opening; date pending."
+        }
       },
       "cameras": {
         "provider": "html-embeds",
@@ -5555,7 +6169,7 @@
       "availability": {
         "snowReport": "official-link",
         "cameras": "discoverable",
-        "terrain": "not-connected",
+        "terrain": "official-map",
         "roadConditions": "official-link"
       },
       "seasonStatus": {
@@ -5582,8 +6196,9 @@
         "sourceUrl": "https://weather.gc.ca/"
       },
       "report": {
-        "provider": "link",
-        "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/"
+        "provider": "quebec-refresh",
+        "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+        "feedUrl": "https://ski-stoneham.com/refresh/refresh.php?lang=en"
       },
       "cameras": {
         "provider": "html-embeds",

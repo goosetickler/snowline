@@ -26,7 +26,7 @@
   },
   "mappedResorts": 37,
   "cameraLinks": 89,
-  "officialTrailMapLinks": 86,
+  "officialTrailMapLinks": 101,
   "note": "Configured adapters may have missing, stale or blocked upstream reports. API registration-required roads use official links until credentials are supplied.",
   "statusAudit": {
     "checkedAt": "2026-11-21T17:10:00Z",

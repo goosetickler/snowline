@@ -1,0 +1,984 @@
+{
+  "auditedAt": "2026-11-29T06:17:43.258Z",
+  "scope": "The 22 previously link-only reports",
+  "summary": {
+    "reviewed": 22,
+    "connected": 16,
+    "stillLinkOnly": 6,
+    "acceptedLiftCountsInCapture": 2
+  },
+  "method": "Official report pages, their embedded feeds and first-party application requests were inspected. Captures replayed through production report handlers with an empty daily cache. Connection does not imply a current lift count. No road, map, or terrain audit in this pass.",
+  "resorts": [
+    {
+      "id": "ikon-wa-the-summit-at-snoqualmie",
+      "name": "The Summit at Snoqualmie",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "size": 65596,
+        "checkedAt": "2026-11-29T06:17:42.443188+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-27T19:15:38.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 19,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "collectorUrls": [
+        "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true"
+      ],
+      "previousOfficialReportUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-wa-alpental",
+      "name": "Alpental",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "size": 65596,
+        "checkedAt": "2026-11-29T06:17:42.443188+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-27T19:15:38.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+      "collectorUrls": [
+        "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true"
+      ],
+      "previousOfficialReportUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-or-mt-bachelor",
+      "name": "Mt. Bachelor",
+      "state": "OR",
+      "country": "United States",
+      "provider": "dor-markdown",
+      "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+      "feedUrl": "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports",
+      "capture": {
+        "size": 1816,
+        "checkedAt": "2026-11-29T06:17:42.443056+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-28T14:00:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+      "collectorUrls": [
+        "https://api.mtbachelor.com/api/v1/dor/agent-friendly/snow-reports"
+      ],
+      "previousOfficialReportUrl": "https://www.mtbachelor.com/the-mountain/mountain-report/",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-ak-alyeska-resort",
+      "name": "Alyeska Resort",
+      "state": "AK",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+      "feedUrl": null,
+      "capture": {
+        "error": "HTTP Error 307: Temporary Redirect",
+        "checkedAt": "2026-11-29T05:54:52.752091+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 28 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Official source request failed"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Official report requests returned HTTP 307; no usable report body was captured.",
+      "officialReportUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.alyeskaresort.com/mountain-report-winter/",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.alyeskaresort.com/mountain-report-winter/",
+          "result": "HTTP 307; no usable report body captured"
+        }
+      ]
+    },
+    {
+      "id": "ikon-wy-jackson-hole-mountain-resort",
+      "name": "Jackson Hole Mountain Resort",
+      "state": "WY",
+      "country": "United States",
+      "provider": "jackson-json",
+      "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+      "feedUrl": "https://jacksonhole-prod.zaneray.com/api/all.json",
+      "capture": {
+        "size": 79756,
+        "checkedAt": "2026-11-29T06:17:42.443217+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-28T14:18:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jacksonhole.com/mountain-report",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 27 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.jacksonhole.com/mountain-report",
+      "collectorUrls": [
+        "https://jacksonhole-prod.zaneray.com/api/all.json"
+      ],
+      "previousOfficialReportUrl": "https://www.jacksonhole.com/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-pa-blue-mountain-resort",
+      "name": "Blue Mountain Resort",
+      "state": "PA",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.skibluemt.com",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skibluemt.com",
+        "bytes": 109695,
+        "checkedAt": "2026-11-29T05:55:32.831999+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skibluemt.com",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Official conditions/report paths returned HTTP 403. No dated automated source verified.",
+      "officialReportUrl": "https://www.skibluemt.com",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.skibluemt.com",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.skibluemt.com/mountain-report/",
+          "result": "HTTP 403"
+        },
+        {
+          "url": "https://www.skibluemt.com/conditions/",
+          "result": "HTTP 403"
+        }
+      ]
+    },
+    {
+      "id": "ikon-pa-camelback-resort",
+      "name": "Camelback Resort",
+      "state": "PA",
+      "country": "United States",
+      "provider": "camelback-page",
+      "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions",
+      "feedUrl": "https://conditions.camelbackresort.com/conditions/snow-report/",
+      "capture": {
+        "size": 29812,
+        "checkedAt": "2026-11-29T06:17:42.443183+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-05T15:15:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.camelbackresort.com/snow-report-conditions",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.camelbackresort.com/snow-report-conditions",
+      "collectorUrls": [
+        "https://conditions.camelbackresort.com/conditions/snow-report/"
+      ],
+      "previousOfficialReportUrl": "https://www.camelbackresort.com/snow-report-conditions",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-mi-snowriver-mountain-resort",
+      "name": "Snowriver Mountain Resort",
+      "state": "MI",
+      "country": "United States",
+      "provider": "midwest-page",
+      "sourceUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+        "bytes": 144361,
+        "checkedAt": "2026-11-29T05:55:44.259648+00:00"
+      },
+      "updatedAt": "2026-11-29T06:17:42.814Z",
+      "liftsOpen": null,
+      "liftsTotal": 10,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "preseason",
+        "label": "Preseason \u00b7 Dec 5",
+        "sourceUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-29T06:17:42.814Z",
+        "note": "Resort-announced opening; conditions permitting."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+      "collectorUrls": [
+        "https://www.snowriver.com/mountain-info/mountain-report"
+      ],
+      "previousOfficialReportUrl": "https://www.snowriver.com/mountain-info/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-wi-granite-peak-resort",
+      "name": "Granite Peak Resort",
+      "state": "WI",
+      "country": "United States",
+      "provider": "midwest-page",
+      "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+        "bytes": 135251,
+        "checkedAt": "2026-11-29T05:55:34.760962+00:00"
+      },
+      "updatedAt": "2026-11-29T06:17:42.818Z",
+      "liftsOpen": 2,
+      "liftsTotal": 7,
+      "liftsUpdatedAt": "2026-11-29T06:17:42.818Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-29T06:17:42.818Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "operatingHours": {
+        "label": "10:00 AM\u20134:00 PM",
+        "checkedAt": "2026-11-29T06:17:42.818Z",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report"
+      },
+      "error": null,
+      "gaps": [],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+      "collectorUrls": [
+        "https://www.skigranitepeak.com/mountain-info/mountain-report"
+      ],
+      "previousOfficialReportUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-vt-pico-mountain",
+      "name": "Pico Mountain",
+      "state": "VT",
+      "country": "United States",
+      "provider": "pico-page",
+      "sourceUrl": "https://picomountain.com/mountain-report/",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://picomountain.com/mountain-report",
+        "bytes": 98280,
+        "checkedAt": "2026-11-29T05:54:39.791678+00:00"
+      },
+      "updatedAt": "2026-11-15T15:44:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 7,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://picomountain.com/mountain-report/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 11 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://picomountain.com/mountain-report/",
+      "collectorUrls": [
+        "https://picomountain.com/mountain-report/"
+      ],
+      "previousOfficialReportUrl": "https://picomountain.com/mountain-report/",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-mn-lutsen-mountains",
+      "name": "Lutsen Mountains",
+      "state": "MN",
+      "country": "United States",
+      "provider": "midwest-page",
+      "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+        "bytes": 149650,
+        "checkedAt": "2026-11-29T05:55:20.072941+00:00"
+      },
+      "updatedAt": "2026-11-29T06:17:42.852Z",
+      "liftsOpen": null,
+      "liftsTotal": 9,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-29T06:17:42.852Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "operatingHours": {
+        "label": "9:00 AM\u20134:00 PM",
+        "checkedAt": "2026-11-29T06:17:42.852Z",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report"
+      },
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+      "collectorUrls": [
+        "https://www.lutsen.com/mountain-info/mountain-report"
+      ],
+      "previousOfficialReportUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-bc-cypress-mountain",
+      "name": "Cypress Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+      "feedUrl": "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true",
+      "capture": {
+        "size": 43052,
+        "checkedAt": "2026-11-29T06:17:42.443189+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-19T23:04:32.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.cypressmountain.com/mountain-report",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.cypressmountain.com/mountain-report",
+      "collectorUrls": [
+        "https://www.cypressmountain.com/api/reportpal?resortName=cy&useReportPal=true"
+      ],
+      "previousOfficialReportUrl": "https://www.cypressmountain.com/mountain-report",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-bc-red-mountain",
+      "name": "RED Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "red-json",
+      "sourceUrl": "https://www.redresort.com/report?snowreport",
+      "feedUrl": "https://api.redresort.com/report/full",
+      "capture": {
+        "size": 4275,
+        "checkedAt": "2026-11-29T06:17:42.443026+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-23T05:11:31.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 9,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.redresort.com/report?snowreport",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.redresort.com/report?snowreport",
+      "collectorUrls": [
+        "https://api.redresort.com/report/full"
+      ],
+      "previousOfficialReportUrl": "https://www.redresort.com/report?snowreport",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-bc-silverstar-mountain",
+      "name": "SilverStar Mountain",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "silverstar-json",
+      "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+      "feedUrl": "https://api.skisilverstar.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+      "capture": {
+        "size": 10510,
+        "checkedAt": "2026-11-29T06:17:42.443187+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-28T12:30:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 8,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+        "checkedAt": null,
+        "note": "Last announced opening: Nov 27 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+      "collectorUrls": [
+        "https://api.skisilverstar.com/api/v1/dor/drupal/snow-reports?sort=date&direction=desc",
+        "https://api.skisilverstar.com/api/v1/dor/lift-trail-report?alphabetical=true"
+      ],
+      "previousOfficialReportUrl": "https://www.skisilverstar.com/the-mountain/weather-conditions/snow-report-forecast/",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-qc-le-massif-de-charlevoix",
+      "name": "Le Massif de Charlevoix",
+      "state": "QC",
+      "country": "Canada",
+      "provider": "massif-page",
+      "sourceUrl": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+      "feedUrl": null,
+      "capture": {
+        "size": 136255,
+        "checkedAt": "2026-11-29T06:17:42.443265+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-29T06:17:42.900Z",
+      "liftsOpen": null,
+      "liftsTotal": 8,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 5 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage",
+      "collectorUrls": [
+        "https://www.lemassif.com/fr/montagne/hiver/remontees-pistes-et-damage"
+      ],
+      "previousOfficialReportUrl": "https://www.lemassif.com/fr",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "ikon-ab-mt-norquay",
+      "name": "Mt. Norquay",
+      "state": "AB",
+      "country": "Canada",
+      "provider": "norquay-page",
+      "sourceUrl": "https://banffnorquay.com/conditions/",
+      "feedUrl": null,
+      "capture": {
+        "size": 749897,
+        "checkedAt": "2026-11-29T06:17:42.443066+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-29T06:17:42.943Z",
+      "liftsOpen": 2,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": "2026-11-29T06:17:42.943Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://banffnorquay.com/conditions/",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://banffnorquay.com/conditions/",
+      "collectorUrls": [
+        "https://banffnorquay.com/conditions/"
+      ],
+      "previousOfficialReportUrl": "https://banffnorquay.com/",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "epic-oh-boston-mills",
+      "name": "Boston Mills",
+      "state": "OH",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 372197,
+        "checkedAt": "2026-11-29T05:55:02.506446+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 18 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Shared Boston Mills/Brandywine snow report; lift-page request returned a blocked HTML response. Separate mountain lift inventories not verified.",
+      "officialReportUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.bmbw.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+          "result": "HTTP 200 with blocked HTML body; mountain-specific lift data unavailable"
+        }
+      ]
+    },
+    {
+      "id": "epic-oh-brandywine",
+      "name": "Brandywine",
+      "state": "OH",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 372197,
+        "checkedAt": "2026-11-29T05:55:02.506446+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 26 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Shared Boston Mills/Brandywine snow report; lift-page request returned a blocked HTML response. Separate mountain lift inventories not verified.",
+      "officialReportUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.bmbw.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.bmbw.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+          "result": "HTTP 200 with blocked HTML body; mountain-specific lift data unavailable"
+        }
+      ]
+    },
+    {
+      "id": "epic-pa-jack-frost",
+      "name": "Jack Frost",
+      "state": "PA",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 349249,
+        "checkedAt": "2026-11-29T05:55:14.786370+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Shared Jack Frost/Big Boulder snow report; lift-page request returned a blocked HTML response. Separate mountain lift inventories not verified.",
+      "officialReportUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.jfbb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+          "result": "HTTP 200 with blocked HTML body; mountain-specific lift data unavailable"
+        }
+      ]
+    },
+    {
+      "id": "epic-pa-big-boulder",
+      "name": "Big Boulder",
+      "state": "PA",
+      "country": "United States",
+      "provider": "link",
+      "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 349249,
+        "checkedAt": "2026-11-29T05:55:14.786370+00:00"
+      },
+      "updatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 12 (tentative)."
+      },
+      "operatingHours": null,
+      "error": "Live report not connected",
+      "gaps": [
+        "No connected lift collector",
+        "Operating status unconfirmed",
+        "No verified lift operating hours"
+      ],
+      "collectorOutcome": "blocked",
+      "remainingWork": "Shared Jack Frost/Big Boulder snow report; lift-page request returned a blocked HTML response. Separate mountain lift inventories not verified.",
+      "officialReportUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "collectorUrls": [],
+      "previousOfficialReportUrl": "https://www.jfbb.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "linkStatus": "Blocked; official link retained",
+      "blockedChecks": [
+        {
+          "url": "https://www.jfbb.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+          "result": "HTTP 200 with blocked HTML body; mountain-specific lift data unavailable"
+        }
+      ]
+    },
+    {
+      "id": "epic-qc-mont-sainte-anne",
+      "name": "Mont-Sainte-Anne",
+      "state": "QC",
+      "country": "Canada",
+      "provider": "quebec-refresh",
+      "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+      "feedUrl": "https://mont-sainte-anne.com/refresh/refresh.php?lang=en",
+      "capture": {
+        "size": 137827,
+        "checkedAt": "2026-11-29T06:17:42.443179+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-11-11T14:38:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 9,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+        "checkedAt": null,
+        "note": "Check the official resort report."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+      "collectorUrls": [
+        "https://mont-sainte-anne.com/refresh/refresh.php?lang=en"
+      ],
+      "previousOfficialReportUrl": "https://mont-sainte-anne.com/en/alpine-skiing-snow-conditions/",
+      "linkStatus": "Connected and replay-verified"
+    },
+    {
+      "id": "epic-qc-stoneham",
+      "name": "Stoneham",
+      "state": "QC",
+      "country": "Canada",
+      "provider": "quebec-refresh",
+      "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+      "feedUrl": "https://ski-stoneham.com/refresh/refresh.php?lang=en",
+      "capture": {
+        "size": 127429,
+        "checkedAt": "2026-11-29T06:17:42.443181+00:00",
+        "status": 200
+      },
+      "updatedAt": "2026-04-07T10:51:00.000Z",
+      "liftsOpen": null,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "unknown",
+        "label": "Status unconfirmed",
+        "sourceUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+        "checkedAt": null,
+        "note": "Last announced opening: Dec 4 (tentative)."
+      },
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "Operating status unconfirmed",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "collectorOutcome": "connected",
+      "remainingWork": "Collector connected; lift count availability still depends on fresh official evidence. Unknown/stale values remain blank.",
+      "officialReportUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+      "collectorUrls": [
+        "https://ski-stoneham.com/refresh/refresh.php?lang=en"
+      ],
+      "previousOfficialReportUrl": "https://ski-stoneham.com/en/skiing-riding/snow-report/snow-conditions/",
+      "linkStatus": "Connected and replay-verified"
+    }
+  ],
+  "documentationUpdatedAt": "2026-11-29T06:23:13.065393+00:00"
+}

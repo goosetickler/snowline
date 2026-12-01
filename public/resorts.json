@@ -27,7 +27,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.alyeskaresort.com/wp-content/uploads/2023/05/2020resort_trailmap.jpeg",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-ca-bear-mountain",
@@ -512,7 +514,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.sunvalley.com/the-mountain/maps-guides",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-ut-alta-ski-area",
@@ -1617,7 +1621,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.highlandsharborsprings.com/our-terrain",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-mi-snowriver-mountain-resort",
@@ -1762,7 +1768,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.sugarbush.com/mountain/terrain-and-maps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-nh-loon-mountain",
@@ -1784,7 +1792,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.loonmtn.com/mountain-maps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-mn-lutsen-mountains",
@@ -1853,7 +1863,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.sugarloaf.com/mountain-info#mountainmaps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-me-sunday-river",
@@ -1875,7 +1887,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.sundayriver.com/resort-maps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-on-blue-mountain",
@@ -1898,7 +1912,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.bluemountain.ca/about-us/maps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-bc-cypress-mountain",
@@ -1920,7 +1936,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.cypressmountain.com/trail-maps-and-stats",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-bc-panorama",
@@ -1943,7 +1961,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.panoramaresort.com/public/while-you-are-here/map",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-bc-red-mountain",
@@ -2063,7 +2083,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://www.lemassif.com/en/winter-trail-maps",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "ikon-qc-tremblant",
@@ -2930,6 +2952,30 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
+      },
+      "officialTerrain": {
+        "provider": "Vail Resorts official press kit",
+        "sourceUrl": "https://news.vailresorts.com/Hunter-Mountain-Winter-Tip-Sheet-2026?submitted=1",
+        "checkedAt": "2026-11-30",
+        "note": "Resort-published terrain totals; not live operating status. Three terrain parks, three glade areas and 100% snowmaking coverage.",
+        "stats": [
+          {
+            "value": "320",
+            "label": "Skiable acres"
+          },
+          {
+            "value": "1,600 ft",
+            "label": "Vertical rise"
+          },
+          {
+            "value": "67",
+            "label": "Named trails"
+          },
+          {
+            "value": "12",
+            "label": "Lifts"
+          }
+        ]
       }
     },
     {
@@ -3428,7 +3474,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://skifernie.com/discover-fernie/resort-map/",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "epic-bc-kicking-horse-mountain-resort",
@@ -3451,7 +3499,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://kickinghorseresort.com/discover-kickinghorse/resort-map/",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "epic-bc-kimberley-alpine-resort",
@@ -3499,7 +3549,9 @@
         "status": "unavailable",
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
-      }
+      },
+      "trailMap": "https://skinakiska.com/wp-content/uploads/2026/11/Nakiska-Trail-Map-2026-1.png",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "epic-qc-mont-sainte-anne",
@@ -3522,7 +3574,9 @@
         "reason": "Trail geometry has not been downloaded and verified for this resort.",
         "operatingStatus": false
       },
-      "cam": "https://mont-sainte-anne.com/en/alpine-skiing-webcams/"
+      "cam": "https://mont-sainte-anne.com/en/alpine-skiing-webcams/",
+      "trailMap": "https://mont-sainte-anne.com/cartes-des-pistes-ski-alpin/",
+      "trailMapVerified": "2026-11-30"
     },
     {
       "id": "epic-qc-stoneham",

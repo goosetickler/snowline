@@ -608,21 +608,25 @@
       "id": "ikon-wy-jackson-hole-mountain-resort",
       "name": "Jackson Hole Mountain Resort",
       "report": {
-        "provider": "link",
+        "provider": "jackson-json",
         "sourceUrl": "https://www.jacksonhole.com/mountain-report",
         "capture": {
-          "status": 200,
-          "finalUrl": "https://www.jacksonhole.com/mountain-report",
-          "bytes": 214882,
-          "checkedAt": "2026-11-29T05:33:15.049590+00:00"
+          "size": 79756,
+          "checkedAt": "2026-11-29T06:17:42.443217+00:00",
+          "status": 200
         },
-        "updatedAt": null,
-        "error": "Live report not connected",
+        "updatedAt": "2026-11-28T14:18:00.000Z",
+        "error": null,
         "liftsOpen": null,
-        "liftsTotal": null,
+        "liftsTotal": 13,
         "liftsBasis": null,
-        "newSnow24In": null,
-        "baseDepthIn": null
+        "newSnow24In": 12,
+        "baseDepthIn": 16,
+        "feedUrl": "https://jacksonhole-prod.zaneray.com/api/all.json",
+        "collectorOutcome": "connected",
+        "collectorUrls": [
+          "https://jacksonhole-prod.zaneray.com/api/all.json"
+        ]
       },
       "status": {
         "state": "unknown",
@@ -670,12 +674,13 @@
         }
       },
       "gaps": [
-        "Report collector not connected; official link only.",
+        "Collector connected; no accepted daily lift count in the evening capture.",
         "Operating status remains unconfirmed by current official source evidence.",
         "Verified resort-published terrain statistics still needed.",
         "Interactive basic map still needed.",
         "Roads currently use official links, without a connected live route feed."
-      ]
+      ],
+      "collectorFollowupAt": "2026-11-29T06:17:43.258Z"
     },
     {
       "id": "ikon-nm-taos-ski-valley",
@@ -1735,5 +1740,22 @@
       "Revelstoke Mountain Resort",
       "Mount Snow"
     ]
+  },
+  "collectorFollowupAt": "2026-11-29T06:17:43.258Z",
+  "latestTargetedFollowup": {
+    "auditedAt": "2026-11-30T21:52:08.415Z",
+    "scope": "Five next-priority resorts investigated November 30, 2026 Pacific",
+    "report": "next-priority-resort-audit.json",
+    "summary": {
+      "resorts": 5,
+      "acceptedLiftCounts": 4,
+      "confirmedStatuses": 5,
+      "verifiedHours": 3,
+      "openWithMissingStats": 0,
+      "currentBaseDepths": 4,
+      "currentSnowfall": 4,
+      "linkOnly": 0
+    },
+    "note": "Historical 25-resort rows below retain their original timestamps; latest five-resort results supersede corresponding rows."
   }
 }

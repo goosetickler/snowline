@@ -7,3 +7,16 @@ test('Taos uses full winter lift inventory and does not give undated snow a new 
 const row=(name,status)=>`<tr><td><span class="tsr-report-app-icon-${status}"></span></td><td>${name}</td></tr>`;
 test('Telluride excludes town transport and validates complete lift inventory before accepting ski count',()=>{const html='Last Updated: November 28, 2026 at 10:33pm Lifts Status 1 /3 lifts open Snow depth 20 Last 24 hours 0<table>'+row('Free Gondola – Town to MV','open')+row('Chondola','closed')+row('Village Express','closed')+'</table>';const r=p.parseWordpressSnow(html);assert.equal(r.liftsOpen,0);assert.equal(r.liftsTotal,2);assert.equal(r.transportLiftsExcluded,1);assert.equal(r.liftsReportValue,null);const incomplete=p.parseWordpressSnow(html.replace(row('Village Express','closed'),''));assert.equal(incomplete.liftsOpen,null);assert.equal(incomplete.liftsTotal,null)});
 test('season-notice provider returns status without inventing snow or lift measurements',()=>{const r=p.parseStatusPage("We're Open for the Season",{statusNotice:{openPattern:"We(?:'re| are) Open for the Season"}},at);assert.equal(r.operatingStatus,'Season Open');assert.equal(r.timestampKind,'checked');assert.equal(r.liftsOpen,null);assert.equal(r.newSnow24In,null)});
+test('winter notices distinguish hike-only, pending opening, and a future official date',()=>{
+ const c={sourceUrl:'https://official.example',timeZone:'America/Denver'};
+ assert.equal(p.parseWinterStatus('Hike-only terrain, no lift service',c,at,now).operatingStatus,'Hike-only');
+ assert.equal(p.parseWinterStatus('Opening day is delayed',c,at,now).operatingStatus,'Preseason');
+ assert.equal(p.parseWinterStatus('Opening day: December 5, 2026',c,at,now).nextOpeningDate,'2026-12-05');
+ assert.equal(p.parseWinterStatus('Opening day: November 20, 2026',c,at,now).operatingStatus,undefined);
+});
+test('official lift hours retain source schedule and normalize dotted meridiems',()=>{
+ assert.equal(p.parseOperatingHours('Scheduled Lift Hours: 9 A.M. – 4 P.M. Daily'),'9 AM–4 PM daily');
+ assert.equal(p.parseOperatingHours('Restaurant Hours: 9 AM – 4 PM'),null);
+});
+
+test('surface-only opening is limited and retains its explanation',()=>{const r=ctx.SnowlineStatus.resolve({}, {updatedAt:at,statusUpdatedAt:at,operatingStatus:'Surface lifts only',operatingStatusNote:'Conveyor only; chairlifts not operating.'},now);assert.equal(r.state,'limited');assert.equal(r.label,'Beginner terrain only');assert.match(r.note,/Conveyor only/)});

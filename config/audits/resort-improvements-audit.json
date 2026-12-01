@@ -1,0 +1,487 @@
+{
+  "auditedAt": "2026-11-30T21:37:50.247Z",
+  "captureStartedAt": "2026-11-30T21:35:33.434272+00:00",
+  "scope": "Targeted improvement investigation for eight named resorts on November 30 Pacific, 2026",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 8,
+    "acceptedLiftCounts": 8,
+    "confirmedStatuses": 8,
+    "verifiedHours": 7,
+    "openWithMissingStats": 3,
+    "currentBaseDepths": 4,
+    "currentSnowfall": 5,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-mt-big-sky-resort",
+      "name": "Big Sky Resort",
+      "state": "MT",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.bigskyresort.com/current-conditions",
+      "feedUrl": "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
+        "bytes": 131517,
+        "checkedAt": "2026-11-30T21:35:15.368774+00:00"
+      },
+      "updatedAt": "2026-11-30T20:28:08.000Z",
+      "baseDepthIn": 22,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 5,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T20:28:08Z",
+      "liftsOpen": 9,
+      "liftsTotal": 39,
+      "liftsUpdatedAt": "2026-11-30T20:28:08.000Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Open \u00b7 reported",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions",
+        "checkedAt": "2026-11-30T20:28:08Z",
+        "note": ""
+      },
+      "statusEvidence": "official-resort-status",
+      "operatingHours": {
+        "label": "09:00\u201316:00",
+        "checkedAt": "2026-11-30T20:28:08.000Z",
+        "sourceUrl": "https://www.bigskyresort.com/current-conditions"
+      },
+      "error": null,
+      "gaps": [],
+      "investigation": "Replaced opening-notice-only collector with official ReportPal JSON. 22-inch base, 5-inch 24-hour snow, 9 ski-serving lifts/39. One scenic-only lift excluded from the published all-lift 10/40 total.",
+      "hoursFinding": {
+        "label": "9 AM\u20134 PM; Powder Seeker 6 starts 9:30 AM. Individual lift availability varies.",
+        "sources": [
+          "https://www.bigskyresort.com/api/reportpal?resortName=bs&useReportPal=true",
+          "https://www.bigskyresort.com/winter-tickets/lift-ticket"
+        ],
+        "scope": "Current winter lift schedule",
+        "automatic": true
+      }
+    },
+    {
+      "id": "ikon-bc-sun-peaks-resort",
+      "name": "Sun Peaks Resort",
+      "state": "BC",
+      "country": "Canada",
+      "provider": "sunpeaks-page",
+      "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+        "bytes": 110084,
+        "checkedAt": "2026-11-30T21:35:25.472369+00:00"
+      },
+      "updatedAt": "2026-11-30T21:26:00.000Z",
+      "baseDepthIn": 14.2,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 2.4,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 5,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-11-30T21:37:50.179Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/weather-snow-report",
+        "checkedAt": "2026-11-30T21:37:50.179Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "official-winter-notice",
+      "operatingHours": {
+        "label": "Elevation, Sunburst Express: 9:30am\u20134:00pm\nLower Carpet, Upper Carpet: 9:00am\u20137:00pm\nVillage Platter: 8:15am\u20137:00pm",
+        "checkedAt": "2026-11-30T21:37:50.179Z"
+      },
+      "error": null,
+      "gaps": [],
+      "investigation": "Connected separate complete 13-lift inventory, with independent checked lift time and dated snow time. 5/13 lifts. Per-lift hours connected; February schedule changes retained.",
+      "hoursFinding": {
+        "label": "Sunburst/Elevation 9:30 AM\u20134 PM; open lower/upper carpets 9 AM\u20137 PM; Village Platter 8:15 AM\u20137 PM. Other lift schedules and February 1 changes logged in source table.",
+        "sources": [
+          "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation",
+          "https://www.sunpeaksresort.com/ski-ride/weather-conditions-cams/lifts-trail-status"
+        ],
+        "scope": "Per-lift schedule; daily availability separate; February 1 start-time changes",
+        "automatic": true
+      }
+    },
+    {
+      "id": "epic-vt-stowe",
+      "name": "Stowe",
+      "state": "VT",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 446823,
+        "checkedAt": "2026-11-30T21:35:21.561382+00:00"
+      },
+      "updatedAt": "2026-11-29T21:00:00.000Z",
+      "baseDepthIn": 12,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": "We will be closed Monday through Thursday this week, with a tentative reopening date of Friday, December 4.",
+      "reportMessageUpdatedAt": "2026-11-29T21:00:00.000Z",
+      "liftsOpen": 0,
+      "liftsTotal": 12,
+      "liftsUpdatedAt": "2026-11-30T21:37:50.191Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "temporary-closed",
+        "label": "Temporarily closed",
+        "sourceUrl": "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "checkedAt": "2026-11-30T21:37:50.191Z",
+        "note": "We will be closed Monday through Thursday this week, with a tentative reopening date of Friday, December 4."
+      },
+      "statusEvidence": "dated-operating-pause",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "No verified lift operating hours",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Dated narrative establishes temporary closure and overrides stray positive lift feed with zero, bounded by the stated Monday\u2013Thursday window. No automatic Friday opening inferred.",
+      "hoursFinding": {
+        "label": "Closed Monday November 30\u2013Thursday December 3. Tentative reopening Friday December 4; reopening lift hours not confirmed.",
+        "sources": [
+          "https://www.stowe.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "https://www.stowe.com/explore-the-resort/about-the-resort/hours-of-operation.aspx"
+        ],
+        "scope": "Temporary closure; do not assign a normal daily time",
+        "automatic": false
+      }
+    },
+    {
+      "id": "ikon-ut-brighton",
+      "name": "Brighton",
+      "state": "UT",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.brightonresort.com/conditions",
+      "feedUrl": "https://www.brightonresort.com/api/reportpal?resortName=br&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.brightonresort.com/api/reportpal?resortName=br&useReportPal=true",
+        "bytes": 36735,
+        "checkedAt": "2026-11-30T21:35:15.370303+00:00"
+      },
+      "updatedAt": "2026-11-30T18:29:15.000Z",
+      "baseDepthIn": 30,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T18:29:15Z",
+      "liftsOpen": 4,
+      "liftsTotal": 8,
+      "liftsUpdatedAt": "2026-11-30T18:29:08.000Z",
+      "liftsBasis": "daytime-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Open \u00b7 reported",
+        "sourceUrl": "https://www.brightonresort.com/conditions",
+        "checkedAt": "2026-11-30T18:29:15Z",
+        "note": ""
+      },
+      "statusEvidence": "official-resort-status",
+      "operatingHours": {
+        "label": "9 AM\u20134 PM",
+        "checkedAt": "2026-11-30T21:37:50.209Z",
+        "sourceUrl": "https://www.brightonresort.com/hours"
+      },
+      "error": null,
+      "gaps": [],
+      "investigation": "Replaced printed report with official ReportPal JSON: true 24-hour snow, base and lift status. 4/8 lifts, 30-inch base, 0-inch 24-hour snow; uphill closure is not a downhill closure.",
+      "hoursFinding": {
+        "label": "Daily 9 AM\u20134 PM. Night riding is a separate future schedule and is not treated as currently active.",
+        "sources": [
+          "https://www.brightonresort.com/hours",
+          "https://www.brightonresort.com/winter-operations"
+        ],
+        "scope": "Current daytime lift hours",
+        "automatic": true
+      }
+    },
+    {
+      "id": "ikon-nm-taos-ski-valley",
+      "name": "Taos Ski Valley",
+      "state": "NM",
+      "country": "United States",
+      "provider": "taos-page",
+      "sourceUrl": "https://www.skitaos.com/weather",
+      "feedUrl": "https://www.skitaos.com/lifts",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skitaos.com/lifts",
+        "bytes": 645473,
+        "checkedAt": "2026-11-30T21:35:21.058219+00:00"
+      },
+      "updatedAt": "2026-11-30T21:37:50.213Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": null,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 4,
+      "liftsTotal": 13,
+      "liftsUpdatedAt": "2026-11-30T21:37:50.213Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.skitaos.com/weather",
+        "checkedAt": "2026-11-30T21:37:50.213Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "official-season-notice",
+      "operatingHours": {
+        "label": "9:00am\u20134:00pm daily \u00b7 open ski lifts",
+        "checkedAt": "2026-11-30T21:37:50.213Z",
+        "sourceUrl": "https://www.skitaos.com/lifts"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall"
+      ],
+      "investigation": "Connected winter-only lift hours from serialized page data. Embedded 18-inch base and 0-inch 24-hour snow have no independent snow observation timestamp; withheld rather than borrowing the current weather timestamp.",
+      "hoursFinding": {
+        "label": "Open ski lifts Lift 1, Pioneers, Zipper 1 and Zipper 2: 9 AM\u20134 PM daily.",
+        "sources": [
+          "https://www.skitaos.com/lifts"
+        ],
+        "scope": "Winter lift schedule embedded in official page; summer services excluded",
+        "automatic": true
+      }
+    },
+    {
+      "id": "ikon-wi-granite-peak-resort",
+      "name": "Granite Peak Resort",
+      "state": "WI",
+      "country": "United States",
+      "provider": "midwest-page",
+      "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+        "bytes": 135250,
+        "checkedAt": "2026-11-30T21:35:20.421111+00:00"
+      },
+      "updatedAt": "2026-11-30T21:35:00.000Z",
+      "baseDepthIn": 36,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": 2,
+      "liftsTotal": 7,
+      "liftsUpdatedAt": "2026-11-30T21:37:50.222Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-30T21:37:50.222Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "official-winter-summary",
+      "operatingHours": {
+        "label": "Early season Nov 28\u201329 & Dec 4\u20136 (tentative): 10 AM\u20134 PM. Regular hours start Dec 11 and vary by day; see official schedule.",
+        "checkedAt": "2026-11-30T21:37:50.227Z",
+        "sourceUrl": "https://www.skigranitepeak.com/mountain-info/hours-of-operation"
+      },
+      "error": null,
+      "gaps": [],
+      "investigation": "Connected explicitly dated Snowfall section: 36-inch base, 0-inch 24-hour snow. Added date-specific official operating schedule.",
+      "hoursFinding": {
+        "label": "Early season Nov 28\u201329 & Dec 4\u20136 (tentative): 10 AM\u20134 PM. From Dec 11: Mon\u2013Tue 10 AM\u20138 PM; Wed\u2013Thu 10 AM\u20139 PM; Fri/Sat/holidays 9 AM\u20139 PM; Sun/holiday Mondays 9 AM\u20138 PM. Christmas and other holiday exceptions apply; night skiing starts Dec 11.",
+        "sources": [
+          "https://www.skigranitepeak.com/mountain-info/hours-of-operation"
+        ],
+        "scope": "Date-specific 2026/27 schedule; not a generic daily opening claim",
+        "automatic": true
+      }
+    },
+    {
+      "id": "ikon-mn-lutsen-mountains",
+      "name": "Lutsen Mountains",
+      "state": "MN",
+      "country": "United States",
+      "provider": "midwest-page",
+      "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+        "bytes": 149784,
+        "checkedAt": "2026-11-30T21:35:15.371991+00:00"
+      },
+      "updatedAt": "2026-11-30T21:31:00.000Z",
+      "baseDepthIn": null,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": "surface",
+      "operatingStatusNote": "Beginner terrain only \u00b7 Flapjack Conveyor. Chairlifts are not operating.",
+      "reportMessageUpdatedAt": "2026-11-29T06:00:00.000Z",
+      "liftsOpen": 1,
+      "liftsTotal": null,
+      "liftsUpdatedAt": "2026-11-30T21:37:50.228Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "limited",
+        "label": "Beginner terrain only",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report",
+        "checkedAt": "2026-11-30T21:37:50.228Z",
+        "note": "Beginner terrain only \u00b7 Flapjack Conveyor. Chairlifts are not operating."
+      },
+      "statusEvidence": "dated-surface-lift-report",
+      "operatingHours": {
+        "label": "9:00 AM\u20134:00 PM",
+        "checkedAt": "2026-11-30T21:37:50.228Z",
+        "validUntil": "2026-12-01T06:00:00.000Z",
+        "sourceUrl": "https://www.lutsen.com/mountain-info/mountain-report"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth"
+      ],
+      "investigation": "Connected explicitly dated 0-inch 24-hour snow. Zero-base placeholder remains unknown. Conveyor-only report explicitly covers today and tomorrow; keep original publication date and enforce expiration at local midnight after Nov 30, including cached lift count/hours.",
+      "hoursFinding": {
+        "label": "Flapjack Conveyor 9 AM\u20134 PM for Nov 29\u201330, explicitly covered by the Nov 29 report. General planned lift schedules: Raptor from Dec 4 9 AM\u20134 PM; Ullr from Dec 11 9 AM\u20134 PM with listed Family Fest dates until 7 PM; Summit Gondola and Caribou from Dec 11 9 AM\u20133:30 PM, gondola downloading only until 4 PM; Mystery from Dec 25 noon\u20133 PM; Timberwolf as needed. Target dates may change.",
+        "sources": [
+          "https://www.lutsen.com/mountain-info/mountain-report",
+          "https://www.lutsen.com/mountain-info/hours-of-operation"
+        ],
+        "scope": "Current surface-lift report plus clearly separated future per-lift plans",
+        "automatic": true
+      }
+    },
+    {
+      "id": "epic-vt-okemo",
+      "name": "Okemo",
+      "state": "VT",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+        "bytes": 462284,
+        "checkedAt": "2026-11-30T21:35:20.356043+00:00"
+      },
+      "updatedAt": "2026-06-23T22:24:00.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": false,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": "2026-11-30T05:00:00.000Z",
+      "liftsOpen": 2,
+      "liftsTotal": 21,
+      "liftsUpdatedAt": "2026-11-30T05:00:00.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "open",
+        "label": "Season open",
+        "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/lift-and-terrain-status.aspx",
+        "checkedAt": "2026-11-30T05:00:00.000Z",
+        "note": "Winter season confirmed; daily lift operations may change."
+      },
+      "statusEvidence": "dated-winter-narrative",
+      "operatingHours": {
+        "label": "Sunburst upload until 3 pm; Glades Peak until about 3:30 pm (today)",
+        "checkedAt": "2026-11-30T05:00:00.000Z",
+        "sourceUrl": "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx"
+      },
+      "error": null,
+      "gaps": [
+        "No current accepted base depth",
+        "No current accepted 24-hour snowfall",
+        "Snow/report observation older than 24 hours"
+      ],
+      "investigation": "Dated November 30 narrative recovers 2 daily lifts despite June 23 snow-data timestamp. Preserved stale snow date so numeric snow stays hidden; connected daily early lift-closing exceptions.",
+      "hoursFinding": {
+        "label": "November 30 override: Sunburst Six stops uploading 3 PM; Glades Peak closes about 3:30 PM. Published general winter hours: Mon\u2013Fri 9 AM\u20134 PM; weekends/holidays 8 AM\u20134 PM, with Dec 25 opening 9 AM and listed holiday-date exceptions. Daily report takes priority.",
+        "sources": [
+          "https://www.okemo.com/the-mountain/mountain-conditions/snow-and-weather-report.aspx",
+          "https://www.okemo.com/explore-the-resort/about-the-resort/hours-of-operation"
+        ],
+        "scope": "Daily closing exceptions separate from general winter schedule",
+        "automatic": true
+      }
+    }
+  ],
+  "warnings": [],
+  "comparison": {
+    "before": {
+      "resorts": 8,
+      "acceptedLiftCounts": 7,
+      "confirmedStatuses": 7,
+      "verifiedHours": 2,
+      "openWithMissingStats": 6,
+      "currentBaseDepths": 2,
+      "currentSnowfall": 1,
+      "linkOnly": 0
+    },
+    "after": {
+      "resorts": 8,
+      "acceptedLiftCounts": 8,
+      "confirmedStatuses": 8,
+      "verifiedHours": 7,
+      "openWithMissingStats": 3,
+      "currentBaseDepths": 4,
+      "currentSnowfall": 5,
+      "linkOnly": 0
+    },
+    "method": "Pre-change and revised production adapters replayed against captured official inputs. Added JSON/secondary pages were available only to revised configs; no prior daytime cache was assumed. This is not a new 104-resort audit."
+  },
+  "hoursLogged": {
+    "resorts": 8,
+    "automaticSchedules": 7,
+    "closureOnly": 1
+  },
+  "limitations": [
+    "Taos snow observations remain undated; weather timestamp is not used as a snow-report date.",
+    "Lutsen zero-base placeholder remains unavailable.",
+    "Okemo and Stowe numeric snow observations remain stale and hidden.",
+    "Counts include accepted zero lift values. Season open does not mean every lift runs every day.",
+    "Big Sky skiing count excludes one Scenic Only lift and its denominator.",
+    "Earlier full-directory totals are historical; do not add these targeted counts onto them."
+  ]
+}

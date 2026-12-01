@@ -1,0 +1,3 @@
+# Resort research workflow
+
+For every resort investigated, collect all missing useful information encountered, even when investigating one priority field: current season status and tentative opening dates first, ski lift hours next, then accepted lift/snow reports, terrain facts and trail maps. Record source URL, source observation date, fetch date, season, scope and blockers. Separate skiing from scenic, tubing, shop and rental operations. Keep tentative dates and planned hours labeled. Elapsed projected dates do not prove opening. Official links remain the fallback for maps. Never promote HTTP 200 anti-bot pages, old-season notices or third-party estimates into current official status.

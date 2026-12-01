@@ -1,0 +1,194 @@
+{
+  "auditedAt": "2026-12-01T00:47:17.543Z",
+  "captureStartedAt": "2026-12-01T00:45:14.618148+00:00",
+  "scope": "Four Washington directory resorts: official opening/reopening updates checked November 30, 2026 Pacific",
+  "method": "Fresh official-source captures passed through production parsers and status resolver with an empty daily-report cache. Unknown lift counts may have retained daytime reports in production. Source accessibility, reported lift counts, status and scheduled hours are recorded separately. No live road or map re-audit in this pass.",
+  "summary": {
+    "resorts": 4,
+    "acceptedLiftCounts": 2,
+    "confirmedStatuses": 4,
+    "verifiedHours": 1,
+    "openWithMissingStats": 0,
+    "currentBaseDepths": 4,
+    "currentSnowfall": 4,
+    "linkOnly": 0
+  },
+  "resorts": [
+    {
+      "id": "ikon-wa-crystal-mountain",
+      "name": "Crystal Mountain",
+      "state": "WA",
+      "country": "United States",
+      "provider": "mtnpowder",
+      "sourceUrl": "https://www.crystalmountainresort.com/the-mountain/mountain-report-and-webcams",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://mtnpowder.com/feed/",
+        "bytes": 2368609,
+        "checkedAt": "2026-12-01T00:45:04.267313+00:00"
+      },
+      "updatedAt": "2026-11-30T12:37:19-0800",
+      "baseDepthIn": 6,
+      "baseDepthRangeIn": "6\u201320",
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": null,
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": 11,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "temporary-closed",
+        "label": "Temporarily closed \u00b7 est. reopen Dec 4",
+        "sourceUrl": "https://www.crystalmountainresort.com/media/news/opening-day-2627",
+        "checkedAt": "2026-12-01T00:47:17.105673+00:00",
+        "note": "Closed Nov 30\u2013Dec 3 after the limited opening weekend. Potential reopening Dec 4; snow and conditions permitting."
+      },
+      "statusEvidence": null,
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "ikon-wa-the-summit-at-snoqualmie",
+      "name": "The Summit at Snoqualmie",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "bytes": 65802,
+        "checkedAt": "2026-12-01T00:45:04.270006+00:00"
+      },
+      "updatedAt": "2026-11-30T23:34:34.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": "surface",
+      "operatingStatusNote": "Latitude 47 pop-up park only at the tubing hill; main ski areas are not open and their opening date is TBA. One covered conveyor; tubing hours are separate.",
+      "reportMessageUpdatedAt": "2026-11-30T23:34:34Z",
+      "liftsOpen": 1,
+      "liftsTotal": null,
+      "liftsUpdatedAt": "2026-12-01T00:47:17.514Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "checked",
+      "status": {
+        "state": "limited",
+        "label": "Jib park only",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/events/jib-zone",
+        "checkedAt": "2026-12-01T00:47:17.514Z",
+        "note": "Latitude 47 pop-up park only at the tubing hill; main ski areas are not open and their opening date is TBA. One covered conveyor; tubing hours are separate."
+      },
+      "statusEvidence": "dated-conveyor-park-event",
+      "operatingHours": {
+        "label": "4:00 PM\u20138:00 PM \u00b7 Latitude 47 jib park only \u00b7 Nov 30\u2013Dec 2",
+        "checkedAt": "2026-12-01T00:47:17.514Z",
+        "validUntil": "2026-12-03T08:00:00Z",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/events/jib-zone"
+      },
+      "error": null,
+      "gaps": []
+    },
+    {
+      "id": "ikon-wa-alpental",
+      "name": "Alpental",
+      "state": "WA",
+      "country": "United States",
+      "provider": "reportpal-json",
+      "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+      "feedUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.summitatsnoqualmie.com/api/reportpal?resortName=ss&useReportPal=true",
+        "bytes": 65802,
+        "checkedAt": "2026-12-01T00:45:04.270006+00:00"
+      },
+      "updatedAt": "2026-11-30T23:34:34.000Z",
+      "baseDepthIn": 0,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 0,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Main ski-area opening date has not been announced; waiting for suitable snow conditions.",
+      "reportMessageUpdatedAt": "2026-11-30T23:34:34Z",
+      "liftsOpen": 0,
+      "liftsTotal": 6,
+      "liftsUpdatedAt": "2026-11-30T17:23:12.000Z",
+      "liftsBasis": "official-report",
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Opening date TBA",
+        "sourceUrl": "https://www.summitatsnoqualmie.com/alpental/mountain-report",
+        "checkedAt": "2026-11-30T23:34:34Z",
+        "note": "Main ski-area opening date has not been announced; waiting for suitable snow conditions."
+      },
+      "statusEvidence": "dated-preopening-update",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No verified lift operating hours"
+      ]
+    },
+    {
+      "id": "epic-wa-stevens-pass",
+      "name": "Stevens Pass",
+      "state": "WA",
+      "country": "United States",
+      "provider": "vail-page",
+      "sourceUrl": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report",
+      "feedUrl": null,
+      "capture": {
+        "status": 200,
+        "finalUrl": "https://www.stevenspass.com/the-mountain/mountain-conditions/weather-report",
+        "bytes": 407095,
+        "checkedAt": "2026-12-01T00:45:04.268944+00:00"
+      },
+      "updatedAt": "2026-12-01T00:10:00.000Z",
+      "baseDepthIn": 18,
+      "baseDepthRangeIn": null,
+      "newSnow24In": 4,
+      "snowFresh": true,
+      "liftType": null,
+      "operatingStatusNote": "Resort target: December 4, conditions permitting. Not a confirmed operating day.",
+      "reportMessageUpdatedAt": null,
+      "liftsOpen": null,
+      "liftsTotal": null,
+      "liftsUpdatedAt": null,
+      "liftsBasis": null,
+      "liftsTimestampKind": "reported",
+      "status": {
+        "state": "preseason",
+        "label": "Estimated opening \u00b7 Dec 4",
+        "sourceUrl": "https://news.vailresorts.com/stevens-pass-winter-2026-27",
+        "checkedAt": "2026-12-01T00:47:17.542Z",
+        "note": "Resort target: December 4, conditions permitting. Not a confirmed operating day."
+      },
+      "statusEvidence": "official-opening-notice",
+      "operatingHours": null,
+      "error": null,
+      "gaps": [
+        "No accepted daily lift count in this capture",
+        "No verified lift operating hours"
+      ]
+    }
+  ],
+  "warnings": [],
+  "limitations": [
+    "Stevens December 4 is an official target, conditions permitting.",
+    "Crystal December 4 is a potential reopening after November28\u201329 limited operations, not first season opening.",
+    "Crystal official notice was verified through web retrieval; direct server requests returned HTTP200 challenge HTML. A bounded configuration fallback expires December4 at local midnight; automated notice checking remains configured.",
+    "Summit and Alpental have no official announced main-area opening date; third-party December26 projections were not treated as resort announcements."
+  ]
+}
