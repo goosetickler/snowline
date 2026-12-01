@@ -1,6 +1,6 @@
 // One shared daily snapshot for cards and highlights; source dates are never advanced.
 (()=>{
- const URL='https://raw.githubusercontent.com/goosetickler/snowline/main/public/data/daily-resort-report.json',KEY='snowline-daily-v1',TTL=600000;
+ const URL='https://raw.githubusercontent.com/goosetickler/snowline/main/public/data/daily-resort-report.json?schema=2',KEY='snowline-daily-v1',TTL=600000;
  let data=null,checked=0,pending=null;
  function normalize(value){
   if(!value||!Array.isArray(value.resorts)||!Number.isFinite(Date.parse(value.auditedAt)))throw Error('Invalid daily report');
@@ -11,7 +11,7 @@
    const report=row.report||{...row,resortId:row.id,newSnowLocation:'Resort',snapshotStatus:row.status};
    return {...report,resortId:row.id,fetchedAt:report.fetchedAt||value.auditedAt,snapshotCollectedAt:value.auditedAt};
   });
-  return {reports,collectedAt:value.auditedAt};
+  return {reports,cameras:Object.fromEntries(value.resorts.filter(row=>row.cameraCatalog).map(row=>[row.id,row.cameraCatalog])),collectedAt:value.auditedAt};
  }
  try{const saved=JSON.parse(localStorage.getItem(KEY));data=normalize(saved)}catch{}
  window.SnowlineDaily={

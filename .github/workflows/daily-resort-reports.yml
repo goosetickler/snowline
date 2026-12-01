@@ -24,10 +24,11 @@ jobs:
       - name: Capture official sources
         run: python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures"
       - name: Check report frontend
-        run: node --test tests/daily-snapshot.test.mjs
+        run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs
       - name: Parse and validate daily report
         env:
           CAPTURE_MANIFEST: ${{ runner.temp }}/snowline-captures/manifest.json
+          SNOWLINE_COLLECT_CAMERAS: '1'
         run: |
           node scripts/audit-all-resorts.mjs "$CAPTURE_MANIFEST" "$RUNNER_TEMP/daily-resort-report.json"
           node --input-type=module <<'JS'
@@ -42,7 +43,9 @@ jobs:
             throw Error('All sources failed; preserving published report');
           if (!data.resorts.some(r => !r.error && (r.liftsOpen != null || r.snowFresh || !['unknown','projected'].includes(r.status.state))))
             throw Error('No usable reports; preserving published report');
-          data.schemaVersion = 1;
+          if (data.resorts.some(r => !r.report || r.report.resortId !== r.id || !r.cameraCatalog))
+            throw Error('Missing full report or camera catalog');
+          data.schemaVersion = 2;
           fs.mkdirSync('public/data', {recursive:true});
           fs.copyFileSync(file, process.env.RUNNER_TEMP + '/validated-report.json');
           fs.writeFileSync('public/data/daily-resort-report.json', JSON.stringify(data) + '\n');

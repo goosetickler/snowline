@@ -96,3 +96,6 @@ After changing the app or resort configuration, run `node scripts/build-pages.mj
 To connect live data, deploy the backed-up Worker to a public Worker host, permit CORS from `https://goosetickler.github.io` on its `/api/` responses, then set `window.SNOWLINE_API_BASE` in `pages-config.js` to that Worker origin. No credentials belong in this browser file. Keep the trailing `/api/...` route contract. This setting only applies to the root Pages entry and does not change the existing Site.
 
 This backup includes the latest frontend, collectors, configuration, audit reports, tests, local map assets and generated Worker bundle. The Worker bundle can be reproduced with `node scripts/build.mjs`.
+
+
+Daily snapshots retain the full parsed report (including published resort update text and status expiry), plus a camera catalog discovered from official camera pages. Camera collection runs in the same 6:30 a.m. Pacific workflow. The capture step includes configured camera JSON endpoints and at most two same-origin camera detail pages per resort. Pages uses these catalogs to restore supported embedded streams, with official camera links for unsupported sources. A catalog identifies camera locations; it does not guarantee a stream is online.

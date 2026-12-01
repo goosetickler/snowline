@@ -24,3 +24,13 @@ test('frontend syntax and no automatic API collection',()=>{
  for(const path of ['public/report.js','public/today.js','public/resort-status.js'])new vm.Script(fs.readFileSync(path,'utf8'));
  for(const path of ['public/report.js','public/today.js'])assert.ok(!fs.readFileSync(path,'utf8').includes("fetch('./api/reports"));
 });
+
+test('full reports retain update text, status validity and camera catalogs',()=>{
+ const source=fs.readFileSync('public/report.js','utf8'),loader=source.slice(0,source.indexOf('(()=>{\nconst configs='));
+ const scope={window:{},Date,AbortSignal,localStorage:{getItem:()=>null}};vm.runInNewContext(loader,scope);
+ const date=new Date().toISOString(),report={resortId:'mountain',updatedAt:date,reportMessage:'Lifts open at 9 AM.',statusValidUntil:date};
+ const data=scope.window.SnowlineDaily.normalize({auditedAt:date,resorts:[{id:'mountain',report,cameraCatalog:{checkedAt:date,cameras:[{provider:'youtube',id:'abcdefghijk'}]}}]});
+ assert.equal(data.reports[0].reportMessage,report.reportMessage);
+ assert.equal(data.reports[0].statusValidUntil,date);
+ assert.equal(data.cameras.mountain.cameras[0].id,'abcdefghijk');
+});

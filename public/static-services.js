@@ -39,8 +39,11 @@
   const sourceUrl=c.sourceUrl||'https://quickmap.dot.ca.gov/';
   return {resortId:id,provider:c.label||'Caltrans',live:false,coverage:c.coverage||'Check the official road service for your route.',routes:[],sourceUrl,sourceLabel:c.sourceLabel||'Open '+(c.label||'Caltrans QuickMap')};
  }
- function cameras(id){
+ async function cameras(id){
   const c=config(id)?.cameras;if(!c)throw Error('Cameras not configured');
+  let catalog;try{catalog=(await window.SnowlineDaily.load()).cameras?.[id]}catch{}
+  const age=Date.now()-Date.parse(catalog?.checkedAt);
+  if(catalog&&age>=-300000&&age<7*86400000&&catalog.cameras?.length)return catalog;
   return {resortId:id,fallbackUrl:c.fallbackUrl,cameras:(c.cameras||[]).map(camera=>({...camera,provider:camera.provider||'embed'}))};
  }
  window.SnowlineStatic={enabled,weather,roads,cameras};
