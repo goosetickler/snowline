@@ -148,7 +148,7 @@ locationPicker=window.createLocationPicker({
 fetch('./resorts.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
  resorts=data.resorts.filter(window.SnowlineUI.eligible);migrateFavorites();if(FEATURED_RESORTS_ENABLED)hero();restoreFilters();
  if(location.hash==='#mammoth'){openHighlight('ikon-ca-mammoth-mountain');return}
- setView(selectionChosen?(tab==='saved'?'favorites':'resorts'):'today');
+ setView('today');
  if(currentView==='today')window.SnowlineToday.load(resorts,[...saved],openHighlight);
 }).catch(()=>{toast('Could not load resorts. Please refresh to try again.');$('today-highlights').textContent='Could not load mountains. Please refresh to try again.'});
 
