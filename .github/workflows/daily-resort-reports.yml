@@ -1,9 +1,9 @@
 name: Daily resort reports
 on:
   schedule:
-    # One collection at 6:30 Pacific; the gate skips the other DST trigger.
-    - cron: '30 13 * * *'
-    - cron: '30 14 * * *'
+    # One collection at 7:00 Pacific; the gate skips the other DST trigger.
+    - cron: '0 14 * * *'
+    - cron: '0 15 * * *'
   workflow_dispatch:
 permissions:
   contents: write
