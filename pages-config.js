@@ -1,5 +1,5 @@
 // Optional public Worker origin, e.g. https://snowline-api.example.workers.dev
-// Empty means static-only hosting: maps and directory work; live API panels use their unavailable states.
+// Empty uses daily resort JSON, direct NOAA/ECCC weather and official road links.
 window.SNOWLINE_API_BASE = '';
 if (window.SNOWLINE_API_BASE) {
  const nativeFetch=window.fetch.bind(window),apiPath=new URL('api/',document.baseURI).pathname;

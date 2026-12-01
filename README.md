@@ -91,7 +91,7 @@ The root `index.html` is the Pages entry point. It loads the current app from `p
 
 After changing the app or resort configuration, run `node scripts/build-pages.mjs` and commit the generated root files. Continue editing `public/index.html` as the canonical frontend source.
 
-**Live data requires a backend.** GitHub Pages cannot execute `worker/` or the built `dist/server/index.js`. Static hosting loads the directory and maps; resort reports, forecasts, road feeds and camera discovery show unavailable states until a backend is connected. The existing ChatGPT Site is owner-private and is not a public Pages API backend.
+**GitHub Pages data paths:** Resort cards and highlights share the daily Actions JSON snapshot. Expanded forecasts request NOAA/NWS or ECCC directly through their public browser-accessible APIs, with local caching. Road panels link to the official service for current conditions; daily snapshots are not used for road safety information. Explicitly configured camera embeds work directly; dynamic camera discovery requires a backend and otherwise falls back to the official camera page. Terrain details remain inside the expandable Status panel. Pages cannot execute `worker/` or `dist/server/index.js`. The existing owner-private ChatGPT Site is not used as a public API backend.
 
 To connect live data, deploy the backed-up Worker to a public Worker host, permit CORS from `https://goosetickler.github.io` on its `/api/` responses, then set `window.SNOWLINE_API_BASE` in `pages-config.js` to that Worker origin. No credentials belong in this browser file. Keep the trailing `/api/...` route contract. This setting only applies to the root Pages entry and does not change the existing Site.
 

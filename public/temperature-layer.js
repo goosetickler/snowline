@@ -25,7 +25,7 @@ function attach({dialog,resort,isCurrent,onModeChange}){
    if(!demPromise)demPromise=fetch('./data/mammoth-elevation.json',{signal:AbortSignal.timeout(12000)}).then(r=>{if(!r.ok)throw Error('Terrain unavailable');return r.json()}).catch(e=>{demPromise=null;throw e});
    grid=await demPromise;if(!valid())return;
    let data;try{const cached=JSON.parse(localStorage.getItem(KEY));if(cached&&Date.now()-cached.fetchedAt<1200000&&anchor(cached))data=cached}catch{}
-   if(!data){try{const r=await fetch('./api/resorts/'+resort.id+'/weather',{signal:AbortSignal.any([abort.signal,AbortSignal.timeout(18000)])});if(r.ok)data=await r.json()}catch(e){if(e.name==='AbortError')return}}
+   if(!data){try{if(window.SnowlineStatic?.enabled())data=await window.SnowlineStatic.weather(resort.id);else{const r=await fetch('./api/resorts/'+resort.id+'/weather',{signal:AbortSignal.any([abort.signal,AbortSignal.timeout(18000)])});if(r.ok)data=await r.json()}if(abort.signal.aborted)return}catch(e){if(e.name==='AbortError')return}}
    if(!valid())return;forecast=anchor(data);
    if(!forecast){status.textContent='A fresh NOAA forecast is unavailable. You can explore a clearly labeled demo instead.';tryDemo.hidden=false;return}
    select.replaceChildren();for(const p of forecast.periods){const option=document.createElement('option');option.value=String(forecast.periods.indexOf(p));option.textContent=p.name;select.append(option)}setPeriod();

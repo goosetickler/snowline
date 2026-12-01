@@ -71,16 +71,14 @@ async function load(force=false){
  document.querySelectorAll('[data-weather="'+id+'"] .weather-refresh').forEach(b=>{b.disabled=true;b.setAttribute('aria-busy','true')});
  inflight=(async()=>{
   try{
-   const response=await fetch('./api/resorts/'+encodeURIComponent(id)+'/weather',{signal:AbortSignal.timeout(30000),cache:'no-store'});
-   if(!response.ok)throw Error('Forecast unavailable');
-   const result=await response.json();
+   const result=window.SnowlineStatic?.enabled()?await window.SnowlineStatic.weather(id,force):await (async()=>{const response=await fetch('./api/resorts/'+encodeURIComponent(id)+'/weather',{signal:AbortSignal.timeout(30000),cache:'no-store'});if(!response.ok)throw Error('Forecast unavailable');return response.json()})();
    if(!Array.isArray(result.forecast?.properties?.periods)||!fiveDays(result.forecast.properties.periods).length)throw Error('No usable forecast');
    current={fetchedAt:Date.now(),forecast:result.forecast,grid:result.grid||null};
    try{localStorage.setItem(KEY,JSON.stringify(current))}catch{}
    render();
   }catch{
    if(current&&valid(current)){current.refreshFailed=true;render()}
-   else document.querySelectorAll('[data-weather="'+id+'"]').forEach(slot=>{slot.innerHTML='<div class="panel-heading">Mountain weather</div><p class="feed-note">Weather is temporarily unavailable.</p><button class="weather-refresh" type="button">Try again</button>';slot.querySelector('button').addEventListener('click',()=>load(true))});
+   else document.querySelectorAll('[data-weather="'+id+'"]').forEach(slot=>{slot.innerHTML='<div class="panel-heading">Mountain weather</div><p class="feed-note">Weather is temporarily unavailable.</p><button class="weather-refresh" type="button">Try again</button>';const link=document.createElement('a');link.className='road-official';link.textContent='Open NOAA forecast';link.href='https://forecast.weather.gov/MapClick.php?lat='+setup.coordinates[0]+'&lon='+setup.coordinates[1];link.target='_blank';link.rel='noopener';slot.append(link);slot.querySelector('button').addEventListener('click',()=>load(true))});
   }finally{inflight=null;document.querySelectorAll('[data-weather="'+id+'"] .weather-refresh').forEach(b=>{b.disabled=false;b.removeAttribute('aria-busy')})}
  })();return inflight;
 }
@@ -125,7 +123,7 @@ function createCanadianWeather(id,setup){
   });
  }
  async function load(force=false){render();if(!force&&valid(current)&&Date.now()-current.fetchedAt<TTL)return;if(inflight)return inflight;
-  inflight=(async()=>{try{const response=await fetch('./api/resorts/'+encodeURIComponent(id)+'/weather',{signal:AbortSignal.timeout(30000),cache:'no-store'});if(!response.ok)throw Error();const value=await response.json(),nearest=ecccNearest(value.features,setup.coordinates);if(!nearest)throw Error();const next={...nearest,fetchedAt:Date.now()};if(!valid(next))throw Error();current=next;try{localStorage.setItem(KEY,JSON.stringify(current))}catch{}render()}catch{if(valid(current)){current.refreshFailed=true;render()}else document.querySelectorAll('[data-weather="'+id+'"]').forEach(slot=>{slot.innerHTML='<div class="panel-heading">Mountain weather</div><p class="feed-note">Forecast is unavailable. Check the official weather report.</p><a class="road-official" target="_blank" rel="noopener">Open Environment Canada</a><button class="weather-refresh" type="button">Try again</button>';slot.querySelector('a').href=setup.sourceUrl||'https://weather.gc.ca/';slot.querySelector('button').onclick=()=>load(true)})}finally{inflight=null}})();return inflight;
+  inflight=(async()=>{try{const value=window.SnowlineStatic?.enabled()?await window.SnowlineStatic.weather(id,force):await (async()=>{const response=await fetch('./api/resorts/'+encodeURIComponent(id)+'/weather',{signal:AbortSignal.timeout(30000),cache:'no-store'});if(!response.ok)throw Error();return response.json()})(),nearest=ecccNearest(value.features,setup.coordinates);if(!nearest)throw Error();const next={...nearest,fetchedAt:Date.now()};if(!valid(next))throw Error();current=next;try{localStorage.setItem(KEY,JSON.stringify(current))}catch{}render()}catch{if(valid(current)){current.refreshFailed=true;render()}else document.querySelectorAll('[data-weather="'+id+'"]').forEach(slot=>{slot.innerHTML='<div class="panel-heading">Mountain weather</div><p class="feed-note">Forecast is unavailable. Check the official weather report.</p><a class="road-official" target="_blank" rel="noopener">Open Environment Canada</a><button class="weather-refresh" type="button">Try again</button>';slot.querySelector('a').href=setup.sourceUrl||'https://weather.gc.ca/';slot.querySelector('button').onclick=()=>load(true)})}finally{inflight=null}})();return inflight;
  }
  return {load};
 }
