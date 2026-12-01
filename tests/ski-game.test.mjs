@@ -13,3 +13,18 @@ test('large crowds have wide openings between staggered pairs',()=>{const window
 test('touch steering has a constant speed and stops at the target without overshoot',()=>{const window={};vm.runInNewContext(fs.readFileSync('public/ski-game.js','utf8'),{window});const steer=window.SnowlineSkiGame.steerToward;assert.equal(steer(100,150,.04)-100,steer(100,1000,.04)-100);assert.equal(100-steer(100,0,.04),steer(100,1000,.04)-100);assert.equal(steer(100,102,.04),102)});
 test('slalom awards only a clean grounded crossing, once; gate poles collide',()=>{const window={};vm.runInNewContext(fs.readFileSync('public/ski-game.js','utf8'),{window});const g=window.SnowlineSkiGame,p={x:100,y:100,radius:10},gate=()=>({kind:'gate',x:100,y:98,gap:100,scored:false});const hit=gate();assert.equal(g.clearGate(p,hit,105,false),true);assert.equal(g.clearGate(p,hit,105,false),false);assert.equal(g.clearGate({...p,x:170},gate(),105,false),false);assert.equal(g.clearGate(p,gate(),105,true),false);assert.equal(g.clearGate(p,{...gate(),y:120},125,false),false);assert.equal(g.collides(p,gate()),false);assert.equal(g.collides({...p,x:150},gate()),true)});
 test('weather varies snow, warns before gusts, and keeps both wind directions countersteerable',()=>{const window={};vm.runInNewContext(fs.readFileSync('public/ski-game.js','utf8'),{window});const weather=window.SnowlineSkiGame.mountainWeather;assert.equal(weather(7,1).wind,0);assert.equal(weather(8.5,1).warning,true);assert.equal(weather(8.5,1).wind,0);assert.ok(Math.abs(weather(11,1).wind)>0);assert.equal(weather(14,1).wind,0);const directions=new Set();let min=1,max=0;for(let t=0;t<300;t+=.5){const w=weather(t,3);assert.ok(Math.abs(w.wind)<=60);assert.ok(w.snow>=0&&w.snow<=1);min=Math.min(min,w.snow);max=Math.max(max,w.snow);if(w.active)directions.add(Math.sign(w.wind))}assert.ok(min<.1&&max>.9);assert.ok(directions.has(-1)&&directions.has(1))});
+
+test('yard sale releases two skis, two poles and a tumbling skier with bounded snow particles',()=>{
+ const window={};vm.runInNewContext(fs.readFileSync('public/ski-game.js','utf8'),{window});const g=window.SnowlineSkiGame;
+ const sale=g.createYardSale({x:180,y:240,vx:100},240,()=>.5);
+ assert.equal(sale.parts.filter(p=>p.kind==='ski').length,2);assert.equal(sale.parts.filter(p=>p.kind==='pole').length,2);assert.equal(sale.parts.filter(p=>p.kind==='body').length,1);assert.equal(sale.parts.length,21);
+ const skis=sale.parts.filter(p=>p.kind==='ski');assert.ok(skis[0].vx<0&&skis[1].vx>0);assert.ok(skis[0].spin*skis[1].spin<0);
+ g.stepYardSale(sale,.04,360,640);assert.ok(skis.every(p=>p.z>0));assert.ok(skis[1].x-skis[0].x>12);
+ for(let i=0;i<160;i++)g.stepYardSale(sale,.04,360,640);
+ assert.ok(sale.parts.every(p=>p.z===0&&p.vx===0&&p.vy===0&&p.spin===0));assert.ok(sale.parts.filter(p=>p.kind==='snow').every(p=>p.life===0));
+});
+test('yard-sale debris stays finite and inside a narrow screen after edge impacts',()=>{
+ const window={};vm.runInNewContext(fs.readFileSync('public/ski-game.js','utf8'),{window});const g=window.SnowlineSkiGame,sale=g.createYardSale({x:18,y:80,vx:-230},335,()=>.99);
+ for(let i=0;i<100;i++)g.stepYardSale(sale,1,280,400);
+ for(const p of sale.parts){assert.ok(Number.isFinite(p.x+p.y+p.angle+p.z));assert.ok(p.x>=20&&p.x<=260);assert.ok(p.y>=20&&p.y<=376);assert.ok(p.z>=0)}
+});
