@@ -1,5 +1,5 @@
 (()=>{
-let dialog,stop,interval,resize,opener,previousOverflow,game;
+let dialog,stop,interval,resize,opener,previousOverflow,game,awake;
 function facts(resorts,now=Date.now()){
  const cards=[];for(const r of resorts){let report,weather;try{report=JSON.parse(localStorage.getItem('snowline-report-v9-'+r.id));weather=JSON.parse(localStorage.getItem('snowline-weather-v2-'+r.id))}catch{}
  const age=now-Date.parse(report?.updatedAt),fresh=Number.isFinite(age)&&age>=-300000&&age<86400000&&!report?.refreshFailed;
@@ -17,8 +17,55 @@ function facts(resorts,now=Date.now()){
 }
 function chooseFact(options,last){const different=options.filter(f=>f.kind!==last?.kind&&f.id!==last?.id),pool=different.length?different:options.filter(f=>f!==last);const available=pool.length?pool:options;const kinds=[...new Set(available.map(f=>f.kind))],kind=kinds[Math.floor(Math.random()*kinds.length)],group=available.filter(f=>f.kind===kind);return group[Math.floor(Math.random()*group.length)]}
 
-window.SnowlineScreensaver={facts,chooseFact,open(resorts,openResort){if(!dialog){dialog=document.createElement('dialog');dialog.className='screensaver-dialog';dialog.setAttribute('aria-label','Mountain screensaver');dialog.innerHTML='<div class="screensaver-scene" aria-hidden="true"></div><div class="screensaver-controls"><span>snowline. · Mountain mode</span><button type="button" class="screensaver-play">Play run</button><button type="button" class="screensaver-exit" aria-label="Exit mountain mode">×</button></div><button type="button" class="screensaver-fact" hidden></button>';document.body.append(dialog);dialog.querySelector('.screensaver-exit').onclick=()=>dialog.close();dialog.addEventListener('close',()=>{stop?.();game?.stop();game=null;dialog.dataset.playing='false';clearInterval(interval);resize?.disconnect();document.body.style.overflow=previousOverflow;opener?.focus({preventScroll:true})})}
- opener=document.activeElement;previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';dialog.showModal();const scene=dialog.querySelector('.screensaver-scene');let width=0,height=0;function start(){const rect=scene.getBoundingClientRect();if(rect.width===width&&rect.height===height)return;width=rect.width;height=rect.height;stop?.();if(dialog.dataset.playing==='true')return;stop=window.SnowlineRider.loading(scene,{pan:true})}start();resize=new ResizeObserver(start);resize.observe(scene);
- const options=facts(resorts);let last;const button=dialog.querySelector('.screensaver-fact');function show(){if(document.hidden||!dialog.open||dialog.dataset.playing==='true'||!options.length)return;const fact=chooseFact(options,last);last=fact;button.replaceChildren();for(const [tag,text] of [['small',fact.label],['strong',fact.value],['span',fact.title],['p',fact.detail]]){const el=document.createElement(tag);el.textContent=text;button.append(el)}button.hidden=false;button.classList.remove('fact-arrive');void button.offsetWidth;button.classList.add('fact-arrive');button.onclick=()=>{dialog.close();openResort(fact.id,fact.section)}}button.hidden=true;show();interval=setInterval(show,12000);dialog.querySelector('.screensaver-play').textContent='Play run';dialog.querySelector('.screensaver-play').onclick=()=>{if(game){game.stop();game=null;scene.setAttribute('aria-hidden','true');dialog.dataset.playing='false';width=0;height=0;start();dialog.querySelector('.screensaver-play').textContent='Play run';show()}else{stop?.();scene.removeAttribute('aria-hidden');dialog.dataset.playing='true';button.hidden=true;game=window.SnowlineSkiGame.start(scene);dialog.querySelector('.screensaver-play').textContent='Watch'}};
-}};
+
+function createScreenAwake(doc,nav){
+ let active=false,lock=null,pending=null,generation=0;
+ async function acquire(){
+  if(!active||doc.hidden||!nav?.wakeLock?.request||pending||lock&&!lock.released)return pending;
+  const token=generation;
+  pending=(async()=>{
+   try{
+    const next=await Promise.resolve().then(()=>nav.wakeLock.request('screen'));
+    if(!active||token!==generation||doc.hidden){await next.release();return}
+    lock=next;next.addEventListener('release',()=>{if(lock===next)lock=null});
+   }catch{}finally{pending=null;if(active&&token!==generation)acquire()}
+  })();
+  return pending;
+ }
+ const visibility=()=>{if(!doc.hidden)acquire()};
+ return {
+  start(){if(!active){active=true;generation++;doc.addEventListener('visibilitychange',visibility)}return acquire()},
+  stop(){active=false;generation++;doc.removeEventListener('visibilitychange',visibility);const previous=lock;lock=null;return previous?.release().catch(()=>{})},
+ };
+}
+
+window.SnowlineScreensaver={facts,chooseFact,createScreenAwake,
+ open(resorts,openResort,play=false){
+  if(dialog?.open)return;
+  if(!dialog){
+   dialog=document.createElement('dialog');dialog.className='screensaver-dialog';
+   dialog.innerHTML='<div class="screensaver-scene" aria-hidden="true"></div><div class="screensaver-controls"><span>snowline.</span><button type="button" class="screensaver-exit" aria-label="Close screensaver">×</button></div><button type="button" class="screensaver-fact" hidden></button>';
+   document.body.append(dialog);dialog.querySelector('.screensaver-exit').onclick=()=>dialog.close();
+   dialog.addEventListener('close',()=>{stop?.();stop=null;game?.stop();game=null;awake?.stop();dialog.dataset.playing='false';clearInterval(interval);resize?.disconnect();resize=null;document.body.style.overflow=previousOverflow;opener?.focus({preventScroll:true})});
+  }
+  opener=document.activeElement;previousOverflow=document.body.style.overflow;document.body.style.overflow='hidden';
+  dialog.dataset.playing=String(play);dialog.setAttribute('aria-label',play?'Ski game':'Mountain screensaver');dialog.querySelector('.screensaver-exit').setAttribute('aria-label',play?'Close ski game':'Close screensaver');dialog.showModal();
+  awake??=createScreenAwake(document,typeof navigator==='undefined'?{}:navigator);awake.start();
+  const scene=dialog.querySelector('.screensaver-scene'),button=dialog.querySelector('.screensaver-fact');button.hidden=true;
+  if(play){scene.removeAttribute('aria-hidden');game=window.SnowlineSkiGame.start(scene);return}
+  scene.setAttribute('aria-hidden','true');
+  let width=0,height=0;
+  function start(){const rect=scene.getBoundingClientRect();if(rect.width===width&&rect.height===height)return;width=rect.width;height=rect.height;stop?.();stop=window.SnowlineRider.loading(scene,{pan:true})}
+  start();resize=new ResizeObserver(start);resize.observe(scene);
+  const options=facts(resorts);let last;
+  function show(){
+   if(document.hidden||!dialog.open||!options.length)return;
+   const fact=chooseFact(options,last);last=fact;button.replaceChildren();
+   for(const [tag,text] of [['small',fact.label],['strong',fact.value],['span',fact.title],['p',fact.detail]]){const el=document.createElement(tag);el.textContent=text;button.append(el)}
+   button.hidden=false;button.classList.remove('fact-arrive');void button.offsetWidth;button.classList.add('fact-arrive');button.onclick=()=>{dialog.close();openResort(fact.id,fact.section)};
+  }
+  show();interval=setInterval(show,12000);
+ },
+ play(resorts,openResort){this.open(resorts,openResort,true)}
+};
 })();

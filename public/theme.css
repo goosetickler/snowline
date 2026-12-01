@@ -114,3 +114,9 @@ select,#location-picker-button,.search-toggle,.favorites-toggle{background:#1036
  .location-filter-row .location-favorites>span{font-size:18px}
  .location-filter-row [data-country]>span{display:none}
 }
+
+.mountain-tools{display:flex;align-items:center;gap:6px;flex-shrink:0}
+.mountain-tools .mountain-tool{display:grid;place-items:center;width:42px;height:42px;min-height:42px;padding:8px;border-radius:12px}
+.mountain-tool svg{width:24px;height:24px}
+.screensaver-controls>span{margin-right:auto}
+@media(max-width:360px){.mountain-tools{gap:4px}.mountain-tools .mountain-tool{width:40px;height:40px;min-height:40px}}

@@ -28,13 +28,13 @@
 .resort-report-line{display:flex;align-items:center;gap:8px;margin-top:10px}.resort-report-line .resort-report{flex:1;min-width:0;margin:0}.resort-report-line .card-refresh-row{position:relative;inset:auto;margin:0;flex-shrink:0}.resort:not([open])>summary .resort-report-line{display:none}.weather-section>.snow-outlook{order:0}.weather-section>.weather-caption{order:1;margin:0 0 7px}.weather-section>.weather{order:2}.weather-section>.weather-heading{order:3;justify-content:flex-start;min-height:0;gap:7px;margin:7px 0}.weather-heading .weather-issued{margin-right:0}.weather-section>.forecast-detail{order:4}
 </style>
 <link rel="stylesheet" href="./resort-services.css?v=single-report-line-1">
-<link rel="stylesheet" href="./theme.css?v=filter-row-2">
+<link rel="stylesheet" href="./theme.css?v=icons-awake-1">
 </head>
 <body>
 <main class="app">
 <header class="mast"><div class="logo">snow<b>line.</b></div><span class="scope count" id="count" aria-live="polite"></span></header>
 <section class="hero-wrap" aria-label="Featured destinations" hidden><div class="hero" id="hero"></div><div class="dots" id="dots" aria-label="Featured resort pages"></div></section>
-<section id="today-page" aria-label="Today on the mountain"><div class="today-heading"><div><h1>Today on the mountain</h1><button type="button" class="screensaver-start" id="screensaver-start" aria-label="Start mountain screensaver">Mountain mode</button></div></div><div id="today-highlights" aria-live="polite"><p>Checking resort reports…</p></div></section><section class="controls" aria-label="Resort filters" hidden>
+<section id="today-page" aria-label="Today on the mountain"><div class="today-heading"><div><h1>Today on the mountain</h1><span class="mountain-tools"><button type="button" class="screensaver-start mountain-tool" id="screensaver-start" aria-label="Start mountain screensaver" title="Screensaver"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="13" rx="2"/><path d="M8 21h8m-4-5v5m-6-7 4-5 3 3 2-2 3 4"/></svg></button><button type="button" class="screensaver-start mountain-tool" id="ski-game-start" aria-label="Play ski game" title="Ski game"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v2h3v3h1v7h-4l-3-3h-4l-3 3H3v-7h1V9h3Z"/><path d="M8 10v6m-3-3h6M16 11h2m-2 3h2M10 7V4h4"/></svg></button></span></div></div><div id="today-highlights" aria-live="polite"><p>Checking resort reports…</p></div></section><section class="controls" aria-label="Resort filters" hidden>
 
 <div class="filters"><label class="select"><select id="pass" aria-label="Filter by pass"><option value="all">All passes</option><option>Ikon</option><option>Epic</option></select></label><div class="select location-select"><select hidden id="region" aria-label="Filter by location"><option value="all">North America</option><option value="United States">United States</option><option value="Canada">Canada</option></select><button type="button" id="location-picker-button" aria-haspopup="dialog" aria-expanded="false">North America</button></div><button hidden class="favorites-toggle" id="favorites-toggle" type="button" aria-label="Show favorites only" aria-pressed="false" title="Favorites only"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 2 3 6 7 1-5 5 1 7-6-3-6 3 1-7-5-5 7-1Z"/></svg></button><button hidden class="search-toggle" id="search-toggle" type="button" aria-label="Search resorts" aria-controls="search-row" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg></button></div>
 <label class="search" id="search-row" hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input id="search" type="search" placeholder="Find a resort…" aria-label="Find a resort"></label>
@@ -52,7 +52,7 @@
 <script src="./weather.js?v=pages-1"></script>
 <script src="./resort-status.js?v=daily-retention-3"></script>
 <script src="./report.js?v=daily-retention-3"></script><script src="./today.js?v=daily-snapshot-1"></script>
-<script src="./rider.js"></script><script src="./ski-game.js?v=yard-sale-1"></script><script src="./screensaver.js?v=reviewed-hours-1"></script>
+<script src="./rider.js"></script><script src="./ski-game.js?v=yard-sale-1"></script><script src="./screensaver.js?v=icons-awake-1"></script>
 <script src="./card-refresh.js?v=resort-feeds-4"></script>
 <script>
 'use strict';
@@ -136,6 +136,7 @@ document.querySelectorAll('[data-view]').forEach(b=>b.onclick=()=>{
  setView('today');window.SnowlineToday.load(resorts,[...saved],openHighlight);
 });
 $('screensaver-start').onclick=()=>window.SnowlineScreensaver.open(resorts,openHighlight);
+$('ski-game-start').onclick=()=>window.SnowlineScreensaver.play(resorts,openHighlight);
 locationPicker=window.createLocationPicker({
  select:$('region'),button:$('location-picker-button'),
  regions:onlyFavorites=>window.SnowlineUI.regionOptions(onlyFavorites?resorts.filter(r=>saved.has(r.id)):resorts,window.RESORT_SERVICES.resorts,$('pass').value),
