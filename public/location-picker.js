@@ -16,6 +16,7 @@ window.createLocationPicker=function({select,button,regions,resorts,openResort,o
   const name=document.createElement('span');name.className='location-name';name.textContent=r.name;b.append(name);b.onclick=()=>choose(r.value);return b;
  }
  function render(){
+  dialog.querySelectorAll('.location-nav [data-view]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.view==='resorts')));
   const fav=dialog.querySelector('.location-favorites');fav.setAttribute('aria-pressed',String(favoritesOnly));fav.innerHTML='<span aria-hidden="true">'+(favoritesOnly?'★':'☆')+'</span> Favorites only';
   const query=dialog.querySelector('.location-search').value.trim().toLowerCase(),all=regions(favoritesOnly),inCountry=all.filter(r=>country==='all'||r.country===country),available=inCountry.filter(r=>!query||[r.name,r.value].join(' ').toLowerCase().includes(query)),grid=dialog.querySelector('.location-grid');grid.replaceChildren();
   dialog.querySelectorAll('[data-country]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.country===country)));
@@ -31,6 +32,16 @@ window.createLocationPicker=function({select,button,regions,resorts,openResort,o
  }
  function mount(){
   dialog=document.createElement('dialog');dialog.className='location-dialog';dialog.setAttribute('aria-labelledby','location-heading');dialog.innerHTML='<header class="location-header"><div><h2 id="location-heading">Choose your mountains</h2><p>Search a resort or pick a state or province</p></div><button type="button" class="location-close" aria-label="Close location picker">×</button></header><div class="location-content"><label class="location-search-wrap"><span aria-hidden="true">⌕</span><input type="search" class="location-search" placeholder="Resort, state or province" aria-label="Search resorts and locations"></label><button type="button" class="location-favorites"><span aria-hidden="true">☆</span> Favorites only</button><div class="location-results" hidden></div><div class="location-countries" role="group" aria-label="Country"><button type="button" data-country="all">All</button><button type="button" data-country="United States"><span aria-hidden="true">🇺🇸</span> US</button><button type="button" data-country="Canada"><span aria-hidden="true">🇨🇦</span> Canada</button></div><section class="location-recent-section" hidden><h3>Recent</h3><div class="location-recents"></div></section><button type="button" class="location-all"></button><div class="location-grid" role="group" aria-label="States and provinces"></div></div>';document.body.append(dialog);
+  // Keep navigation inside the modal's top layer so it stays visible and usable.
+  const sourceNav=document.querySelector('.primary-nav');
+  if(sourceNav){
+   const nav=sourceNav.cloneNode(true);nav.classList.add('location-nav');
+   nav.querySelectorAll('[data-view]').forEach(b=>{
+    b.removeAttribute('aria-haspopup');b.removeAttribute('aria-expanded');
+    b.onclick=()=>{if(b.dataset.view==='resorts')return;dialog.close();sourceNav.querySelector('[data-view="'+b.dataset.view+'"]')?.click()};
+   });
+   dialog.append(nav);
+  }
   dialog.querySelector('.location-search').oninput=render;dialog.querySelector('.location-favorites').onclick=()=>{favoritesOnly=!favoritesOnly;render()};dialog.querySelector('.location-close').onclick=()=>dialog.close();
   // Country tabs narrow the directory in the picker; only choosing a destination commits.
   dialog.querySelectorAll('[data-country]').forEach(b=>b.onclick=()=>{country=b.dataset.country;render()});

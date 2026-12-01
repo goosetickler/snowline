@@ -96,3 +96,9 @@ select,#location-picker-button,.search-toggle,.favorites-toggle{background:#1036
 }
 
 .status-coverage{color:var(--muted);font-size:14px;line-height:1.45;margin:9px 0 0}.resort-status-panel[data-state=limited] .status-panel-heading>span{color:var(--accent)}
+
+/* The chooser scrolls above its navigation, including the device safe area. */
+.location-dialog[open]{display:flex;flex-direction:column;overflow:hidden;max-height:100dvh}
+.location-dialog>.location-header{flex-shrink:0}
+.location-dialog>.location-content{flex:1;min-height:0;max-height:none;overflow-y:auto;padding-bottom:22px}
+.location-dialog>.location-nav{position:static;inset:auto;flex-shrink:0;width:100%;margin:0}
