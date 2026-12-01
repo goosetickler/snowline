@@ -3,7 +3,7 @@ let dialog,stop,interval,resize,opener,previousOverflow,game,awake;
 function facts(resorts,now=Date.now()){
  const cards=[];for(const r of resorts){let report,weather;try{report=JSON.parse(localStorage.getItem('snowline-report-v9-'+r.id));weather=JSON.parse(localStorage.getItem('snowline-weather-v2-'+r.id))}catch{}
  const age=now-Date.parse(report?.updatedAt),fresh=Number.isFinite(age)&&age>=-300000&&age<86400000&&!report?.refreshFailed;
- const add=(kind,label,value,detail,section)=>cards.push({id:r.id,title:r.name,kind,label,value,detail:detail||r.location,section});
+ const add=(kind,label,value,detail,section)=>cards.push({id:r.id,title:r.name,state:r.state,location:r.location,kind,label,value,detail:detail||r.location,section});
  if(fresh&&Number.isFinite(report.newSnow24In)&&report.newSnow24In>=0)add('snow','Fresh snow · 24H',report.newSnow24In+'″ new snow',r.location);
  if(fresh&&Number.isFinite(report.baseDepthIn)&&report.baseDepthIn>0)add('base','Base depth',(report.baseDepthRangeIn||report.baseDepthIn)+'″ base',r.location);
  const liftAge=now-Date.parse(report?.liftsUpdatedAt||report?.updatedAt);if(fresh&&liftAge<86400000&&liftAge>=-300000&&Number.isInteger(report.liftsOpen)&&report.liftsOpen>=0)add('lifts','Lifts · latest report',report.liftsOpen+(report.liftsTotal>0?' of '+report.liftsTotal:'')+' lifts',r.location);
@@ -61,7 +61,8 @@ window.SnowlineScreensaver={facts,chooseFact,createScreenAwake,
   function show(){
    if(document.hidden||!dialog.open||!options.length)return;
    const fact=chooseFact(options,last);last=fact;button.replaceChildren();
-   for(const [tag,text] of [['small',fact.label],['strong',fact.value],['span',fact.title],['p',fact.detail]]){const el=document.createElement(tag);el.textContent=text;button.append(el)}
+   const heading=document.createElement('h2');heading.textContent=fact.title;if(fact.state){const state=document.createElement('span');state.className='resort-region';state.textContent=' · '+fact.state;state.title=fact.location||fact.state;heading.append(state)}button.append(heading);
+   for(const [tag,text] of [['strong',fact.value],['small',fact.label],['p',fact.detail]]){if(tag==='p'&&text===fact.location)continue;const el=document.createElement(tag);el.textContent=text;button.append(el)}
    button.hidden=false;button.classList.remove('fact-arrive');void button.offsetWidth;button.classList.add('fact-arrive');button.onclick=()=>{dialog.close();openResort(fact.id,fact.section)};
   }
   show();interval=setInterval(show,12000);

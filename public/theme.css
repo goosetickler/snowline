@@ -120,3 +120,13 @@ select,#location-picker-button,.search-toggle,.favorites-toggle{background:#1036
 .mountain-tool svg{width:24px;height:24px}
 .screensaver-controls>span{margin-right:auto}
 @media(max-width:360px){.mountain-tools{gap:4px}.mountain-tools .mountain-tool{width:40px;height:40px;min-height:40px}}
+
+/* Resort identity leads both highlight and screensaver cards. */
+.today-card h2{font-size:24px;line-height:1.15;margin:0 36px 7px 0;letter-spacing:-.4px}
+.today-card .resort-region,.screensaver-fact .resort-region{font-size:.58em;font-weight:500;color:var(--muted);letter-spacing:0;white-space:nowrap}
+.today-card strong,.today-update strong,.today-opening strong{font-size:25px;line-height:1.1;margin:0 0 5px}
+.today-card small{font-size:12px;margin:0;padding-right:0}
+.screensaver-fact h2{font-size:27px;line-height:1.15;margin:0 0 10px;color:var(--text);letter-spacing:-.4px}
+.screensaver-fact strong{font-size:24px;margin:0 0 8px}
+.screensaver-fact small{font-size:11px}
+@media(max-width:600px){.today-card h2{font-size:22px;margin-bottom:6px}.today-card strong,.today-update strong,.today-opening strong{font-size:24px}.today-card small{font-size:11px}}
