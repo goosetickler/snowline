@@ -1,13 +1,13 @@
 name: Daily resort reports
 on:
   schedule:
-    # 7 AM, 10 AM and 2 PM Pacific. The gate selects PST/PDT triggers.
-    - cron: '0 14 * * *'
-    - cron: '0 15 * * *'
-    - cron: '0 17 * * *'
-    - cron: '0 18 * * *'
-    - cron: '0 21 * * *'
-    - cron: '0 22 * * *'
+    # 7:07 AM, 10:07 AM and 2:07 PM Pacific. The gate selects PST/PDT triggers.
+    - cron: '7 14 * * *'
+    - cron: '7 15 * * *'
+    - cron: '7 17 * * *'
+    - cron: '7 18 * * *'
+    - cron: '7 21 * * *'
+    - cron: '7 22 * * *'
   workflow_dispatch:
   push:
     branches: [main]

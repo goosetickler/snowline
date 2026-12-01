@@ -3,7 +3,7 @@ import fs from 'node:fs';
 import {pathToFileURL} from 'node:url';
 function schedules(now){
  const offset=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',timeZoneName:'shortOffset'}).formatToParts(now).find(p=>p.type==='timeZoneName').value;
- return offset==='GMT-7'?['0 14 * * *','0 17 * * *','0 21 * * *']:['0 15 * * *','0 18 * * *','0 22 * * *'];
+ return offset==='GMT-7'?['7 14 * * *','7 17 * * *','7 21 * * *']:['7 15 * * *','7 18 * * *','7 22 * * *'];
 }
 export function shouldCollect(event,schedule,now=new Date()){
  return (event==='workflow_dispatch'||event==='push')||event==='schedule'&&schedules(now).includes(schedule);
