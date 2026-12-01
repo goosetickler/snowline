@@ -8,7 +8,7 @@
   const reportPlanFresh=!report?.refreshFailed&&now-Date.parse(report?.statusUpdatedAt)>=-300000&&now-Date.parse(report?.statusUpdatedAt)<MAX_REPORT_AGE,plan=reportPlanFresh&&report?.openingDateTba?null:((reportPlanFresh&&report?.nextOpeningDate)||season?.openingDate),plannedFuture=(reportPlanFresh&&report?.nextOpeningDate||season?.openingKind!=='projected')&&plan&&/^\d{4}-\d{2}-\d{2}$/.test(plan)&&plan>new Date(now).toISOString().slice(0,10);
   const dateLabel=plan?new Date(plan+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}):'';
   const result=(state,label,sourceUrl,checkedAt,note='')=>({state,label,sourceUrl,checkedAt,note});
-  const statusAge=now-Date.parse(report?.statusUpdatedAt||report?.updatedAt),statusFresh=statusAge>=-300000&&statusAge<MAX_REPORT_AGE&&!report?.refreshFailed;
+  const statusAge=now-Date.parse(report?.statusUpdatedAt||report?.updatedAt),statusFresh=statusAge>=-300000&&statusAge<(/^season open$/i.test(report?.operatingStatus||'')?172800000:MAX_REPORT_AGE)&&!report?.refreshFailed;
   const raw=statusFresh&&(!report?.statusValidUntil||now<Date.parse(report.statusValidUntil))?String(report?.operatingStatus||'').trim():'';
   if(raw){
    const url=report.statusSourceUrl||report.sourceUrl,date=report.statusUpdatedAt||report.updatedAt;
@@ -16,7 +16,7 @@
    if(/^jib park only$/i.test(raw))return result('limited','Jib park only',url,date,report.operatingStatusNote||'Limited pop-up park; main ski areas are not open.');
    if(/^surface lifts only$/i.test(raw))return result('limited','Beginner terrain only',url,date,report.operatingStatusNote||'Surface lift only; chairlifts are not operating.');
    if(/^hike-only$/i.test(raw))return result('limited','Hike-only · no lifts',url,date,report.operatingStatusNote||'Lift-served skiing is not open.');
-   if(/^season open$/i.test(raw))return result('open','Season open',url,date,'Winter season confirmed; daily lift operations may change.');
+   if(/^season open$/i.test(raw))return result('open',statusAge>=MAX_REPORT_AGE?'Season open · last report':'Season open',url,date,'Winter season confirmed; daily lift operations may change.');
    if(/^open$/i.test(raw))return result(/preview\s+weekend/i.test(report.reportMessage||'')?'preview':'open',/preview\s+weekend/i.test(report.reportMessage||'')?'Preview open':'Open · reported',url,date);
    if(/temporarily\s+closed|on hold|delayed/i.test(raw))return result('temporary-closed','Temporarily closed'+(report.openingDateEstimated&&plannedFuture?' · est. reopen '+dateLabel:''),url,date,report.operatingStatusNote||'');
    if(/pre.?season|not yet open/i.test(raw)||(/closed/i.test(raw)&&plannedFuture))return result('preseason',(report.openingDateTba?'Opening date TBA':report.openingDateEstimated&&plannedFuture?'Estimated opening · '+dateLabel:'Preseason'+(plannedFuture&&dateLabel?' · '+dateLabel:'')),url,date,report.operatingStatusNote||'Opening date is tentative.');

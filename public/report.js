@@ -1,6 +1,6 @@
 // One shared daily snapshot for cards and highlights; source dates are never advanced.
 (()=>{
- const URL='https://raw.githubusercontent.com/goosetickler/snowline/main/public/data/daily-resort-report.json?schema=2',KEY='snowline-daily-v1',TTL=600000;
+ const URL='https://raw.githubusercontent.com/goosetickler/snowline/main/public/data/daily-resort-report.json?schema=2&v=3',KEY='snowline-daily-v1',TTL=600000;
  let data=null,checked=0,pending=null;
  function normalize(value){
   if(!value||!Array.isArray(value.resorts)||!Number.isFinite(Date.parse(value.auditedAt)))throw Error('Invalid daily report');
@@ -56,17 +56,17 @@ function renderStatusPanel(card,id,current){
  if(missing.length){const note=document.createElement('p');note.className='status-coverage';note.textContent='Current stats unavailable: '+missing.join(', ')+'.';contents.push(note)}
  const updates=card.querySelector('[data-resort-updates]'),message=current?.reportMessage?.trim(),age=Date.now()-Date.parse(current?.reportMessageUpdatedAt||current?.updatedAt);
  if(updates){
-  if(message&&message!=='--'&&age>=-300000&&age<86400000){
+  if(message&&message!=='--'&&age>=-300000&&age<172800000){
    const hash=window.SnowlineNotices.fingerprint(message),previous=updates.querySelector('details');
    if(updates.dataset.message!==hash){
     const notice=document.createElement('details');notice.className='terrain terrain-disclosure resort-updates';
     const summary=document.createElement('summary');summary.className='terrain-toggle';const name=document.createElement('span');name.className='notice-heading';name.textContent='Resort Updates';
     const dot=document.createElement('span');dot.className='notification-dot';dot.setAttribute('role','img');dot.setAttribute('aria-label','New unread resort update');dot.title='New unread resort update';dot.hidden=!window.SnowlineNotices.unread(id,message);name.append(dot);
-    const date=document.createElement('time');date.className='notice-date';const rawDate=current.reportMessageUpdatedAt||current.updatedAt;date.dateTime=rawDate;date.textContent=new Date(rawDate).toLocaleString('en-US',{timeZone:configs[id].weather?.timeZone||'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});date.title=(current.reportMessageUpdatedAt?'Update published':'Report updated')+' · Resort local time';date.setAttribute('aria-label',date.title+' '+date.textContent);
+    const date=document.createElement('time');date.className='notice-date';const rawDate=current.reportMessageUpdatedAt||current.updatedAt;date.dateTime=rawDate;date.textContent=(age>=86400000?'Older · ':'')+new Date(rawDate).toLocaleString('en-US',{timeZone:configs[id].weather?.timeZone||'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});date.title=(current.reportMessageUpdatedAt?'Update published':'Report updated')+' · Resort local time';date.setAttribute('aria-label',date.title+' '+date.textContent);
     summary.append(name,date);const body=document.createElement('div');body.className='terrain-body resort-update-body';const p=document.createElement('p');p.textContent=message;body.append(p);notice.append(summary,body);notice.open=previous?.open||false;
     notice.addEventListener('toggle',()=>{if(notice.open){window.SnowlineNotices.markRead(id,message);dot.hidden=true}});updates.replaceChildren(notice);updates.dataset.message=hash;
    }
-   const date=updates.querySelector('time'),rawDate=current.reportMessageUpdatedAt||current.updatedAt;if(date){date.dateTime=rawDate;date.textContent=new Date(rawDate).toLocaleString('en-US',{timeZone:configs[id].weather?.timeZone||'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});date.setAttribute('aria-label',date.title+' '+date.textContent)}
+   const date=updates.querySelector('time'),rawDate=current.reportMessageUpdatedAt||current.updatedAt;if(date){date.dateTime=rawDate;date.textContent=(age>=86400000?'Older · ':'')+new Date(rawDate).toLocaleString('en-US',{timeZone:configs[id].weather?.timeZone||'America/Los_Angeles',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});date.setAttribute('aria-label',date.title+' '+date.textContent)}
    updates.hidden=false;
    const resort=card.querySelector('details.resort');if(resort?.dataset.openUpdates==='true'){const notice=updates.querySelector('details');if(notice){delete resort.dataset.openUpdates;notice.open=true;requestAnimationFrame(()=>{if(notice.isConnected&&notice.open)notice.scrollIntoView({block:'center',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})})}}
   }else{updates.hidden=true;updates.replaceChildren();delete updates.dataset.message}
@@ -81,8 +81,8 @@ function feedback(id,current){
  if(date)return {kind:age>=86400000?'older':'updated',label:(age>=86400000?'Older report · ':current.timestampKind==='checked'?'Checked · ':'Updated · ')+date};
  return {kind:'unavailable',label:configs[id]?.report?.provider==='link'?'View official report':'Report unavailable'};
 }
-function render(){for(const slot of document.querySelectorAll('[data-resort-report]')){const id=slot.dataset.resortReport,card=slot.closest('.resort-card'),current=store.get(id),stamp=current?Date.parse(current.updatedAt):0,age=Date.now()-stamp,snowFresh=current&&age>=-300000&&age<86400000,liftAge=Date.now()-Date.parse(current?.liftsUpdatedAt||current?.updatedAt),liftsFresh=current&&liftAge>=-300000&&liftAge<86400000,liftsUsable=current&&(!current.liftsValidUntil||Date.now()<Date.parse(current.liftsValidUntil))&&liftAge>=-300000&&liftAge<(current?.liftsBasis==='season-closed'?604800000:172800000);
- card.querySelector('[data-new24]').textContent=snowFresh?measure(current.newSnow24In):'—';card.querySelector('[data-new24]').title=current?'Reported at '+current.newSnowLocation:'Reported snowfall unavailable';card.querySelector('[data-new24]').setAttribute('aria-label',(snowFresh?measure(current.newSnow24In):'Unavailable')+' new snow in 24 hours'+(current?' at '+current.newSnowLocation:''));card.querySelector('[data-new24]').nextElementSibling.textContent=current&&current.newSnowLocation==='Mid-Mountain'?'24h · Mid-Mountain':'New snow · 24h';
+function render(){for(const slot of document.querySelectorAll('[data-resort-report]')){const id=slot.dataset.resortReport,card=slot.closest('.resort-card'),current=store.get(id),stamp=current?Date.parse(current.updatedAt):0,age=Date.now()-stamp,snowFresh=current&&age>=-300000&&age<172800000,liftAge=Date.now()-Date.parse(current?.liftsUpdatedAt||current?.updatedAt),liftsFresh=current&&liftAge>=-300000&&liftAge<86400000,liftsUsable=current&&(!current.liftsValidUntil||Date.now()<Date.parse(current.liftsValidUntil))&&liftAge>=-300000&&liftAge<(current?.liftsBasis==='season-closed'?604800000:172800000);
+ card.querySelector('[data-new24]').textContent=snowFresh?measure(current.newSnow24In):'—';card.querySelector('[data-new24]').title=current?'Reported at '+current.newSnowLocation:'Reported snowfall unavailable';card.querySelector('[data-new24]').setAttribute('aria-label',(snowFresh?measure(current.newSnow24In):'Unavailable')+' new snow in 24 hours'+(current?' at '+current.newSnowLocation:''));card.querySelector('[data-new24]').nextElementSibling.textContent=age>=86400000&&snowFresh?'24h snow · last report':current&&current.newSnowLocation==='Mid-Mountain'?'24h · Mid-Mountain':'New snow · 24h';
  card.querySelector('[data-base-depth]').textContent=snowFresh?(current.baseDepthRangeIn?current.baseDepthRangeIn+'″':measure(current.baseDepthIn)):'—';
  card.querySelector('[data-lifts-open]').textContent=liftsUsable&&Number.isInteger(current.liftsOpen)?current.liftsTotal>0?current.liftsOpen+'/'+current.liftsTotal:String(current.liftsOpen):'—';
  card.querySelector('[data-lifts-open]').nextElementSibling.textContent=liftsUsable&&!liftsFresh?'Lifts · last report':current?.liftType==='surface'?'Surface lifts · reported':'Lifts · reported';

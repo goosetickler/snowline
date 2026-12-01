@@ -1,8 +1,9 @@
 name: Daily resort reports
 on:
   schedule:
-    - cron: '30 6 * * *'
-      timezone: 'America/Los_Angeles'
+    # One collection at 6:30 Pacific; the gate skips the other DST trigger.
+    - cron: '30 13 * * *'
+    - cron: '30 14 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -10,7 +11,17 @@ concurrency:
   group: daily-resort-reports
   cancel-in-progress: false
 jobs:
+  schedule:
+    runs-on: ubuntu-latest
+    outputs:
+      run: ${{ steps.gate.outputs.run }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: gate
+        run: node scripts/daily-schedule.mjs >> "$GITHUB_OUTPUT"
   collect:
+    needs: schedule
+    if: needs.schedule.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:
@@ -24,7 +35,7 @@ jobs:
       - name: Capture official sources
         run: python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures"
       - name: Check report frontend
-        run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs
+        run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs tests/daily-schedule.test.mjs tests/retained-reports.test.mjs
       - name: Parse and validate daily report
         env:
           CAPTURE_MANIFEST: ${{ runner.temp }}/snowline-captures/manifest.json
