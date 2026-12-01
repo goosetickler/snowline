@@ -4,9 +4,9 @@ function facts(resorts,now=Date.now()){
  const cards=[];for(const r of resorts){let report,weather;try{report=JSON.parse(localStorage.getItem('snowline-report-v9-'+r.id));weather=JSON.parse(localStorage.getItem('snowline-weather-v2-'+r.id))}catch{}
  const age=now-Date.parse(report?.updatedAt),fresh=Number.isFinite(age)&&age>=-300000&&age<86400000&&!report?.refreshFailed;
  const add=(kind,label,value,detail,section)=>cards.push({id:r.id,title:r.name,kind,label,value,detail:detail||r.location,section});
- if(fresh&&report.newSnow24In>=0)add('snow','Fresh snow · 24H',report.newSnow24In+'″ new snow',r.location);
- if(fresh&&report.baseDepthIn>0)add('base','Base depth',(report.baseDepthRangeIn||report.baseDepthIn)+'″ base',r.location);
- const liftAge=now-Date.parse(report?.liftsUpdatedAt||report?.updatedAt);if(fresh&&liftAge<86400000&&liftAge>=-300000&&Number.isInteger(report.liftsOpen))add('lifts','Lifts · latest report',report.liftsOpen+(report.liftsTotal>0?' of '+report.liftsTotal:'')+' lifts',r.location);
+ if(fresh&&Number.isFinite(report.newSnow24In)&&report.newSnow24In>=0)add('snow','Fresh snow · 24H',report.newSnow24In+'″ new snow',r.location);
+ if(fresh&&Number.isFinite(report.baseDepthIn)&&report.baseDepthIn>0)add('base','Base depth',(report.baseDepthRangeIn||report.baseDepthIn)+'″ base',r.location);
+ const liftAge=now-Date.parse(report?.liftsUpdatedAt||report?.updatedAt);if(fresh&&liftAge<86400000&&liftAge>=-300000&&Number.isInteger(report.liftsOpen)&&report.liftsOpen>=0)add('lifts','Lifts · latest report',report.liftsOpen+(report.liftsTotal>0?' of '+report.liftsTotal:'')+' lifts',r.location);
  const message=report?.reportMessage?.trim(),messageAge=now-Date.parse(report?.reportMessageUpdatedAt||report?.updatedAt);
  if(!report?.refreshFailed&&message&&message!=='--'&&messageAge>=-300000&&messageAge<86400000)add('update','Resort update','Mountain news',message.length>150?message.slice(0,147)+'…':message,'updates');
  const hours=report?.operatingHours,hoursAge=now-Date.parse(hours?.checkedAt);if(hours?.label&&hoursAge>=-300000&&hoursAge<(hours.scheduleOnly&&hours.timestampKind==='reviewed'&&hours.validUntil?7*86400000:86400000)&&(!hours.validUntil||now<Date.parse(hours.validUntil)))add('hours','Scheduled lift hours',hours.label,'Resort local time · '+r.location);
