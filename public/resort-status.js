@@ -2,7 +2,9 @@
 (()=>{
  const MAX_REPORT_AGE=86400000;
  function resolve(config,report,now=Date.now()){
-  const season=config.seasonStatus,age=now-Date.parse(report?.updatedAt),fresh=age>=-300000&&age<MAX_REPORT_AGE;
+  const snapshot=report?.snapshotStatus,snapshotAge=now-Date.parse(snapshot?.checkedAt);
+ if(snapshot&&!report?.refreshFailed&&snapshotAge>=-300000&&snapshotAge<MAX_REPORT_AGE&&['open','preview','limited','temporary-closed','preseason','season-closed','closed'].includes(snapshot.state))return {...snapshot};
+ const season=config.seasonStatus,age=now-Date.parse(report?.updatedAt),fresh=age>=-300000&&age<MAX_REPORT_AGE;
   const reportPlanFresh=!report?.refreshFailed&&now-Date.parse(report?.statusUpdatedAt)>=-300000&&now-Date.parse(report?.statusUpdatedAt)<MAX_REPORT_AGE,plan=reportPlanFresh&&report?.openingDateTba?null:((reportPlanFresh&&report?.nextOpeningDate)||season?.openingDate),plannedFuture=(reportPlanFresh&&report?.nextOpeningDate||season?.openingKind!=='projected')&&plan&&/^\d{4}-\d{2}-\d{2}$/.test(plan)&&plan>new Date(now).toISOString().slice(0,10);
   const dateLabel=plan?new Date(plan+'T12:00:00Z').toLocaleDateString('en-US',{month:'short',day:'numeric',timeZone:'UTC'}):'';
   const result=(state,label,sourceUrl,checkedAt,note='')=>({state,label,sourceUrl,checkedAt,note});

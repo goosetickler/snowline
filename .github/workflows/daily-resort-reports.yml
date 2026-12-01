@@ -1,8 +1,8 @@
 name: Daily resort reports
 on:
   schedule:
-    # 13:23 UTC = 5:23 a.m. Pacific standard / 6:23 a.m. daylight time.
-    - cron: '23 13 * * *'
+    - cron: '30 6 * * *'
+      timezone: 'America/Los_Angeles'
   workflow_dispatch:
 permissions:
   contents: write
@@ -23,6 +23,8 @@ jobs:
           python-version: '3.x'
       - name: Capture official sources
         run: python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures"
+      - name: Check report frontend
+        run: node --test tests/daily-snapshot.test.mjs
       - name: Parse and validate daily report
         env:
           CAPTURE_MANIFEST: ${{ runner.temp }}/snowline-captures/manifest.json
