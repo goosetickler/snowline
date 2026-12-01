@@ -68,3 +68,9 @@ button.name-icon{border:0;background:transparent;padding:0;font:inherit;cursor:p
 
 /* One shared report line switches between progress and the source timestamp. */
 .resort-report{flex-wrap:nowrap;min-width:0}.resort-report .report-check-state{min-width:0;font-size:14px;line-height:1.4;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.resort-report .report-refresh{flex-shrink:0;margin-left:auto}.report-check-state[data-state=checking]{text-decoration:none}.report-check-state[data-state=older]{color:var(--muted)}
+
+/* Keep rotating screensaver reports anchored above the device safe area. */
+.screensaver-dialog:not([data-playing=true]) .screensaver-fact{bottom:calc(22px + env(safe-area-inset-bottom));box-sizing:border-box;min-height:174px;max-height:40dvh;overflow:auto}
+.screensaver-dialog .screensaver-fact.fact-arrive{animation:screensaver-report-in .65s ease-out both}
+@keyframes screensaver-report-in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.screensaver-dialog .screensaver-fact.fact-arrive{animation:none}}
