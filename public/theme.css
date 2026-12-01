@@ -102,3 +102,15 @@ select,#location-picker-button,.search-toggle,.favorites-toggle{background:#1036
 .location-dialog>.location-header{flex-shrink:0}
 .location-dialog>.location-content{flex:1;min-height:0;max-height:none;overflow-y:auto;padding-bottom:22px}
 .location-dialog>.location-nav{position:static;inset:auto;flex-shrink:0;width:100%;margin:0}
+
+/* Favorites and country choices share one compact row below search. */
+.location-filter-row{display:grid;grid-template-columns:max-content .65fr .85fr 1.1fr;gap:6px;align-items:stretch;margin:12px 0 16px}
+.location-filter-row button{display:flex;align-items:center;justify-content:center;gap:4px;min-width:0;min-height:44px;margin:0;padding:8px 6px;white-space:nowrap;font-size:14px;line-height:1.15}
+.location-filter-row .location-favorites{gap:4px;padding-inline:8px}
+.location-filter-row .location-favorites>span{font-size:20px}
+@media(max-width:360px){
+ .location-filter-row button{font-size:12px;padding-inline:5px}
+ .location-filter-row .location-favorites{gap:3px;padding-inline:6px}
+ .location-filter-row .location-favorites>span{font-size:18px}
+ .location-filter-row [data-country]>span{display:none}
+}
