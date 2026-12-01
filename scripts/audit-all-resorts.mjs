@@ -2,12 +2,13 @@
 // Usage: node scripts/audit-all-resorts.mjs <capture-manifest.json> <audit-output.json>
 import fs from 'node:fs';import vm from 'node:vm';
 const manifest=JSON.parse(fs.readFileSync(process.argv[2])),config=JSON.parse(fs.readFileSync('config/resort-services.json')),warnings=[];
+const previousPath='public/data/daily-resort-report.json',previousById=new Map(fs.existsSync(previousPath)?JSON.parse(fs.readFileSync(previousPath)).resorts.map(r=>[r.id,r]):[]);
 const ctx={SERVICE_CONFIG:config,Intl,Date,URL,Request,Response,AbortSignal,json:(d,status=200)=>Response.json(d,{status}),console:{warn:(...v)=>warnings.push(v.join(' '))},fetch:async url=>{const capture=manifest.urls[String(url)];return capture?.file?new Response(fs.readFileSync(capture.file),{status:200}):new Response('',{status:503})}};
 vm.runInNewContext(fs.readFileSync('worker/report-adapters.js','utf8')+'\n'+fs.readFileSync('worker/services.js','utf8')+'\n'+fs.readFileSync('public/resort-status.js','utf8')+';globalThis.service=resortServices',ctx);
 const directory=JSON.parse(fs.readFileSync('public/resorts.json')).resorts,records=[];
 for(const item of manifest.items){const c=config.resorts[item.id],r=await ctx.service.handle(new Request('https://audit.example/api/resorts/'+item.id+'/report'),{waitUntil:p=>p.catch(()=>{})}),report=await r.json(),state=ctx.SnowlineStatus.resolve(c,report),resort=directory.find(r=>r.id===item.id),age=Date.now()-Date.parse(report.updatedAt),capture=manifest.urls[item.reportUrl];
 const snowFresh=Number.isFinite(age)&&age>=-300000&&age<86400000;const gaps=[];if(!snowFresh||report.baseDepthIn==null&&!report.baseDepthRangeIn)gaps.push('No current accepted base depth');if(!snowFresh||report.newSnow24In==null)gaps.push('No current accepted 24-hour snowfall');if(report.liftsOpen==null)gaps.push(c.report.provider==='link'?'No connected lift collector':'No accepted daily lift count in this capture');if(state.state==='unknown'||state.state==='projected')gaps.push('Operating status unconfirmed');if(!report.operatingHours?.label)gaps.push('No verified lift operating hours');if(capture?.error)gaps.push('Official source request failed');if(Number.isFinite(age)&&age>=86400000)gaps.push('Snow/report observation older than 24 hours');
-let cameraCatalog=null;
+let cameraCatalog=previousById.get(item.id)?.cameraCatalog||null;
 if(process.env.SNOWLINE_COLLECT_CAMERAS==='1'&&c.cameras){
  const response=await ctx.service.handle(new Request('https://audit.example/api/resorts/'+item.id+'/cameras'),{waitUntil:p=>p.catch(()=>{})});
  const value=await response.json();cameraCatalog={...value,resortId:item.id,checkedAt:manifest.capturedAt,fallbackUrl:c.cameras.fallbackUrl,cameras:Array.isArray(value.cameras)?value.cameras:[]};

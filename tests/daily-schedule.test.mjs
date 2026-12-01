@@ -1,10 +1,13 @@
 import test from 'node:test';import assert from 'node:assert/strict';
-import {shouldCollect} from '../scripts/daily-schedule.mjs';
-test('exactly one UTC trigger collects at 7:00 Pacific in winter and summer',()=>{
- for(const [date,expected] of [['2026-12-01T15:00:00Z','0 15 * * *'],['2027-06-01T14:00:00Z','0 14 * * *']]){
-  const matches=['0 14 * * *','0 15 * * *'].filter(s=>shouldCollect('schedule',s,new Date(date)));
-  assert.deepEqual(matches,[expected]);
+import {shouldCollect,collectCameras} from '../scripts/daily-schedule.mjs';
+const triggers=[14,15,17,18,21,22].map(h=>'0 '+h+' * * *');
+test('three report collections and one camera collection per Pacific day, including DST',()=>{
+ for(const [date,hours]of [['2026-12-01T15:00:00Z',[15,18,22]],['2027-06-01T14:00:00Z',[14,17,21]]]){
+  const now=new Date(date),expected=hours.map(h=>'0 '+h+' * * *');
+  assert.deepEqual(triggers.filter(s=>shouldCollect('schedule',s,now)),expected);
+  assert.deepEqual(triggers.filter(s=>collectCameras('schedule',s,now)),[expected[0]]);
  }
  assert.equal(shouldCollect('workflow_dispatch',null),true);
+ assert.equal(collectCameras('workflow_dispatch',null),true);
  assert.equal(shouldCollect('push',null),false);
 });

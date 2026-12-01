@@ -1,9 +1,13 @@
 name: Daily resort reports
 on:
   schedule:
-    # One collection at 7:00 Pacific; the gate skips the other DST trigger.
+    # 7 AM, 10 AM and 2 PM Pacific. The gate selects PST/PDT triggers.
     - cron: '0 14 * * *'
     - cron: '0 15 * * *'
+    - cron: '0 17 * * *'
+    - cron: '0 18 * * *'
+    - cron: '0 21 * * *'
+    - cron: '0 22 * * *'
   workflow_dispatch:
 permissions:
   contents: write
@@ -15,6 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       run: ${{ steps.gate.outputs.run }}
+      cameras: ${{ steps.gate.outputs.cameras }}
     steps:
       - uses: actions/checkout@v4
       - id: gate
@@ -24,6 +29,8 @@ jobs:
     if: needs.schedule.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
+    env:
+      SNOWLINE_COLLECT_CAMERAS: ${{ needs.schedule.outputs.cameras }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,13 +40,15 @@ jobs:
         with:
           python-version: '3.x'
       - name: Capture official sources
-        run: python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures"
+        run: |
+          args=()
+          if [ "$SNOWLINE_COLLECT_CAMERAS" != "1" ]; then args+=(--reports-only); fi
+          python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures" "${args[@]}"
       - name: Check report frontend
         run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs tests/daily-schedule.test.mjs tests/retained-reports.test.mjs
       - name: Parse and validate daily report
         env:
           CAPTURE_MANIFEST: ${{ runner.temp }}/snowline-captures/manifest.json
-          SNOWLINE_COLLECT_CAMERAS: '1'
         run: |
           node scripts/audit-all-resorts.mjs "$CAPTURE_MANIFEST" "$RUNNER_TEMP/daily-resort-report.json"
           node --input-type=module <<'JS'

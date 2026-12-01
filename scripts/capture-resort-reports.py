@@ -1,6 +1,6 @@
 """Capture official report inputs for repeatable lift/status audits."""
 import argparse,concurrent.futures,datetime,hashlib,json,pathlib,threading,urllib.request,urllib.parse,re,html
-parser=argparse.ArgumentParser();parser.add_argument('--output-dir',required=True);parser.add_argument('--reuse',action='store_true',help='Reuse captured URLs when adding camera discovery inputs');parser.add_argument('--ids',nargs='+',help='Limit capture to exact resort IDs');args=parser.parse_args();out=pathlib.Path(args.output_dir);out.mkdir(parents=True,exist_ok=True)
+parser=argparse.ArgumentParser();parser.add_argument('--output-dir',required=True);parser.add_argument('--reuse',action='store_true',help='Reuse captured URLs when adding camera discovery inputs');parser.add_argument('--reports-only',action='store_true',help='Skip daily camera discovery on later report runs');parser.add_argument('--ids',nargs='+',help='Limit capture to exact resort IDs');args=parser.parse_args();out=pathlib.Path(args.output_dir);out.mkdir(parents=True,exist_ok=True)
 config=json.loads(pathlib.Path('config/resort-services.json').read_text())['resorts'];items=[];urls=set()
 if args.ids:
  unknown=set(args.ids)-set(config)
@@ -8,7 +8,7 @@ if args.ids:
  config={id:config[id] for id in dict.fromkeys(args.ids)}
 for id,c in config.items():
  r=c['report'];primary=r.get('feedUrl') or ('https://mtnpowder.com/feed/' if r['provider']=='mtnpowder' else r['sourceUrl']);items.append({'id':id,'name':c['name'],'reportUrl':primary})
- for u in [primary,r['sourceUrl'],r.get('liftsUrl'),r.get('liftsFeedUrl'),r.get('snowUrl'),r.get('activityUrl'),r.get('hoursUrl'),r.get('statusNotice',{}).get('sourceUrl'),c.get('cameras',{}).get('catalogUrl'),c.get('cameras',{}).get('catalogDataUrl')]:
+ for u in [primary,r['sourceUrl'],r.get('liftsUrl'),r.get('liftsFeedUrl'),r.get('snowUrl'),r.get('activityUrl'),r.get('hoursUrl'),r.get('statusNotice',{}).get('sourceUrl'),None if args.reports_only else c.get('cameras',{}).get('catalogUrl'),None if args.reports_only else c.get('cameras',{}).get('catalogDataUrl')]:
   if u:urls.add(u)
 locks={urllib.parse.urlsplit(u).netloc:threading.Semaphore(2) for u in urls}
 previous=json.loads((out/'manifest.json').read_text())['urls'] if args.reuse and (out/'manifest.json').exists() else {}
@@ -28,7 +28,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
   if (i+1)%15==0:print('Captured',i+1,'/',len(urls),flush=True)
 # Match the production camera parser's bounded, same-origin child-page discovery.
 children=set()
-for c in config.values():
+for c in ([] if args.reports_only else config.values()):
  camera=c.get('cameras',{});url=camera.get('catalogUrl');record=results.get(url,{})
  if not record.get('file'):continue
  body=pathlib.Path(record['file']).read_text(errors='replace');origin=urllib.parse.urlsplit(url)
