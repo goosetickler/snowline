@@ -29,10 +29,14 @@ test('static roads and configured cameras work without nonexistent API requests'
  assert.equal(api.roads('resort').live,false);assert.equal(api.roads('resort').sourceUrl,'https://quickmap.dot.ca.gov/');
  assert.equal((await api.cameras('resort')).cameras[0].provider,'embed');
 });
-test('the canonical and Pages entries load the adapter before weather',()=>{
- for(const path of ['public/index.html','index.html']){
-  const html=fs.readFileSync(path,'utf8');assert.ok(html.indexOf('static-services.js')<html.indexOf('weather.js'));assert.ok(html.includes('weather.js?v=pages-1'));
- }
+test('Pages redirects to canonical entry, which loads the adapter before weather',()=>{
+ const entry=fs.readFileSync('index.html','utf8');
+ assert.ok(entry.includes('location.replace("./public/index.html"+location.search+location.hash)'));
+ assert.ok(entry.includes('href="./public/index.html"'));
+ const html=fs.readFileSync('public/index.html','utf8');
+ const adapter=html.indexOf('static-services.js'),weather=html.indexOf('weather.js');
+ assert.ok(adapter>=0 && weather>adapter);
+ assert.ok(html.includes('weather.js?v=pages-1'));
 });
 
 test('Pages restores discovered YouTube cameras from the shared daily snapshot',async()=>{
