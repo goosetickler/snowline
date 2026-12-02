@@ -2,9 +2,9 @@ name: Daily resort reports
 on:
   schedule:
     # Fixed UTC; winter Pacific times 7:17, 10:37, 14:47.
-    - cron: '17 15 * * *'
-    - cron: '37 18 * * *'
-    - cron: '47 22 * * *'
+    - cron: '17 15 * * 0-6'
+    - cron: '37 18 * * 0-6'
+    - cron: '47 22 * * 0-6'
   workflow_dispatch:
 permissions:
   contents: write
@@ -16,7 +16,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      SNOWLINE_COLLECT_CAMERAS: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 15 * * *') && '1' || '0' }}
+      SNOWLINE_COLLECT_CAMERAS: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 15 * * 0-6') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
