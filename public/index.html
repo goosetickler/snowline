@@ -105,12 +105,14 @@ function saveFilters(){try{localStorage.setItem(PREFS_KEY,JSON.stringify({pass:$
 function setSearch(open,focus=false){$('search-row').hidden=true;$('search-toggle').setAttribute('aria-expanded',String(open));$('search-toggle').setAttribute('aria-label',open?'Close search':'Search resorts');}
 let locationPicker;
 function populateRegions(preferred=$('region').value){const select=$('region');select.replaceChildren();const add=(value,label,title)=>{const o=document.createElement('option');o.value=value;o.textContent=label;if(title)o.title=title;select.append(o)};add('all','North America');const pool=resorts.filter(r=>window.SnowlineUI.supported(r,window.RESORT_SERVICES.resorts)&&($('pass').value==='all'||r.passName===$('pass').value));for(const country of ['United States','Canada'])if(pool.some(r=>r.country===country))add(country,country);for(const region of window.SnowlineUI.regionOptions(resorts,window.RESORT_SERVICES.resorts,$('pass').value))add(region.value,region.label,region.supportedCount?`${region.supportedCount} supported resort${region.supportedCount===1?'':'s'}`:null);select.value=[...select.options].some(o=>o.value===preferred)?preferred:'all';locationPicker?.sync()}
-function restoreFilters(){
- let pref;try{pref=JSON.parse(localStorage.getItem(PREFS_KEY))}catch{}
- $('pass').value=['Ikon','Epic'].includes(pref?.pass)?pref.pass:'all';populateRegions(pref?.region||'all');tab=pref?.tab==='saved'?'saved':'all';
- selectedResortId=null;
- selectionChosen=pref?.chosen===true&&($('region').value===pref.region||Boolean(selectedResortId));$('search').value='';setSearch(false);syncTabs();
+function resetToToday(){
+ $('pass').value='all';populateRegions('all');tab='all';
+ selectedResortId=null;openId=null;selectionChosen=false;shownCount=12;
+ $('search').value='';setSearch(false);syncTabs();
+ setView('today');window.SnowlineToday.load(resorts,[...saved],openHighlight);
 }
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+window.addEventListener('pageshow',event=>{if(event.persisted&&resorts.length)resetToToday()});
 
 function closeSearch(){setSearch(false);$('search').value='';saveFilters();draw();$('search-toggle').focus()}
 $('favorites-toggle').addEventListener('click',()=>{tab=tab==='saved'?'all':'saved';openId=null;syncTabs();saveFilters();draw()});
@@ -144,10 +146,7 @@ locationPicker=window.createLocationPicker({
  onChoose:(value,{favoritesOnly})=>{$('region').value=value;$('search').value='';openId=null;selectedResortId=null;selectionChosen=true;shownCount=12;setView(favoritesOnly?'favorites':'resorts');saveFilters()}
 });
 fetch('./resorts.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{
- resorts=data.resorts.filter(window.SnowlineUI.eligible);migrateFavorites();if(FEATURED_RESORTS_ENABLED)hero();restoreFilters();
- if(location.hash==='#mammoth'){openHighlight('ikon-ca-mammoth-mountain');return}
- setView('today');
- if(currentView==='today')window.SnowlineToday.load(resorts,[...saved],openHighlight);
+ resorts=data.resorts.filter(window.SnowlineUI.eligible);migrateFavorites();if(FEATURED_RESORTS_ENABLED)hero();resetToToday();
 }).catch(()=>{toast('Could not load resorts. Please refresh to try again.');$('today-highlights').textContent='Could not load mountains. Please refresh to try again.'});
 
 </script>
