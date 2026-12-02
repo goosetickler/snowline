@@ -1,41 +1,22 @@
 name: Daily resort reports
 on:
   schedule:
-    # 7:07 AM, 10:07 AM and 2:07 PM Pacific. The gate selects PST/PDT triggers.
-    - cron: '7 14 * * *'
-    - cron: '7 15 * * *'
-    - cron: '7 17 * * *'
-    - cron: '7 18 * * *'
-    - cron: '7 21 * * *'
-    - cron: '7 22 * * *'
+    # Fixed UTC; winter Pacific times 7:17, 10:37, 14:47.
+    - cron: '17 15 * * *'
+    - cron: '37 18 * * *'
+    - cron: '47 22 * * *'
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - '.github/workflows/daily-resort-reports.yml'
-      - 'scripts/daily-schedule.mjs'
 permissions:
   contents: write
 concurrency:
   group: daily-resort-reports
   cancel-in-progress: false
 jobs:
-  schedule:
-    runs-on: ubuntu-latest
-    outputs:
-      run: ${{ steps.gate.outputs.run }}
-      cameras: ${{ steps.gate.outputs.cameras }}
-    steps:
-      - uses: actions/checkout@v4
-      - id: gate
-        run: node scripts/daily-schedule.mjs >> "$GITHUB_OUTPUT"
   collect:
-    needs: schedule
-    if: needs.schedule.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     env:
-      SNOWLINE_COLLECT_CAMERAS: ${{ needs.schedule.outputs.cameras }}
+      SNOWLINE_COLLECT_CAMERAS: ${{ (github.event_name == 'workflow_dispatch' || github.event.schedule == '17 15 * * *') && '1' || '0' }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -50,7 +31,7 @@ jobs:
           if [ "$SNOWLINE_COLLECT_CAMERAS" != "1" ]; then args+=(--reports-only); fi
           python scripts/capture-resort-reports.py --output-dir "${{ runner.temp }}/snowline-captures" "${args[@]}"
       - name: Check report frontend
-        run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs tests/daily-schedule.test.mjs tests/retained-reports.test.mjs
+        run: node --test tests/daily-snapshot.test.mjs tests/static-services.test.mjs tests/retained-reports.test.mjs
       - name: Parse and validate daily report
         env:
           CAPTURE_MANIFEST: ${{ runner.temp }}/snowline-captures/manifest.json
