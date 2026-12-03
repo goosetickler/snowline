@@ -1,6 +1,6 @@
 /* Lightweight directory filters and external directions. No location is requested. */
 (()=>{
- const eligible=r=>['Ikon','Epic'].includes(r.passName)&&['United States','Canada'].includes(r.country)&&/^[A-Z]{2}$/.test(r.state||'');
+ const eligible=r=>(['Ikon','Epic'].includes(r.passName)||(r.custom===true&&r.passName==='Independent'))&&['United States','Canada'].includes(r.country)&&/^[A-Z]{2}$/.test(r.state||'');
  const supported=(r,services)=>eligible(r)&&Boolean(services?.[r.id]?.weather);
  function regionOptions(resorts,services,pass='all'){
   const grouped=new Map();

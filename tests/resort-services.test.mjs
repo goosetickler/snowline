@@ -37,7 +37,7 @@ test('Vail embedded JSON parser handles braces in strings and newer duplicate pa
 });
 test('Supported resort configurations use unique weather points and correct provider assignments',()=>{
  const config=JSON.parse(fs.readFileSync('config/resort-services.json')).resorts;
- assert.equal(Object.keys(config).length,104);
+ assert.equal(Object.keys(config).length,105);
  assert.ok(new Set(Object.values(config).map(c=>c.weather.coordinates.join(','))).size>=100);
  for(const c of Object.values(config)){assert.ok(['noaa','eccc'].includes(c.weather.provider));assert.ok(c.weather.coordinates.every(Number.isFinite));assert.ok(c.roads.sourceUrl?.startsWith('https://')||c.roads.routes?.length);assert.ok(c.cameras.fallbackUrl.startsWith('https://'));}
  assert.equal(config['epic-ca-heavenly'].report.provider,'vail-page');assert.equal(config['ikon-ca-june-mountain'].report.feedName,'June Mountain');assert.equal(config['ikon-ca-sierra-at-tahoe'].report.provider,'sierra-page');
@@ -84,8 +84,8 @@ test('snow intensity follows explicit forecast wording, not probability',()=>{
 });
 test('Pacific Northwest resorts have isolated terrain, weather, cameras and official road sources',()=>{
  const all=JSON.parse(fs.readFileSync('public/resorts.json')).resorts,config=JSON.parse(fs.readFileSync('config/resort-services.json')).resorts;
- const pnw=all.filter(r=>['OR','WA'].includes(r.state));assert.equal(pnw.length,5);
- for(const r of pnw){assert.ok(r.site&&r.cam&&r.trailMap);const c=config[r.id];assert.ok(c.weather.endpoints.forecast);assert.ok(c.cameras.cameras.length>=2);assert.ok(c.roads.sourceUrl.startsWith('https://'));assert.ok(c.report.sourceUrl);const g=JSON.parse(fs.readFileSync('public/'+r.map.data.replace('./','')));assert.ok(g.features.length>20);assert.equal(r.terrain.runs+r.terrain.lifts,g.features.length);}
+ const pnw=all.filter(r=>['OR','WA'].includes(r.state));assert.equal(pnw.length,6);
+ for(const r of pnw){assert.ok(r.site&&r.cam&&r.trailMap);const c=config[r.id];assert.ok(c.weather.endpoints.forecast);assert.ok(c.cameras.cameras.length>=2);assert.ok(c.roads.sourceUrl.startsWith('https://'));assert.ok(c.report.sourceUrl);if(!r.map){assert.equal(r.custom,true);assert.equal(c.availability.terrain,'official-map');continue}const g=JSON.parse(fs.readFileSync('public/'+r.map.data.replace('./','')));assert.ok(g.features.length>20);assert.equal(r.terrain.runs+r.terrain.lifts,g.features.length);}
  const summit=JSON.parse(fs.readFileSync('public/data/maps/the-summit-at-snoqualmie.geojson')),alpental=JSON.parse(fs.readFileSync('public/data/maps/alpental.geojson'));const ids=new Set(summit.features.map(f=>f.properties.id));assert.equal(alpental.features.filter(f=>ids.has(f.properties.id)).length,0,'Alpental must not be counted in both resort maps');
  assert.equal(config['ikon-wa-crystal-mountain'].roads.passName,'Crystal to Greenwater SR 410');
 });
@@ -100,7 +100,7 @@ test('TripCheck parsing keeps only Century Drive details and source timestamps',
 });
 test('region choices follow pass membership and count enabled resorts',()=>{
  const context=vm.createContext({window:{},URL,Map,Set});vm.runInContext(fs.readFileSync('public/resort-ui.js','utf8'),context);const ui=context.window.SnowlineUI,resorts=JSON.parse(fs.readFileSync('public/resorts.json')).resorts,services=JSON.parse(fs.readFileSync('config/resort-services.json')).resorts;
- const all=ui.regionOptions(resorts,services);assert.equal(resorts.filter(r=>ui.supported(r,services)).length,104);assert.equal(all.reduce((n,r)=>n+r.supportedCount,0),104);assert.ok(all.some(r=>r.country==='Canada'));assert.equal(all.find(r=>r.value==='CA').label,'California (10)');assert.equal(all.find(r=>r.value==='OR').label,'Oregon (1)');assert.equal(all.find(r=>r.value==='WA').label,'Washington (4)');
+ const all=ui.regionOptions(resorts,services);assert.equal(resorts.filter(r=>ui.supported(r,services)).length,105);assert.equal(all.reduce((n,r)=>n+r.supportedCount,0),105);assert.ok(all.some(r=>r.country==='Canada'));assert.equal(all.find(r=>r.value==='CA').label,'California (10)');assert.equal(all.find(r=>r.value==='OR').label,'Oregon (2)');assert.equal(all.find(r=>r.value==='WA').label,'Washington (4)');
  const epic=ui.regionOptions(resorts,services,'Epic');assert.ok(!epic.some(r=>r.value==='OR'));assert.equal(epic.find(r=>r.value==='CA').supportedCount,3);assert.equal(epic.find(r=>r.value==='WA').supportedCount,1);
  assert.ok(all.every(g=>resorts.some(r=>r.state===g.value&&ui.eligible(r))));assert.equal(ui.eligible({passName:'Other',country:'United States',state:'TX'}),false);
  assert.ok(epic.every(g=>resorts.some(r=>r.state===g.value&&r.passName==='Epic')));assert.ok(epic.some(r=>r.value==='CO'));assert.ok(epic.some(r=>r.value==='BC'));const fictional={...resorts.find(r=>r.state==='OR'),id:'new-resort',state:'ZZ',location:'Unsupported region'};assert.ok(!ui.regionOptions([fictional],services).length);assert.equal(ui.regionOptions([fictional],{...services,'new-resort':{weather:{}}})[0].value,'ZZ');

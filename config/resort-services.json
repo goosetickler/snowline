@@ -14,7 +14,7 @@
           -118.25,
           38.05
         ],
-        "coverage": "US-395 near Bishop\u2013Lee Vining and SR-203 resort access. Highway notices cover the broader Caltrans region.",
+        "coverage": "US-395 near Bishop–Lee Vining and SR-203 resort access. Highway notices cover the broader Caltrans region.",
         "routes": [
           {
             "id": "US-395",
@@ -98,42 +98,42 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-07T08:00:00Z",
           "sourceUrl": "https://www.bigbearmountainresort.com/hours",
-          "label": "Published ski schedule \u00b7 Date-specific November/December chairlift calendar",
+          "label": "Published ski schedule · Date-specific November/December chairlift calendar",
           "segments": [
             {
               "validFrom": "2026-11-30T08:00:00+00:00",
               "validUntil": "2026-12-01T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-11-30"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-11-30"
             },
             {
               "validFrom": "2026-12-01T08:00:00+00:00",
               "validUntil": "2026-12-02T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-01"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-01"
             },
             {
               "validFrom": "2026-12-02T08:00:00+00:00",
               "validUntil": "2026-12-03T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-02"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-02"
             },
             {
               "validFrom": "2026-12-03T08:00:00+00:00",
               "validUntil": "2026-12-04T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-03"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-03"
             },
             {
               "validFrom": "2026-12-04T08:00:00+00:00",
               "validUntil": "2026-12-05T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-04"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-04"
             },
             {
               "validFrom": "2026-12-05T08:00:00+00:00",
               "validUntil": "2026-12-06T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-05"
+              "label": "Published ski schedule · 8:30 AM–4 PM · 2026-12-05"
             },
             {
               "validFrom": "2026-12-06T08:00:00+00:00",
               "validUntil": "2026-12-07T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-06"
+              "label": "Published ski schedule · 8:30 AM–4 PM · 2026-12-06"
             }
           ]
         }
@@ -223,42 +223,42 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-07T08:00:00Z",
           "sourceUrl": "https://www.bigbearmountainresort.com/hours",
-          "label": "Published ski schedule \u00b7 Date-specific November/December chairlift calendar",
+          "label": "Published ski schedule · Date-specific November/December chairlift calendar",
           "segments": [
             {
               "validFrom": "2026-11-30T08:00:00+00:00",
               "validUntil": "2026-12-01T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-11-30"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-11-30"
             },
             {
               "validFrom": "2026-12-01T08:00:00+00:00",
               "validUntil": "2026-12-02T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 Closed \u00b7 2026-12-01"
+              "label": "Published ski schedule · Closed · 2026-12-01"
             },
             {
               "validFrom": "2026-12-02T08:00:00+00:00",
               "validUntil": "2026-12-03T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 Closed \u00b7 2026-12-02"
+              "label": "Published ski schedule · Closed · 2026-12-02"
             },
             {
               "validFrom": "2026-12-03T08:00:00+00:00",
               "validUntil": "2026-12-04T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-03"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-03"
             },
             {
               "validFrom": "2026-12-04T08:00:00+00:00",
               "validUntil": "2026-12-05T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 9 AM\u20134 PM \u00b7 2026-12-04"
+              "label": "Published ski schedule · 9 AM–4 PM · 2026-12-04"
             },
             {
               "validFrom": "2026-12-05T08:00:00+00:00",
               "validUntil": "2026-12-06T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-05"
+              "label": "Published ski schedule · 8:30 AM–4 PM · 2026-12-05"
             },
             {
               "validFrom": "2026-12-06T08:00:00+00:00",
               "validUntil": "2026-12-07T08:00:00+00:00",
-              "label": "Published ski schedule \u00b7 8:30 AM\u20134 PM \u00b7 2026-12-06"
+              "label": "Published ski schedule · 8:30 AM–4 PM · 2026-12-06"
             }
           ]
         }
@@ -350,7 +350,7 @@
           "closureUntil": "2026-12-04T08:00:00Z",
           "confirmPattern": "Chairlift Hours for December 2026.{0,850}1 Valley Closed.{0,350}2 Valley Closed.{0,350}3 Valley Closed.{0,350}4 Valley 9AM-4PM",
           "overrideStatus": true,
-          "note": "Official calendar: Snow Valley closed Nov30\u2013Dec3; next scheduled operation Dec4,9 AM\u20134 PM. Weather/operations may change."
+          "note": "Official calendar: Snow Valley closed Nov30–Dec3; next scheduled operation Dec4,9 AM–4 PM. Weather/operations may change."
         },
         "hoursUrl": "https://www.bigbearmountainresort.com/hours",
         "hoursSchedule": {
@@ -358,7 +358,7 @@
           "validFrom": "2026-11-30T08:00:00Z",
           "validUntil": "2026-12-07T08:00:00Z",
           "pattern": "Chairlift Hours for December 2026.{0,1300}4 Valley 9AM-4PM.{0,150}5 Valley 8:30AM-4PM.{0,150}6 Valley 8:30AM-4PM",
-          "label": "Nov30\u2013Dec3 closed; Dec4,9 AM\u20134 PM; Dec5\u20136,8:30 AM\u20134 PM. Official calendar; subject to change."
+          "label": "Nov30–Dec3 closed; Dec4,9 AM–4 PM; Dec5–6,8:30 AM–4 PM. Official calendar; subject to change."
         }
       },
       "roads": {
@@ -526,7 +526,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Lift Operations Chairlifts 9:00am - 4:00pm: Daily.{0,240}2026/27",
-          "label": "9:00 AM\u20134:00 PM daily \u00b7 chairlifts, Funitel, tram and Base to Base; conditions permitting"
+          "label": "9:00 AM–4:00 PM daily · chairlifts, Funitel, tram and Base to Base; conditions permitting"
         }
       },
       "roads": {
@@ -605,7 +605,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "2026/27.{0,1800}Lift Operations Monday-Friday: 9:00 a.m. &#8211; 4:00 p.m. Saturday-Sunday: 8:30 a.m. &#8211; 4:00 p.m.",
-          "label": "Mon\u2013Fri 9:00 AM\u20134:00 PM; weekends/peak dates 8:30 AM\u20134:00 PM. Peak dates: Nov 27\u201328, Dec 19\u2013Jan 3, Jan 16\u201318, Feb 13\u201321; conditions permitting."
+          "label": "Mon–Fri 9:00 AM–4:00 PM; weekends/peak dates 8:30 AM–4:00 PM. Peak dates: Nov 27–28, Dec 19–Jan 3, Jan 16–18, Feb 13–21; conditions permitting."
         }
       },
       "roads": {
@@ -685,7 +685,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "open for the 2026/27 ski and ride season!.{0,80}7 days a week, 9am - 4pm",
-          "label": "9:00 AM\u20134:00 PM daily \u00b7 skiing/riding; conditions permitting"
+          "label": "9:00 AM–4:00 PM daily · skiing/riding; conditions permitting"
         }
       },
       "roads": {
@@ -734,7 +734,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -810,7 +810,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -842,7 +842,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "WINTER 26-27 LIFTS.{0,100}Big Springs Gondola Open Daily 8:30 a.m. - 4:00 p.m..{0,400}Vista Express Open Daily 9:00 a.m. - 4:00 p.m.",
-          "label": "Big Springs Gondola 8:30 AM\u20134:00 PM; Vista, Arrow, Comstock and Big Easy 9:00 AM\u20134:00 PM. Highlands Gondola village transport 7:45 AM\u20138:00 PM; other lifts opening soon\u2014check official status."
+          "label": "Big Springs Gondola 8:30 AM–4:00 PM; Vista, Arrow, Comstock and Big Easy 9:00 AM–4:00 PM. Highlands Gondola village transport 7:45 AM–8:00 PM; other lifts opening soon—check official status."
         }
       },
       "roads": {
@@ -890,7 +890,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -924,9 +924,9 @@
           "timeZone": "America/Los_Angeles",
           "closureFrom": "2026-11-30T08:00:00Z",
           "closureUntil": "2026-12-04T08:00:00Z",
-          "confirmPattern": "closed Monday[-\u2013]Thursday as we reassess snow conditions for a potential reopening Friday, December 4",
+          "confirmPattern": "closed Monday[-–]Thursday as we reassess snow conditions for a potential reopening Friday, December 4",
           "overrideStatus": true,
-          "note": "Closed November 30\u2013December 3 after the limited opening weekend. Potential reopening December 4; snow and conditions permitting."
+          "note": "Closed November 30–December 3 after the limited opening weekend. Potential reopening December 4; snow and conditions permitting."
         }
       },
       "cameras": {
@@ -980,7 +980,7 @@
         "openingKind": "tentative",
         "openingDate": "2026-12-04",
         "estimatedReopening": true,
-        "note": "Closed Nov 30\u2013Dec 3 after the limited opening weekend. Potential reopening Dec 4; snow and conditions permitting."
+        "note": "Closed Nov 30–Dec 3 after the limited opening weekend. Potential reopening Dec 4; snow and conditions permitting."
       },
       "availability": {
         "terrain": "local-map"
@@ -1205,7 +1205,7 @@
         "routes": [
           {
             "id": "HWY372",
-            "label": "Century Drive \u00b7 HWY372"
+            "label": "Century Drive · HWY372"
           }
         ]
       },
@@ -1296,7 +1296,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -1430,7 +1430,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "91st winter season.{0,350}open 7 days a week from 9am",
-          "label": "9 AM\u20134 PM daily during winter operations; individual lift schedules vary."
+          "label": "9 AM–4 PM daily during winter operations; individual lift schedules vary."
         },
         "statusNotice": {
           "sourceUrl": "https://www.sunvalley.com/the-mountain/mountain-report/",
@@ -1501,7 +1501,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Dollar Mountain will reopen in December.{0,250}9am",
-          "label": "Planned after Dollar opens in December:9 AM\u20134 PM daily. No exact opening day announced."
+          "label": "Planned after Dollar opens in December:9 AM–4 PM daily. No exact opening day announced."
         }
       },
       "cameras": {
@@ -1550,7 +1550,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Lifts Open Daily.{0,60}9:15.{0,20}4:30",
-          "label": "9:15 AM\u20134:30 PM daily \u00b7 individual lifts vary"
+          "label": "9:15 AM–4:30 PM daily · individual lifts vary"
         },
         "statusNotice": {
           "sourceUrl": "https://www.alta.com/",
@@ -1673,7 +1673,7 @@
           "previewDate": "2026-12-02",
           "confirmPattern": "Saturday, December 5, 2026",
           "timeZone": "America/Denver",
-          "note": "Public opening December 5. Deer Valley season-passholder days December 2\u20134; conditions permitting."
+          "note": "Public opening December 5. Deer Valley season-passholder days December 2–4; conditions permitting."
         }
       },
       "cameras": {
@@ -1738,7 +1738,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.snowbasin.com/about/faqs/",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily during winter"
+          "label": "Published ski schedule · 9 AM–4 PM daily during winter"
         }
       },
       "cameras": {
@@ -1811,7 +1811,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-02T04:43:04.252078+00:00",
           "sourceUrl": "https://api.snowbird.com/api/v1/dor/lift-trail-report?alphabetical=true",
-          "label": "Published ski schedule \u00b7 Gadzoom 9 AM\u20134 PM; Tram/Little Cloud 9 AM\u20133:45 PM; Wilbere 9 AM\u20134:30 PM; Chickadee 9 AM\u20135 PM"
+          "label": "Published ski schedule · Gadzoom 9 AM–4 PM; Tram/Little Cloud 9 AM–3:45 PM; Wilbere 9 AM–4:30 PM; Chickadee 9 AM–5 PM"
         }
       },
       "cameras": {
@@ -1871,7 +1871,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Winter 26/27 WINTER LIFT OPERATIONS.{0,400}Early Season",
-          "label": "Early season: Apex/Moonbeam/Link/Eagle/Sunrise/Powderhorn9 AM\u20134 PM; Summit/Honeycomb9 AM\u20133:30 PM. Earlier8 AM starts are a separate future phase."
+          "label": "Early season: Apex/Moonbeam/Link/Eagle/Sunrise/Powderhorn9 AM–4 PM; Summit/Honeycomb9 AM–3:30 PM. Earlier8 AM starts are a separate future phase."
         }
       },
       "cameras": {
@@ -1931,7 +1931,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.arapahoebasin.com/operating-hours-/",
-          "label": "Published ski schedule \u00b7 Mon\u2013Fri 9 AM\u20134 PM; weekends/select holidays 8:30 AM\u20134 PM; some lifts close earlier"
+          "label": "Published ski schedule · Mon–Fri 9 AM–4 PM; weekends/select holidays 8:30 AM–4 PM; some lifts close earlier"
         }
       },
       "cameras": {
@@ -1991,7 +1991,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.aspensnowmass.com/four-mountains/aspen-mountain/trail-maps",
-          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM"
+          "label": "Published ski schedule · 9 AM–3:30 PM"
         }
       },
       "cameras": {
@@ -2160,7 +2160,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.aspensnowmass.com/four-mountains/snowmass/trail-maps",
-          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM"
+          "label": "Published ski schedule · 9 AM–3:30 PM"
         }
       },
       "cameras": {
@@ -2398,7 +2398,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.winterparkresort.com/the-mountain/hours-of-operation",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily through Dec 4; from Dec 5 weekends 8 AM\u20134 PM, weekdays 9 AM\u20134 PM"
+          "label": "Published ski schedule · 9 AM–4 PM daily through Dec 4; from Dec 5 weekends 8 AM–4 PM, weekdays 9 AM–4 PM"
         }
       },
       "cameras": {
@@ -2510,7 +2510,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Winter 2026-27 Season: November 27, 2026.{0,30}2027 Aerial Tram 9am - 3:30pm Moose Creek 9am - 2:30pm Apres Vous 9am - 4pm",
-          "label": "Most lifts 9:00 AM\u20134:00 PM; tram until 3:30 PM; Sublette/Thunder 9:15 AM\u20133:40 PM; Moose Creek until 2:30 PM. Apres Vous, Teewinot and Sweetwater open 8:30 AM weekends/holidays; conditions permitting. Granite Ridge Tow 9:00 AM\u20132:00 PM; Marmot 9:15 AM\u20134:00 PM."
+          "label": "Most lifts 9:00 AM–4:00 PM; tram until 3:30 PM; Sublette/Thunder 9:15 AM–3:40 PM; Moose Creek until 2:30 PM. Apres Vous, Teewinot and Sweetwater open 8:30 AM weekends/holidays; conditions permitting. Granite Ridge Tow 9:00 AM–2:00 PM; Marmot 9:15 AM–4:00 PM."
         }
       },
       "cameras": {
@@ -2722,7 +2722,7 @@
           "timeZone": "America/New_York",
           "season": 2026,
           "preopeningPattern": "will not be opening for skiing and riding this weekend",
-          "note": "No skiing December5\u20136; next opening update pending."
+          "note": "No skiing December5–6; next opening update pending."
         }
       },
       "cameras": {
@@ -2886,7 +2886,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "2026/27 Winter Hours of Operation[\\s\\S]*?Nov 28-29.*?Dec 4-6[\\s\\S]*?10:00am-4:00pm",
-          "label": "Early season Nov 28\u201329 & Dec 4\u20136 (tentative): 10 AM\u20134 PM. Regular hours start Dec 11 and vary by day; see official schedule."
+          "label": "Early season Nov 28–29 & Dec 4–6 (tentative): 10 AM–4 PM. Regular hours start Dec 11 and vary by day; see official schedule."
         }
       },
       "cameras": {
@@ -2996,7 +2996,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "2026/27 Operating Schedule Scheduled opening day: December 11, 2026",
-          "label": "Planned from Dec11: Mon/Thu/Fri9 AM\u20134 PM; weekends/peak days8:30 AM\u20134 PM. Tue/Wed closed except listed holidays; check peak-date calendar."
+          "label": "Planned from Dec11: Mon/Thu/Fri9 AM–4 PM; weekends/peak days8:30 AM–4 PM. Tue/Wed closed except listed holidays; check peak-date calendar."
         }
       },
       "cameras": {
@@ -3282,8 +3282,8 @@
         "checkedAt": "2026-12-01T02:01:47.859936+00:00",
         "validUntil": "2026-12-04T05:00:00Z",
         "sourceUrl": "https://www.snowshoemtn.com/discover-snowshoe/~/link.aspx?_id=31C463DFD5A4441499774E761C1B8AC3&_z=z",
-        "sourceLabel": "Official Nov30\u2013Dec6 weekly update; web verified",
-        "note": "Target December4, weather dependent. Celebration8:30\u201310 AM is not a full-day lift schedule."
+        "sourceLabel": "Official Nov30–Dec6 weekly update; web verified",
+        "note": "Target December4, weather dependent. Celebration8:30–10 AM is not a full-day lift schedule."
       }
     },
     "ikon-me-sugarloaf": {
@@ -3581,8 +3581,8 @@
         "hoursUrl": "https://www.redresort.com/hours/",
         "hoursSchedule": {
           "season": 2026,
-          "pattern": "Opening Day.{0,40}Dec. 12, 2026.{0,800}Monday\u2014Sunday: 9:30am.{0,8}3:30pm",
-          "label": "Planned from Dec 12: most lifts 9:30 AM\u20133:30 PM; Paradise 10:00 AM\u20133:30 PM. Night skiing is separate; opening and lift availability conditional."
+          "pattern": "Opening Day.{0,40}Dec. 12, 2026.{0,800}Monday—Sunday: 9:30am.{0,8}3:30pm",
+          "label": "Planned from Dec 12: most lifts 9:30 AM–3:30 PM; Paradise 10:00 AM–3:30 PM. Night skiing is separate; opening and lift availability conditional."
         }
       },
       "cameras": {
@@ -3749,7 +3749,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.sunpeaksresort.com/ski-ride/the-mountain/winter-hours-of-operation",
-          "label": "Published ski schedule \u00b7 Lift-specific: Sunburst 9:30 AM\u20134 PM; Sundance 9 AM\u20134:15 PM; West Bowl 10 AM\u20133:45 PM"
+          "label": "Published ski schedule · Lift-specific: Sunburst 9:30 AM–4 PM; Sundance 9 AM–4:15 PM; West Bowl 10 AM–3:45 PM"
         }
       },
       "cameras": {
@@ -3809,7 +3809,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Season schedule 2026-27.{0,80}December 5, 2026 to January 7, 2027.{0,20}8:30 a.m. to 3:15 p.m.",
-          "label": "Planned: Dec 5\u2013Jan 7, 8:30 AM\u20133:15 PM; Jan 8\u201328, 8:30 AM\u20133:30 PM; Jan 29\u2013Apr 11, 8:30 AM\u20134:00 PM. Check individual gondola/service exceptions."
+          "label": "Planned: Dec 5–Jan 7, 8:30 AM–3:15 PM; Jan 8–28, 8:30 AM–3:30 PM; Jan 29–Apr 11, 8:30 AM–4:00 PM. Check individual gondola/service exceptions."
         }
       },
       "cameras": {
@@ -3819,8 +3819,8 @@
       },
       "roads": {
         "provider": "link",
-        "label": "Qu\u00e9bec 511",
-        "sourceLabel": "Open Qu\u00e9bec 511",
+        "label": "Québec 511",
+        "sourceLabel": "Open Québec 511",
         "sourceUrl": "https://www.quebec511.info/",
         "coverage": "Official statewide/province road reports. Resort access roads and parking may be maintained separately; choose the roads on your route."
       },
@@ -3870,8 +3870,8 @@
       },
       "roads": {
         "provider": "link",
-        "label": "Qu\u00e9bec 511",
-        "sourceLabel": "Open Qu\u00e9bec 511",
+        "label": "Québec 511",
+        "sourceLabel": "Open Québec 511",
         "sourceUrl": "https://www.quebec511.info/",
         "coverage": "Official statewide/province road reports. Resort access roads and parking may be maintained separately; choose the roads on your route."
       },
@@ -3918,7 +3918,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "2026/27 season.{0,500}Chair and Conveyor Lifts",
-          "label": "Chair/conveyor lifts9:30 AM\u20134:30 PM daily; Jackrabbit until5 PM. Access gondola8:30 AM\u20136 PM Sat\u2013Thu, until10:30 PM Friday."
+          "label": "Chair/conveyor lifts9:30 AM–4:30 PM daily; Jackrabbit until5 PM. Access gondola8:30 AM–6 PM Sat–Thu, until10:30 PM Friday."
         }
       },
       "cameras": {
@@ -4022,7 +4022,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Winter Daytime Until April 18.{0,20}2027 Lifts Opens Closes Cascade 9:30 4:30 Spirit 9:30 4:30",
-          "label": "9:30 AM\u20134:30 PM \u00b7 daytime chairlifts and Sundance Carpet; Rundle Carpet 10:30 AM\u20134:30 PM when operating. Night skiing is a separate schedule."
+          "label": "9:30 AM–4:30 PM · daytime chairlifts and Sundance Carpet; Rundle Carpet 10:30 AM–4:30 PM when operating. Night skiing is a separate schedule."
         }
       },
       "cameras": {
@@ -4078,7 +4078,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.vail.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM daily"
+          "label": "Published ski schedule · 9 AM–3:30 PM daily"
         }
       },
       "cameras": {
@@ -4108,7 +4108,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4139,7 +4139,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.beavercreek.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily"
+          "label": "Published ski schedule · 9 AM–4 PM daily"
         }
       },
       "cameras": {
@@ -4169,7 +4169,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4200,7 +4200,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.breckenridge.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM chairlifts; high alpine times vary"
+          "label": "Published ski schedule · 9 AM–4 PM chairlifts; high alpine times vary"
         }
       },
       "cameras": {
@@ -4230,7 +4230,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4260,7 +4260,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Winter 2026-27.{0,800}River Run Gondola: 9:00 am - 4:00 pm",
-          "label": "River Run Gondola, Summit Express, Peru Express and Montezuma9 AM\u20134 PM; other lifts vary with conditions and patrol work."
+          "label": "River Run Gondola, Summit Express, Peru Express and Montezuma9 AM–4 PM; other lifts vary with conditions and patrol work."
         }
       },
       "cameras": {
@@ -4290,7 +4290,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4321,7 +4321,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.skicb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily"
+          "label": "Published ski schedule · 9 AM–4 PM daily"
         }
       },
       "cameras": {
@@ -4374,7 +4374,7 @@
         "sourceUrl": "https://tellurideskiresort.com/snow-report/",
         "statusNotice": {
           "openingDate": "2026-12-05",
-          "confirmPattern": "Winter 2026[\u2013-]27 target opening December 5\\s*(?:th)?\\s*,?\\s*2026",
+          "confirmPattern": "Winter 2026[–-]27 target opening December 5\\s*(?:th)?\\s*,?\\s*2026",
           "timeZone": "America/Denver",
           "note": "Resort target opening December 5; conditions permitting. Town gondola is separate from ski operations."
         }
@@ -4433,7 +4433,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.parkcitymountain.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20134 PM daily ski lifts"
+          "label": "Published ski schedule · 9 AM–4 PM daily ski lifts"
         }
       },
       "cameras": {
@@ -4463,7 +4463,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4515,7 +4515,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4567,7 +4567,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4619,7 +4619,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4675,7 +4675,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4731,7 +4731,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4787,7 +4787,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4843,7 +4843,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4893,7 +4893,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -4923,7 +4923,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "2026/27 season hours.{0,700}11/30 - 12/4: 3pm-8pm",
-          "label": "3:00 PM\u20138:00 PM \u00b7 opening week Nov 30\u2013Dec 4",
+          "label": "3:00 PM–8:00 PM · opening week Nov 30–Dec 4",
           "validFrom": "2026-11-30T06:00:00Z",
           "validUntil": "2026-12-05T06:00:00Z"
         }
@@ -4951,7 +4951,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5007,7 +5007,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5063,7 +5063,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5119,7 +5119,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5174,7 +5174,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5229,7 +5229,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5285,7 +5285,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5341,7 +5341,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5391,7 +5391,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5447,7 +5447,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5497,7 +5497,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5572,7 +5572,7 @@
         "hoursSchedule": {
           "season": 2026,
           "pattern": "Upcoming Winter Hours of Operations:.{0,80}Monday - Wednesday: 9AM - 8PM Thursday: 9AM - 9PM Friday: 9AM - 10PM Saturday: 8AM - 10PM Sunday: 8AM - 8PM.{0,6000}Ticket Office 2026-27",
-          "label": "Planned winter skiing: Mon\u2013Wed 9 AM\u20138 PM; Thu 9 AM\u20139 PM; Fri 9 AM\u201310 PM; Sat 8 AM\u201310 PM; Sun 8 AM\u20138 PM. Holiday exceptions; opening pending.",
+          "label": "Planned winter skiing: Mon–Wed 9 AM–8 PM; Thu 9 AM–9 PM; Fri 9 AM–10 PM; Sat 8 AM–10 PM; Sun 8 AM–8 PM. Holiday exceptions; opening pending.",
           "validUntil": "2027-04-01T04:00:00Z"
         }
       },
@@ -5599,7 +5599,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5655,7 +5655,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5705,7 +5705,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5755,7 +5755,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5805,7 +5805,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5855,7 +5855,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -5887,7 +5887,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://www.whistlerblackcomb.com/explore-the-resort/about-the-resort/hours-of-operation.aspx",
-          "label": "Published ski schedule \u00b7 9 AM\u20133:30 PM base lifts through Jan 15; individual lift times vary"
+          "label": "Published ski schedule · 9 AM–3:30 PM base lifts through Jan 15; individual lift times vary"
         }
       },
       "cameras": {
@@ -5913,7 +5913,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -6094,7 +6094,7 @@
           "checkedAt": "2026-12-01T04:43:04.252078+00:00",
           "validUntil": "2026-12-08T04:43:04.252087+00:00",
           "sourceUrl": "https://skinakiska.com/contact-us/",
-          "label": "Published ski schedule \u00b7 9:30 AM\u20134:30 PM through Feb 7; individual lifts vary"
+          "label": "Published ski schedule · 9:30 AM–4:30 PM through Feb 7; individual lifts vary"
         }
       },
       "cameras": {
@@ -6120,7 +6120,7 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
@@ -6150,7 +6150,7 @@
         "statusNotice": {
           "sourceUrl": "https://mont-sainte-anne.com/mise-a-jour-travaux-a-la-montagne/",
           "season": 2026,
-          "preopeningPattern": "acc\u00e8s \u00e0 la montagne demeure strictement interdit jusqu.{0,100}ouverture officielle.{0,100}2026-2027",
+          "preopeningPattern": "accès à la montagne demeure strictement interdit jusqu.{0,100}ouverture officielle.{0,100}2026-2027",
           "note": "Mountain access prohibited until the official 2026/27 winter opening; date pending."
         }
       },
@@ -6161,8 +6161,8 @@
       },
       "roads": {
         "provider": "link",
-        "label": "Qu\u00e9bec 511",
-        "sourceLabel": "Open Qu\u00e9bec 511",
+        "label": "Québec 511",
+        "sourceLabel": "Open Québec 511",
         "sourceUrl": "https://www.quebec511.info/",
         "coverage": "Official statewide/province road reports. Resort access roads and parking may be maintained separately; choose the roads on your route."
       },
@@ -6207,8 +6207,8 @@
       },
       "roads": {
         "provider": "link",
-        "label": "Qu\u00e9bec 511",
-        "sourceLabel": "Open Qu\u00e9bec 511",
+        "label": "Québec 511",
+        "sourceLabel": "Open Québec 511",
         "sourceUrl": "https://www.quebec511.info/",
         "coverage": "Official statewide/province road reports. Resort access roads and parking may be maintained separately; choose the roads on your route."
       },
@@ -6223,11 +6223,67 @@
         "checkedAt": "2026-11-21T17:10:00Z",
         "validUntil": "2026-11-23T17:10:00Z",
         "sourceUrl": "https://www.onthesnow.com/epic-pass/projected-openings",
-        "sourceLabel": "OnTheSnow \u00b7 projected",
+        "sourceLabel": "OnTheSnow · projected",
         "sourceUpdatedDate": null,
         "openingKind": "projected",
         "openingTba": false,
         "openingDate": "2026-12-04"
+      }
+    },
+    "custom-or-willamette-pass": {
+      "name": "Willamette Pass",
+      "coordinates": [
+        43.6004,
+        -122.0381
+      ],
+      "weather": {
+        "provider": "noaa",
+        "coordinates": [
+          43.6004,
+          -122.0381
+        ],
+        "endpoints": {
+          "forecast": "https://api.weather.gov/gridpoints/PQR/116,12/forecast",
+          "forecastGridData": "https://api.weather.gov/gridpoints/PQR/116,12"
+        },
+        "timeZone": "America/Los_Angeles"
+      },
+      "report": {
+        "provider": "mcp-json",
+        "sourceUrl": "https://www.willamettepass.ski/weather-conditions-webcams/",
+        "feedUrl": "https://www.willamettepass.ski/wp-content/uploads/sites/13/m-json/weather.json",
+        "timeZone": "America/Los_Angeles",
+        "name": "Willamette Pass"
+      },
+      "cameras": {
+        "provider": "html-embeds",
+        "catalogUrl": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/",
+        "fallbackUrl": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/",
+        "cameras": [
+          {
+            "id": "sNVA6oC7vcM",
+            "name": "Base Area",
+            "provider": "youtube",
+            "embedUrl": "https://www.youtube.com/embed/sNVA6oC7vcM",
+            "sourceUrl": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+          },
+          {
+            "id": "willamette-eagle",
+            "name": "Eagle Peak Accelerator",
+            "embedUrl": "https://camstreamer.com/embed/0olR6wKOETdtAXviNpWTJIRmKR1ecw65QkCTYyhe",
+            "sourceUrl": "https://www.willamettepass.ski/weather-conditions-webcams/webcams/"
+          }
+        ]
+      },
+      "roads": {
+        "provider": "link",
+        "label": "ODOT TripCheck",
+        "sourceLabel": "Open Willamette Pass road conditions",
+        "sourceUrl": "https://tripcheck.com/Pages/Mountain-Passes/willamette-pass",
+        "coverage": "Official OR 58 conditions and cameras at Willamette Pass."
+      },
+      "availability": {
+        "terrain": "official-map"
       }
     }
   }
