@@ -6283,7 +6283,7 @@ window.RESORT_SERVICES={
         "coverage": "Official OR 58 conditions and cameras at Willamette Pass."
       },
       "availability": {
-        "terrain": "official-map"
+        "terrain": "local-map"
       }
     }
   }

@@ -151,7 +151,7 @@ fetch('./resorts.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();retur
 
 </script>
 <script>
-window.openResortMap=async function(resort,trigger){try{if(!window.resortMapReady){window.resortMapReady=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./trail-map.js?v=pages-1';script.onload=resolve;script.onerror=reject;document.head.append(script)})}await window.resortMapReady;window.showResortMap(resort,trigger)}catch{window.resortMapReady=null;toast('Map could not load. Please try again.')}};
+window.openResortMap=async function(resort,trigger){try{if(!window.resortMapReady){window.resortMapReady=new Promise((resolve,reject)=>{const script=document.createElement('script');script.src='./trail-map.js?v=willamette-elevation-1';script.onload=resolve;script.onerror=reject;document.head.append(script)})}await window.resortMapReady;window.showResortMap(resort,trigger)}catch{window.resortMapReady=null;toast('Map could not load. Please try again.')}};
 </script>
 </body>
 </html>

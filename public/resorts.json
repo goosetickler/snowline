@@ -3623,9 +3623,28 @@
       "trailMap": "https://www.willamettepass.ski/trail-map/",
       "trailMapVerified": "2026-12-02",
       "terrainAvailability": {
-        "status": "unavailable",
-        "reason": "Use the official resort trail map.",
-        "operatingStatus": false
+        "status": "available",
+        "operatingStatus": false,
+        "source": "OpenStreetMap",
+        "note": "Mapped terrain and elevation estimates; not live trail or lift operating status."
+      },
+      "terrain": {
+        "runs": 32,
+        "lifts": 6,
+        "lengthKm": 22.68,
+        "difficulty": {
+          "easy": 6,
+          "intermediate": 14,
+          "advanced": 12
+        },
+        "osmDate": "2026-12-03",
+        "dataset": "./data/maps/custom-or-willamette-pass.geojson",
+        "provider": "OpenStreetMap",
+        "attribution": "© OpenStreetMap contributors · ODbL"
+      },
+      "map": {
+        "data": "./data/maps/custom-or-willamette-pass.geojson",
+        "elevationData": "./data/willamette-pass-elevation.json"
       }
     }
   ]

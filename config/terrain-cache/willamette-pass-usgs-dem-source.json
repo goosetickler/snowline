@@ -1,0 +1,14 @@
+{
+  "source": "USGS 3DEP",
+  "sourceUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer",
+  "requestUrl": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer/exportImage?bbox=-122.043%2C43.596%2C-122.004%2C43.619&bboxSR=4326&imageSR=4326&size=96%2C64&format=tiff&pixelType=F32&noData=-9999&interpolation=RSP_BilinearInterpolation&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D&adjustAspectRatio=false&f=image",
+  "retrievedAt": "2026-12-03",
+  "bounds": [
+    -122.043,
+    43.596,
+    -122.004,
+    43.619
+  ],
+  "width": 96,
+  "height": 64
+}

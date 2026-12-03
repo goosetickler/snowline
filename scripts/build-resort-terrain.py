@@ -47,7 +47,7 @@ for resort in resorts['resorts']:
  for f in trails:
   d=f['properties'].get('difficulty','other');d='advanced' if d in ['expert','freeride','extreme','advanced'] else d if d in ['easy','novice','intermediate'] else 'other';difficulty[d]+=1
  resort['terrain']={'runs':len(trails),'lifts':len(lifts),'lengthKm':round(sum(length(f['geometry']['coordinates']) for f in trails),2),'difficulty':dict(difficulty),'osmDate':date,'dataset':path,'provider':provider,'attribution':attribution}
- resort['map']={'data':path}
+ resort['map']={**resort.get('map',{}),'data':path}
  patches[resort['id']]={'terrain':resort['terrain'],'map':resort['map']}
  print(resort['name'],len(trails),len(lifts),resort['terrain']['lengthKm'],flush=True)
 if args.additions:
