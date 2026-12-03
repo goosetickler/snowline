@@ -6276,11 +6276,15 @@
         ]
       },
       "roads": {
-        "provider": "link",
+        "provider": "tripcheck",
         "label": "ODOT TripCheck",
         "sourceLabel": "Open Willamette Pass road conditions",
         "sourceUrl": "https://tripcheck.com/Pages/Mountain-Passes/willamette-pass",
-        "coverage": "Official OR 58 conditions and cameras at Willamette Pass."
+        "coverage": "Official OR 58 reports for Willamette Pass and Willamette Pass East. Check TripCheck for all travel alerts, closures and your full driving route; resort access roads may have separate restrictions.",
+        "stations": [
+          "460",
+          "465"
+        ]
       },
       "availability": {
         "terrain": "local-map"
